@@ -6,9 +6,11 @@ Fab 2.5.8
 [ ] :How to design the access control for my data ? it related to design usr profile or all DB structure.
 
 -- Scratch --
-     operand (element) 
-     process for write form & [list:java base] ; considering recurrence unit <div> <tr> <td>
-     precess for read  list & detail 
+
+operand (element) 
+process for write form & [list:java base] ; considering recurrence unit <div> <tr> <td>
+precess for read  list & detail 
+
 hmm....
 
 Form(html form)
