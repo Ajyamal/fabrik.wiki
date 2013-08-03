@@ -2,13 +2,13 @@ Fab 2.5.8
 [x] :Working on the autofill feature along with AutoComplete element in.
 [ ] :Do pass the data via the my submission forms, when I use a importing feature ?
 [ ] :Can Update Column plugin feature modify the multi selection records ?
-[ ] :How can I use the Upsert plugin feature that remains to have the consistency　? -> trail.
+[ ] :How can I use the Upsert plugin feature that remains to establish the consistency by id　? -> trail.
 [ ] :How to design the access control for my data ? it related to design usr profile or all DB structure.
 
 -- Scratch --
      operand (element) 
-     process for store (form)
-     precess for view (list & detail) 
+     process for write form & [list:java base] ; considering recurrence unit <div> <tr> <td>
+     precess for read  list & detail 
 hmm....
 
 Form(html form)
