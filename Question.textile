@@ -17,5 +17,5 @@ hmm....
 Form(html form)
                -> php(submission func) -> sql 
 Import(html form)
-               -> php(import func) -> php(submission func) -> sql ; submission func bypass ? 
+               -> php(import func) -> php(submission func) -> sql - submission func bypass ? 
 hmm....
