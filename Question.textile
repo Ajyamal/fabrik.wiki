@@ -3,7 +3,8 @@ Fab 2.5.8
 [ ] :Do pass the data via the my submission forms, when I use a importing feature ?
 [ ] :Can Update Column plugin feature modify the multi selection records ?
 [ ] :How can I use the Upsert plugin feature that remains to establish the consistency by id　? -> trail.
-[ ] :How to design the access control for my data ? it related to design usr profile or all DB structure. Where shoud I set the hooks on the table, Which lookup scheme should create for J!user or custom user table [ ] :How to set field id like c001 ? ref::http://en.latindevelopers.com/ivancp/2012/simulating-sequences-in-mysql/  
+[ ] :How to design the access control for my data ? it related to design usr profile or all DB structure. Where shoud I set the hooks on the table, Which lookup scheme should create for J!user or custom user table.
+[ ] :How to set field id like c001 ? ref::http://en.latindevelopers.com/ivancp/2012/simulating-sequences-in-mysql/  
 
 Scratch..
 
