@@ -8,7 +8,7 @@ Fab 2.5.8
 -- Scratch --
 
 operand (element) 
-process for write form & [list:java base] ; considering recurrence unit <div> <tr> <td>
+process for write form & [list:java base] - considering recurrence unit <div> <tr> <td>
 precess for read  list & detail 
 
 hmm....
