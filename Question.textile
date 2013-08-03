@@ -11,9 +11,8 @@ Fab 2.5.8
      precess for view (list & detail) 
 hmm....
 
-Form    html form
+Form(html form)
                -> php(submission func) -> sql 
-Import  html form
-               -> php(import func) -> php(submission func) -> sql
-                                         ↑bypass ? 
+Import(html form)
+               -> php(import func) -> php(submission func) -> sql ; submission func bypass ? 
 hmm....
