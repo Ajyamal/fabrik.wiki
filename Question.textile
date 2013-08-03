@@ -1,1 +1,4 @@
-[]Do pass the data via the my submission forms, when I use a importing feature ?
+[x] :Working on the autofill feature along with AutoComplete element.
+[ ] :Do pass the data via the my submission forms, when I use a importing feature ?
+[ ] :Can Update Column plugin feature modify the multi selection records ?
+[ ] :How can I use the Upsert plugin feature ? Get to test.
