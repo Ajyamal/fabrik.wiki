@@ -4,9 +4,8 @@ Entry form in the List -> trial
 return 
 '<form>'
 .'<p>'
-.'<input type="checkbox" name="check" value="1">good' 
-.'<input type="checkbox" name="check" value="2" checked="checked"> nutral' 
-.'<input type="checkbox" name="check" value="3">bad' 
+.'<input type="checkbox" name="check" value="1" checked="checked"> good' 
+.'<input type="checkbox" name="check" value="2">bad' 
 .'</p>'
 .'</form>' ;
 </code>
