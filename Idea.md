@@ -1,4 +1,4 @@
-===Entry form in the List -> trial===
+Entry form in the List -> trial
 @ default value at element.
 return 
 '<form>'
