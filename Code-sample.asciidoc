@@ -1,0 +1,3 @@
+mysql
+IFNULL()
+<code>WHERE {thistable}.subject_id = (SELECT subject_id FROM unit WHERE id = IFNULL('{unit___id}',0))</code>
