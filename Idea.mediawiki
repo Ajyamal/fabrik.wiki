@@ -1,6 +1,6 @@
 Entry form in the List -> trial
-<code>
 @ default value at element.
+<code>
 return 
 '<form>'
 .'<p>'
