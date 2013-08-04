@@ -1,4 +1,5 @@
 Entry form in the List -> trial
+<code>
 @ default value at element.
 return 
 '<form>'
@@ -8,4 +9,4 @@ return
 .'<input type="checkbox" name="check" value="3">bad' 
 .'</p>'
 .'</form>' ;
-
+</code>
