@@ -27,7 +27,7 @@ font-weight: bold;
 font-style: italic;
 }
 </code>
-css:rename an element dynamically
+Java:rename an element dynamically
 <code>
 document.id('group61').getElement('dt').set('text', "Im sorry Dave, I'm afraid I can't do that");
 document.id('group61').getElement('legend').set('text', "Im sorry Dave, I'm afraid I can't do that");
