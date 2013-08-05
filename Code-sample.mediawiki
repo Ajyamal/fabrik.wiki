@@ -1,7 +1,9 @@
-mysql:IFNULL()-
-<code>WHERE {thistable}.subject_id = (SELECT subject_id FROM unit WHERE id = IFNULL('{unit___id}',0))</code>
+mysql:IFNULL func
+<code>
+WHERE {thistable}.subject_id = (SELECT subject_id FROM unit WHERE id = IFNULL('{unit___id}',0))
+</code>
 
-css:total area-
+css:total area
 <code>.fabrikForm dl {
 width:200px;
 clear:left;
