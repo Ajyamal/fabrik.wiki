@@ -1,3 +1,29 @@
-mysql
+mysql:
 IFNULL()
 <code>WHERE {thistable}.subject_id = (SELECT subject_id FROM unit WHERE id = IFNULL('{unit___id}',0))</code>
+
+css
+total area:
+<code>.fabrikForm dl {
+width:200px;
+clear:left;
+border-bottom: 1px dotted #ddd;
+}
+
+.fabrikForm  dt, .fabrikForm dd.splittotal {
+clear:left;
+width: 100px;
+text-align: right;
+padding: 5px;
+float:left;
+}
+.fabrikForm dd {
+float:left;
+ padding: 5px;
+}
+.fabrikForm  dd.splittotal{
+margin-left:25px;
+font-weight: bold;
+font-style: italic;
+}
+ </code>
