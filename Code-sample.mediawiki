@@ -1,9 +1,9 @@
-mysql:IFNULL func
+====mysql:IFNULL func====
 <code>
 WHERE {thistable}.subject_id = (SELECT subject_id FROM unit WHERE id = IFNULL('{unit___id}',0))
 </code>
 
-css:layout of total area
+====css:layout of total area====
 <code>.fabrikForm dl {
 width:200px;
 clear:left;
@@ -27,7 +27,7 @@ font-weight: bold;
 font-style: italic;
 }
 </code>
-Java:rename an element dynamically
+====Java:rename an element dynamically====
 <code>
 document.id('group61').getElement('dt').set('text', "Im sorry Dave, I'm afraid I can't do that");
 document.id('group61').getElement('legend').set('text', "Im sorry Dave, I'm afraid I can't do that");
