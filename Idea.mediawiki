@@ -1,6 +1,5 @@
-Entry form in the List -> trial
-@ default value at element, set my meta in it. And make a dummy field, then only raw value is picked up by php or java script.
-
+=Entry form in the List -> trial,=
+<p>@ default value at element, set my meta in it. And make a dummy field, then only raw value is picked up by php or java script.</p>
 <code>
 return 
 '<form>'
