@@ -4,7 +4,8 @@ Fab 2.5.8
 [ ] :Or Ajax fire method could have done it along with autofill if only key field has imported ?
 [ ] :Can Update Column plugin feature modify the multi selection ?
 [ ] :How can I use the Upsert plugin feature that remains to establish the consistency by id　? Shift down the id field to the recieving table as appendix field ?
-[ ] :How to design the access control for my data ? it related to design usr profile or all DB structure. Where shoud I set the hooks on the table, Which lookup scheme should create for J!user or custom user table.
+[ ] :How to design the access control for my data ? 
+_____it related to design user profile or all DB structure. Where shoud I set the hooks on the table, Which lookup scheme should create for J!user or custom user table.
 [ ] :How to set field id like c001 ? ref::http://en.latindevelopers.com/ivancp/2012/simulating-sequences-in-mysql/  
 
 Scratch..
