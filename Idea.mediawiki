@@ -10,6 +10,6 @@ return
 .'</form>' ;
 </code>
 
-===SQL Procedure by without submitting===
+===SQL Procedure? For update or insert all data without submitting===
 Trigger: php or java script.
 hmhm.
