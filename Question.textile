@@ -9,9 +9,9 @@ Be able to Upsert for mastering?
 How to design the access control for my data ? 
 ->it related to design user profile or all DB structure. Where shoud I set the hooks on the table, Which lookup scheme should create for J!user or custom user table.
 How to set field id like c001 ? ref::http://en.latindevelopers.com/ivancp/2012/simulating-sequences-in-mysql/
-Guessing that calculating a unit of repeatable elements is for only repeatable group? Not for join? 
-->Because how do we count the joined elements.So need a java script ....
-
+Guessing that calculating a unit of repeated elements is for only repeatable on a grouping meta? Not for join? 
+->I guess that how do we count the joined elements.So it would be needed a java script ....
+-> Repeating Groups was able to have until 1 stratum, but my database had 3 stratum....
 
 Scratch..
 
@@ -21,8 +21,8 @@ precess for read -> list & detail
 
 hmm....
 
-Form(html form)
+Form (html form)
                -> php(submission func + eval) -> sql 
-Import(html form)
-               -> php(import func) -> php(submission func + eval) -> sql - submission func bypass ? 
+Import (html form)
+               -> php(import func) -> php(submission func + eval) -> sql - submission func was passed though or not? 
 hmm....
