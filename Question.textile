@@ -25,4 +25,5 @@ Form (html form)
                -> php(submission func + eval) -> sql 
 Import (html form)
                -> php(import func) -> php(submission func + eval) -> sql - submission func was passed though or not? 
-hmm....
+
+hmm.... yes this is Abstract desgin maybe.
