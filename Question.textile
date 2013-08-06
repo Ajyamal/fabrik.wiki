@@ -15,7 +15,7 @@ Guessing that calculating a unit of repeatable elements is for only repeatable g
 
 Scratch..
 
-operand (element) 
+operand -> element 
 process for write -> form & [list:java base] - thinking about recurrence units div,tr,td...
 precess for read -> list & detail 
 
