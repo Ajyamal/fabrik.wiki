@@ -10,7 +10,7 @@ How to design the access control for my data ?
 ->it related to design user profile or all DB structure. Where shoud I set the hooks on the table, Which lookup scheme should create for J!user or custom user table.
 How to set field id like c001 ? ref::http://en.latindevelopers.com/ivancp/2012/simulating-sequences-in-mysql/
 Guessing that calculating a unit of repeatable elements is for only repeatable group? Not for join? 
-->Because how do we count the joined elements.
+->Because how do we count the joined elements.So need a java script ....
 
 
 Scratch..
