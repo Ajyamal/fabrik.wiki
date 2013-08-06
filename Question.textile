@@ -26,4 +26,4 @@ Form (html form)
 Import (html form)
                -> php(import func) -> php(submission func + eval) -> sql - submission func was passed though or not? 
 
-hmm.... yes this is Abstract desgin maybe.
+hmm.... yes this is Abstract desgin maybe, however why does it be made with a bridge.
