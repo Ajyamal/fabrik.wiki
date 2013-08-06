@@ -13,3 +13,4 @@ return
 ===SQL Procedure? For update or insert all data without submitting===
 Trigger: php or java script.
 hmhm.
+well this answer is probably the calc element + custome storing method.
