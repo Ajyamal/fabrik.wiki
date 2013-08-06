@@ -9,3 +9,7 @@ return
 .'</p>'
 .'</form>' ;
 </code>
+
+===SQL Procedure by without submitting===
+Trigger: php or java script.
+hmhm.
