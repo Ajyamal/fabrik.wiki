@@ -39,3 +39,5 @@ $radio_value = $data['mytable___radio_raw'];
 $radio_value = is_array($radio_value) ? $radio_value[0] : $radio_value;
 return $radio_value == '1';
 </code>
+====Ordering repeated groups====
+http://fabrikar.com/forums/index.php?threads/ordering-repeated-groups.29074/#post-154016
