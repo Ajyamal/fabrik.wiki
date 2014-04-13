@@ -1,0 +1,56 @@
+Fab 3.0.8
+
+[] I want to make the Upsert Schema to ride on cron, Can we do it ?
+[] Why Upser does not have a window for any condition setting as creansing data.
+
+[] How to design the access control for my data ? 
+->it related to design user profile or all DB structure.
+
+[] Where shoud I set the hooks on the table, Which lookup scheme should create for J!user or custom user table.
+A: hint1) http://www.ostraining.com/blog/joomla/fabrik-user-registration-form/
+
+[] How to set field id like c001 ?
+A: hint1) http://en.latindevelopers.com/ivancp/2012/simulating-sequences-in-mysql/
+   hint2) Fetch with php after loading the data. https://github.com/Fabrik/fabrik/issues/668
+
+[] Guessing that calculating a unit of repeated elements is for only repeatable on a grouping meta? Not for join? 
+-> [X] I guess that how do we count the joined elements.So it would be needed a java script ....
+-> []  Repeating Groups was able to have until 1 stratum, but my database had 3 stratum....
+
+
+[X]  Working on the autofill feature along with AutoComplete element in ?
+
+Do pass the data via the my Submission of Form Proceccing, when I use the Importing feature?
+Or Ajax fire method could have done it along with autofill if only key field has imported ?
+
+[X] How can I use the Upsert plugin feature that remains to establish the consistency by id?
+    -> Shift down the id field to the recieving table as appendix field ?
+    A: I have misunderstood, Simply 
+
+[X] Be able to Upsert for mastering? yeah, I think if an element is matched with something of KEY value,this will work...on a submitting action (maybe required to be submit).
+    A: 
+
+[X] Be able to to save the data to multi table with Upsert ? like hardcopy(mirroring) of unix FS.
+    A: No I can not do it. Only One to One.  
+
+[X] Can Update Column plugin feature modify the multi selection ?
+    A: this does not have it.
+
+
+-------------------------------------------git compare--
+Scratch..
+
+operand -> element 
+process for write -> form & [list:java base] - thinking about recurrence units div,tr,td...
+precess for read -> list & detail 
+
+   hmm....
+
+Form (html form)
+               -> php(submission func + eval) -> sql 
+Import (html form)
+               -> php(import func) -> php(submission func + eval) -> sql - submission func was passed though or not? 
+
+    hmm.... yes this is Abstract desgin maybe, however why does it be made with a bridge.
+
+A: 
