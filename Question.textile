@@ -1,17 +1,17 @@
-Fab 3.0.8
+Fab 3.0.8-3.1b
+####### Spinning #########
+
+[] Rihgt join Collect work ? that's habit seems to be Left join.
 [] Be able to use CanUpdateRow with Dropdown which has Multi Selection ?
    A: No, they can not.
-
-[] Be able to store dividing multi colmun by useing Multi Selection  ?
+[] Be able to store the data to multi column by using Multi Selection on   ?
    A: No, they can not.
-
+-----> hint:json,php I v seen in somewhere.
 [] I want to make the Upsert Schema to ride on cron, Can we do it ?
 [] Why Upser does not have a window for any condition setting as creansing data.
-
 [] How to design the access control for my data ? 
-->it related to design user profile or all DB structure.
-
-[] Where shoud I set the hooks on the table, Which lookup scheme should create for J!user or custom user table.
+---> it depend on a design of user profile or all DB structure.
+[] Where should I set the hooks on the table, Which lookup scheme should create for J!user or custom user table.
 A: hint1) http://www.ostraining.com/blog/joomla/fabrik-user-registration-form/
 
 [] How to set field id like c001 ?
@@ -19,16 +19,18 @@ A: hint1) http://en.latindevelopers.com/ivancp/2012/simulating-sequences-in-mysq
    hint2) Fetch with php after loading the data. https://github.com/Fabrik/fabrik/issues/668
 
 [] Guessing that calculating a unit of repeated elements is for only repeatable on a grouping meta?
-   Not for join? 
+   Not for table join ? 
 -> [X] I guess that how do we count the joined elements. So it would be needed a java script ....
        A: to wait 
--> [] Repeating Groups was able to have until 1 stratum, but my database had 3 stratum....
-       A: hint1) Using link to detail
-
-[X]  Working on the autofill feature along with AutoComplete element in ?
+-> [X] Repeating Groups was able to have until 1 stratum, but my database had 3 stratum....
+       A: hint1) Using a related link
 
 [] Do pass the data via the my Submission of Form Proceccing, when I use the Importing feature?
 Or Ajax fire method could have done it along with autofill if only key field has imported ?
+
+####### Done #########
+
+[X]  Working on the autofill feature along with AutoComplete element in ?
 
 [X] How can I use the Upsert plugin feature that remains to establish the consistency by id?
     -> Shift down the id field to the recieving table as appendix field ?
@@ -60,4 +62,10 @@ Import (html form)
 
     hmm.... yes this is Abstract desgin maybe, however why does it be made with a bridge.
 
-A: 
+Collectlly,
+Table- one of method for grouping against the elements.
+View - type of list,form,detail, whatever.
+Group - kind of Hub, mapper and join is one of them.
+Pointer - should be floating above mysql.
+
+
