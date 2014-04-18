@@ -16,9 +16,9 @@ hmhm.
 well this answer is probably the calc element + custome storing method.
 
 ======Submission Method======
- <b>
+{|
 index
   ↪ (find)select
          ↪ (edit)update,delete
   ↪ (new)insert
- </b>
+|}
