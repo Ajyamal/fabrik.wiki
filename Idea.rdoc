@@ -11,19 +11,16 @@
 2 write
 3 read,write
 4 read,write,delete
-=======lower group 
+=======group 
 0 None 
 1 read
 2 write
 3 read,write
 4 read,write,delete
-=======upper group 
-0 None 
-1 read
-2 write
-3 read,write
-4 read,write,delete
-
+========group bridge
+1 GPa
+2 GPb:GPc
+3 GPc
 ======Entry form in the List -> trial,
 <p>default value at element, set as my meta in it. And make a dummy field, then only raw value is picked up by php or java script.</p>
 <code>
