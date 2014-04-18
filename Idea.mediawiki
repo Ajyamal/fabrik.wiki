@@ -1,4 +1,4 @@
-=Entry form in the List -> trial,=
+======Entry form in the List -> trial,======
 <p>default value at element, set as my meta in it. And make a dummy field, then only raw value is picked up by php or java script.</p>
 <code>
 return 
@@ -10,14 +10,13 @@ return
 .'</form>' ;
 </code>
 
-=SQL Procedure? For update or insert all data without submitting=
+======SQL Procedure? For update or insert all data without submitting======
 Trigger: php or java script.
 hmhm.
 well this answer is probably the calc element + custome storing method.
 
-=Submission Method=
+======Submission Method======
 index
   ↪ (find)select
          ↪ (edit)update,delete
   ↪ (new)insert
- 
