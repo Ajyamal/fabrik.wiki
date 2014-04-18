@@ -20,3 +20,23 @@ well this answer is probably the calc element + custome storing method.
   ↪ (find)select
          ↪ (edit)update,delete
   ↪ (new)insert
+
+======Permission Method
+=======owner 
+0 None 
+1 read
+2 write
+3 read,write
+4 read,write,delete
+=======lower group 
+0 None 
+1 read
+2 write
+3 read,write
+4 read,write,delete
+=======upper group 
+0 None 
+1 read
+2 write
+3 read,write
+4 read,write,delete
