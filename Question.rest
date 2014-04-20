@@ -45,27 +45,3 @@ Or Ajax fire method could have done it along with autofill if only key field has
 [X] Can Update Column plugin feature modify the multi selection ?
     A: this does not have it.
 
-
-##################################
-Scratch..
-
-operand -> element 
-process for write -> form & [list:java base] - thinking about recurrence units div,tr,td...
-precess for read -> list & detail 
-
-   hmm....
-
-Form (html form)
-               -> php(submission func + eval) -> sql 
-Import (html form)
-               -> php(import func) -> php(submission func + eval) -> sql - submission func was passed though or not? 
-
-    hmm.... yes this is Abstract desgin maybe, however why does it be made with a bridge.
-
-Collectlly,
-Table- one of method for grouping against the elements.
-View - type of list,form,detail, whatever.
-Group - kind of Hub, mapper and join is one of them.
-Pointer - should be floating above mysql.
-
-
