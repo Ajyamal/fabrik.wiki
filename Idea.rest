@@ -1,3 +1,4 @@
+Scratching..
 ======Submission Method
 
   ↪ (find)select
@@ -36,11 +37,7 @@ return
 ======SQL Procedure? For update or insert all data without submitting
 Trigger: php or java script.
 hmhm.
-well this answer is probably the calc element + custome storing method.
-
-
-##################################
-Scratch..
+well this answer is probably the calc element + custome string method.
 
 operand -> element 
 process for write -> form & [list:java base] - thinking about recurrence units div,tr,td...
