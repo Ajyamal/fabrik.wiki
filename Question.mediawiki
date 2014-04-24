@@ -8,7 +8,7 @@ Fab 3.0.8-3.1b
 [ ] Be able to store the data to multi column by using Multi Selection on ?
  A: No, they can not.
  ->hint:json,php I v seen in somewhere.
-[ ] I want to make the Upsert Schema to ride on cron, Can we do it ?
+[ ] I want to make the Upsert Schema to ride on cron,Can we do it ?
 [ ] Why Upser does not have a window for any condition setting as creansing data.
 [ ] How to design the access control for my data ? 
  ->it depend on a design of user profile or all DB structure.
@@ -17,8 +17,7 @@ Fab 3.0.8-3.1b
 [] How to set field id like c001 ?
  A: hint1) http://en.latindevelopers.com/ivancp/2012/simulating-sequences-in-mysql/
     hint2) Fetch with php after loading the data. https://github.com/Fabrik/fabrik/issues/668
-[] Guessing that calculating a unit of repeated elements is for only repeatable on a grouping meta?
-   Not for table join ?
+[] Guessing that calculating a unit of repeated elements is for only repeatable on a grouping meta? Not for table join ?
  -> [X] I guess that how do we count the joined elements. So it would be needed a java script ....
        A: to wait 
  -> [X] Repeating Groups was able to have until 1 stratum, but my database had 3 stratum....
