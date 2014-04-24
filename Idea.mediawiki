@@ -6,6 +6,13 @@ Trigger(for log & pk-fk)
 
 ADD FOREIGN KEY(watch the P&C \ it is difficult to dump)
 
+grouped calculation
+<code>
+SELECT ProductID, Sum(Quantity)"
+FROM "Order Details"
+GROUP BY ProductID
+HAVING Sum(Quantity) >= 100 need to put a HAVING after group by
+</code>
 ======Submission Method
 
   ↪ (find)select
