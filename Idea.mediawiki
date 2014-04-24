@@ -1,3 +1,4 @@
+<nowiki>
 Scratching..
 ======tec memo
 MySQL ENUM(for selection).eg'YEAR','QUARTER','MONTH','DAY','HOUR','MINUTE','WEEK','YEAR_MONTH','DAY_HOUR','DAY_MINUTE'
@@ -88,3 +89,4 @@ Table
 be continue...
 ¬(Form ⇔ Group)
 html(Spread,simple,...),pdf,email,javascript....
+</nowiki>
