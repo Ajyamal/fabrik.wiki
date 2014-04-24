@@ -1,41 +1,41 @@
-
 Scratching..
-#======tec memo
+;tec memo
  MySQL ENUM(for selection).eg'YEAR','QUARTER','MONTH','DAY','HOUR','MINUTE','WEEK','YEAR_MONTH','DAY_HOUR','DAY_MINUTE'
  Trigger(for log & pk-fk)
  ADD FOREIGN KEY(watch the P&C \ it is difficult to dump)
 
-grouped calculation
+;grouped calculation
 <code>
 SELECT ProductID, Sum(Quantity)"
 FROM "Order Details"
 GROUP BY ProductID
 HAVING Sum(Quantity) >= 100 need to put a HAVING after group by
 </code>
-#======Submission Method
 
+;Submission Method
   ↪ (find)select
          ↪ (edit)update,delete
   ↪ (new)insert
 
-#======Permission Method
-=======owner 
+;Permission Method
+owner 
  0 None 
  1 read
  2 write
  3 read,write
  4 read,write,delete
-#=======group 
+group 
  0 None 
  1 read
  2 write
  3 read,write
  4 read,write,delete
-#========group bridge
+group bridge
  1 GPa
  2 GPb:GPc
  3 GPc
-#======Entry form in the List -> trial,
+
+;Entry form in the List -> trial,
 <p>default value at element, set as my meta in it. And make a dummy field, then only raw value is picked up by php or java script.</p>
 <code>
 return 
@@ -47,7 +47,7 @@ return
 .'</form>' ;
 </code>
 
-#======SQL Procedure? For update or insert all data without submitting
+;SQL Procedure? For update or insert all data without submitting
  Trigger: php or java script.
  hmhm.
  well this answer is probably the calc element + custome string method.
@@ -61,7 +61,7 @@ hmm....
 Form (html form)
 ::-> php(submission func + eval) -> sql
 
-#======Submission Method
+;Submission Method
 Import (html form)
 ::-> php(import func) -> php(submission func + eval) -> sql - submission func was passed though or not? 
 
@@ -73,7 +73,7 @@ Collectlly,
  Pointer - should be floating above mysql.
  View - type of list,form,detail, whatever.
 
-#Logical Encording...
+;Logical Encording...
 
  Table ∋ Elements 
  Group ∋ Elements
