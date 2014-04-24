@@ -1,11 +1,12 @@
 Scratching..
 ;Tec memo
-*MySQL ENUM(for selection).eg'YEAR','QUARTER','MONTH','DAY','HOUR','MINUTE','WEEK','YEAR_MONTH','DAY_HOUR','DAY_MINUTE'
+*MySQL ENUM(for selection)
+ eg'YEAR','QUARTER','MONTH','DAY','HOUR','MINUTE','WEEK','YEAR_MONTH','DAY_HOUR','DAY_MINUTE'
 *Trigger(for log & pk-fk)
 *ADD FOREIGN KEY(watch the P&C \ it is difficult to dump)
 *SQL Procedure? For update or insert all data without submitting
  Trigger: php or java script.
- hmhm.
+hmhm.
  well this answer is probably the calc element + custom string method.
 
 ;Grouped calculation
@@ -40,7 +41,7 @@ group bridge
  3 GPc
 
 ;Entry form in the List -> trial,
-<p>default value at element, set as my meta in it. And make a dummy field, then only raw value is picked up by php or java script.</p>
+ <p>default value at element, set as my meta in it. And make a dummy field, then only raw value is picked up by php or java script.</p>
 <code>
 return 
 '<form>'
@@ -68,20 +69,20 @@ hmm.... yes this is Abstract desgin maybe, however why does it be made with a br
 ::::::::3.1d has cleaned codes to the J! style.
 
 Collectlly,
- *Table- one of method for grouping against the elements.
- *Group - kind of Hub, mapper and join is one of them.
- *View - type of list,form,detail, whatever.
- *Pointer - should be floating above mysql.
- ----
- #Element
- #Table
- #View
- ##form_line(line element on html) : media type - html,pdf,email....
- ##form_list(line element on html) : media type - html,pdf,email....
- ##form_line(block element on html) : media type - html,pdf,email....
- ##form_list(block element on html) : media type - html,pdf,email....
- ##<del>detail<del>, -> can control on element read only or not ? 
- #
+*Table- one of method for grouping against the elements.
+*Group - kind of Hub, mapper and join is one of them.
+*View - type of list,form,detail, whatever.
+*Pointer - should be floating above mysql.
+----
+#Element
+#Table
+#View
+##form_line(line element on html) : media type - html,pdf,email....
+##form_list(line element on html) : media type - html,pdf,email....
+##form_line(block element on html) : media type - html,pdf,email....
+##form_list(block element on html) : media type - html,pdf,email....
+##<del>detail<del>, -> can control on element read only or not ? 
+#
 hmm...
 
 ;Logical Encording...
