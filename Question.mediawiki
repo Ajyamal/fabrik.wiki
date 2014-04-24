@@ -3,7 +3,7 @@ Fab 3.0.8-3.1b
 'Not be able'
 
 [ ] Rihgt join Collect work ? that's habit seems to be Left join.
- 
+ A: RDBS ought to design atomic records by each tables, so this is ok, maybe? 
 [ ] Be able to use CanUpdateRow with Dropdown which has Multi Selection ?
  A: No, they can not.
 [ ] Be able to store the data to multi column by using Multi Selection on?
