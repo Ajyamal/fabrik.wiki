@@ -1,10 +1,14 @@
 Scratching..
-;tec memo
- MySQL ENUM(for selection).eg'YEAR','QUARTER','MONTH','DAY','HOUR','MINUTE','WEEK','YEAR_MONTH','DAY_HOUR','DAY_MINUTE'
- Trigger(for log & pk-fk)
- ADD FOREIGN KEY(watch the P&C \ it is difficult to dump)
+;Tec memo
+*MySQL ENUM(for selection).eg'YEAR','QUARTER','MONTH','DAY','HOUR','MINUTE','WEEK','YEAR_MONTH','DAY_HOUR','DAY_MINUTE'
+*Trigger(for log & pk-fk)
+*ADD FOREIGN KEY(watch the P&C \ it is difficult to dump)
+*SQL Procedure? For update or insert all data without submitting
+ Trigger: php or java script.
+ hmhm.
+ well this answer is probably the calc element + custom string method.
 
-;grouped calculation
+;Grouped calculation
 <code>
 SELECT ProductID, Sum(Quantity)"
 FROM "Order Details"
@@ -47,15 +51,10 @@ return
 .'</form>' ;
 </code>
 
-;SQL Procedure? For update or insert all data without submitting
- Trigger: php or java script.
- hmhm.
- well this answer is probably the calc element + custome string method.
-
- operand -> element 
- process for write -> form & [list:java base] - thinking about recurrence units div,tr,td...
- precess for read -> list & detail 
-
+;Fabrik Structure
+ *operand <=> element 
+ *process for write <=> form & [list:java base] - thinking about recurrence units div,tr,td...
+ *precess for read <=> list & detail 
 hmm....
 
 Form (html form)
