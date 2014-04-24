@@ -24,7 +24,7 @@ Fab 3.0.8-3.1b
     hint2) Fetch with php after loading the data. https://github.com/Fabrik/fabrik/issues/668
 [] Guessing that calculating a unit of repeated elements is for only repeatable on a grouping meta? Not for table join ?
  -> [X] I guess that how do we count the joined elements. So it would be needed a java script ....
-       A: to wait 
+       A: to wait, or Implement of Trigger on mysql and , count Insert action.
  -> [X] Repeating Groups was able to have until 1 stratum, but my database had 3 stratum....
        A: hint1) Using a related link
 
