@@ -1,6 +1,6 @@
 Scratching..
 ======tec memo
-MySQL ENUM(for selection), Trigger(for log), ADD FOREIGN KEY(watch the P&C \ it is difficult to dump)
+MySQL ENUM(for selection), Trigger(for log & pk-fk), ADD FOREIGN KEY(watch the P&C \ it is difficult to dump)
 
 ======Submission Method
 
