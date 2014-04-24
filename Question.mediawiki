@@ -2,7 +2,7 @@ Fab 3.0.8-3.1b
 
 'Remain'
 
-[] Transaction, if there is The Joined Tables, How is it working under the Fabrik.
+[] Transaction, if there is The Joined Tables on Updating, How is it working under the Fabrik.
  
 [ ] Rihgt join Collect work ? that's habit seems to be Left join.
  A: RDBMS ought to design atomic records by each tables, so this is ok, maybe? 
