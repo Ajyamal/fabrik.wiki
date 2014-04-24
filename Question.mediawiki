@@ -9,7 +9,9 @@ Fab 3.0.8-3.1b
  A: No, they can not.
  ->hint:json,php I v seen in somewhere.
 [ ] I want to make the Upsert Schema to ride on cron,Can we do it?
+ 
 [ ] Why Upser does not have a window for any condition setting as creansing data.
+ 
 [ ] How to design the access control for my data ?
  ->it depend on a design of user profile or all DB structure.
 [ ] Where should I set the hooks on the table, Which lookup scheme should create for J!user or custom user table.
