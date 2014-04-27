@@ -6,7 +6,8 @@ Fab 3.0.8-3.1b
  A:Not support Transaction.
  C:but if does not have, this makes the problem like
  http://fabrikar.com/forums/index.php?threads/row-counter.26928/
- MySQL(InnoDB) 	REPEATABLE READ is default
+ I think it is also related to counting element. And now the Counting seems to be working with Javascript, but this is not resolved. And then it makes a problem which is table join keys when it is updated or inserted by using auto increment.
+
 [] Rihgt join Collect work ? that's habit seems to be Left join.
  A: RDBMS ought to design condistency by each tables, so this is ok, maybe? 
 
