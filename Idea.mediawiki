@@ -20,7 +20,7 @@ HAVING Sum(Quantity) >= 100 need to put a HAVING after group by
 
 ;Isolation and Defective Reads on the Trasaction
 {| class="wikitable"
-| #
+|  
 | Dirty Read
 | fuzzy Read
 | Phantom read
@@ -45,6 +45,7 @@ HAVING Sum(Quantity) >= 100 need to put a HAVING after group by
 | no
 | no
 |}
+*MySQL(InnoDB) supports	[REPEATABLE READ] => Joomla supports this.
 
 ;Submission Method
   ↪ (find)select
