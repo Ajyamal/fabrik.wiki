@@ -40,11 +40,10 @@ HAVING Sum(Quantity) >= 100 need to put a HAVING after group by
 | no
 | yes
 |-
-| REPEATABLE READ
-| no
-| no
-| yes
 | SERIALIZABLE
+| no
+| no
+| no
 |}
 
 ;Submission Method
