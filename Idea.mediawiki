@@ -1,7 +1,7 @@
 Scratching..
 
 ;The thing that understood
-*Upsert =>pull the records from other table, when the current form submitted
+*Upsert =>pull a records from other table, when the current form submitted
 *Clone =>push the records to other table, when the current form submitted
 
 ;Tec memo
