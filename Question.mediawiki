@@ -4,8 +4,9 @@ Fab 3.0.8-3.1b
 
 [X] Transaction, if there is The Joined Tables on Updating, How is it working under the Fabrik.
  A:Not support Transaction.
+ C:but if does not have, this makes the problem like
+ http://fabrikar.com/forums/index.php?threads/row-counter.26928/
  MySQL(InnoDB) 	REPEATABLE READ is default
-
 [] Rihgt join Collect work ? that's habit seems to be Left join.
  A: RDBMS ought to design condistency by each tables, so this is ok, maybe? 
 
