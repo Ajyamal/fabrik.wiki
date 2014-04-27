@@ -2,26 +2,24 @@ Fab 3.0.8-3.1b
 
 'Remain'
 
-[] Transaction, if there is The Joined Tables on Updating, How is it working under the Fabrik.
+[X] Transaction, if there is The Joined Tables on Updating, How is it working under the Fabrik.
+ A:Not support Transaction.
  MySQL(InnoDB) 	REPEATABLE READ is default
-[ ] Rihgt join Collect work ? that's habit seems to be Left join.
+
+[] Rihgt join Collect work ? that's habit seems to be Left join.
  A: RDBMS ought to design condistency by each tables, so this is ok, maybe? 
-[ ] Be able to use CanUpdateRow with Dropdown which has Multi Selection ?
- A: No, they can not.
-[ ] Be able to store the data to multi column by using Multi Selection on?
- A: No, they can not.
- ->hint:json,php I v seen in somewhere.
+
 [ ] I want to make the Upsert Schema to ride on cron,Can we do it?
- 
-[ ] Why Upser does not have a window for any condition setting as creansing data.
  
 [ ] How to design the access control for my data ?
  ->it depend on a design of user profile or all DB structure.
 [ ] Where should I set the hooks on the table, Which lookup scheme should create for J!user or custom user table.
  A: hint1) http://www.ostraining.com/blog/joomla/fabrik-user-registration-form/
+
 [] How to set field id like c001 ?
  A: hint1) http://en.latindevelopers.com/ivancp/2012/simulating-sequences-in-mysql/
     hint2) Fetch with php after loading the data. https://github.com/Fabrik/fabrik/issues/668
+
 [] Guessing that calculating a unit of repeated elements is for only repeatable on a grouping meta? Not for table join ?
  -> [X] I guess that how do we count the joined elements. So it would be needed a java script ....
        A: to wait, or Implement of Trigger on mysql and , count Insert action.
@@ -34,6 +32,15 @@ Or Ajax fire method could have done it along with autofill if only key field has
 Done
 ----
 'Not be able'
+ [X] Why Upsert does not have a window for any condition setting as creansing data.
+ A: I make a php codes by form plugin
+
+ [X] Be able to use CanUpdateRow with Dropdown which has Multi Selection ?
+ A: No, they can not.
+
+ [X] Be able to store the data to columns seperated by using Multi Selection on?
+ A: No, they can not.
+ ->hint:json,php I v seen in somewhere.
 
  [X]  Working on the autofill feature along with AutoComplete element in ?
 
