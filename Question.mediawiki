@@ -45,7 +45,8 @@ Done
  [X]  Working on the autofill feature along with AutoComplete element in ?
 
  [X] Be able to use the Upsert for mastering?
-    A: yeah, I think if an element is matched with something of KEY value,this will work...on a submitting action (maybe required to be submit).
+    A: <del>yeah, I think if an element is matched with something of KEY value,this will work...on a submitting action (maybe required to be submit)</del>.
+   Upsert is pulling a records from other table.
 
  [X] Be able to to save the data to multi table with Upsert ? like cp command of unix (hardcopy).
     A: No I can not do it. Only One to One.  
