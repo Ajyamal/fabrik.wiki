@@ -6,7 +6,11 @@ Scratching..
  table lock > execution of sql > Unlock > all of update 
 *innoDB
  execution of sql > commit > all of update > done
-                                           > error > rollback > need to get back to the beginning of transaction
+                                           > error > rollback > need to get back to the beginning of 
+ lock on reading
+
+
+transaction
 
 ;The thing that understood
 *Upsert =>pull a records from other table, when the current form submitted
