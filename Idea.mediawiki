@@ -10,12 +10,17 @@ Scratching..
  *execution of sql > commit > all of update > done
                                            > error > rollback > need to get back to the beginning of transaction
  *innoDB may cause a dead lock and lock timeout
-
-;Lock on reading
+ *Lock a line on reading　explicitly
  share mode 	SELECT .. FROM .. LOCK IN SHARE MODE
  Isolated mode	SELECT .. FROM .. FOR UPDATE
+ *sequence of processing
+ 1   START TRANSACTION
+ 2   SELECT id FROM tbl_X LOCK IN SHARE MODE
+ 3   INSERT INTO tbl_X VALUES (101)
+ 4   COMMIT
+ the values 101 can not be insert
 
-;Unlok modifying
+ *Modifying lock or not
 SET [SESSION | GLOBAL] TRANSACTION ISOLATION LEVEL
 
 ;The thing that understood
@@ -41,7 +46,40 @@ HAVING Sum(Quantity) >= 100 need to put a HAVING after group by
 </code>
 
 
-;Isolation and Defective Reads on the Trasaction
+	
+トランザクション機能の有無 	 	No 	Yes
+トランザクションの分離レベル 	 	No 	4レベル
+MVCC 	Yes 	No 	Yes
+ロックのレベル 	行 	テーブル 	行
+デッドロック検出 	Yes 	No 	Yes
+参照整合性 	Yes 	No 	Yes
+
+{| class="wikitable"
+| 
+|MyISAM
+|InnoDB
+|-
+|feature
+|No
+|Yes
+|-
+|isolation level
+|No
+|4 level
+|MVCC
+|No
+|yes
+|-
+|Lock level
+|table
+|line
+|-
+|Reffelence aculation
+|No
+|Yes
+|-
+
+;Isolation and Defective Reads on the Transaction
 {| class="wikitable"
 |  
 | Dirty Read
