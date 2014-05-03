@@ -19,7 +19,6 @@ Scratching..
  3   INSERT INTO tbl_X VALUES (101)
  4   COMMIT
  the values 101 can not be insert
-
  *Modifying lock or not
 SET [SESSION | GLOBAL] TRANSACTION ISOLATION LEVEL
 
@@ -45,15 +44,7 @@ GROUP BY ProductID
 HAVING Sum(Quantity) >= 100 need to put a HAVING after group by
 </code>
 
-
-	
-トランザクション機能の有無 	 	No 	Yes
-トランザクションの分離レベル 	 	No 	4レベル
-MVCC 	Yes 	No 	Yes
-ロックのレベル 	行 	テーブル 	行
-デッドロック検出 	Yes 	No 	Yes
-参照整合性 	Yes 	No 	Yes
-
+;Transaction Feature
 {| class="wikitable"
 | 
 |MyISAM
@@ -78,6 +69,7 @@ MVCC 	Yes 	No 	Yes
 |No
 |Yes
 |-
+|}
 
 ;Isolation and Defective Reads on the Transaction
 {| class="wikitable"
