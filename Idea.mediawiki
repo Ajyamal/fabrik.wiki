@@ -57,6 +57,7 @@ HAVING Sum(Quantity) >= 100 need to put a HAVING after group by
 |isolation level
 |No
 |4 level
+|-
 |MVCC
 |No
 |yes
