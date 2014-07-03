@@ -1,4 +1,4 @@
 After Upser Setting, got a error
-
+<pre><code>
 1146 Table 'manager.Org_Name' doesn't exist SQL=INSERT INTO Org_Name SET `en` = '{Org___name_id }' 
-Maybe, DB connection parameter does not work. I specified another Database not either 'manager'.
+Maybe, DB connection parameter does not work. I specified another Database not either 'manager'.</code></pre>
