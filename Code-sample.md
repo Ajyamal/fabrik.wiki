@@ -9,7 +9,6 @@ width:200px;
 clear:left;
 border-bottom: 1px dotted #ddd;
 }
-
 .fabrikForm  dt, .fabrikForm dd.splittotal {
 clear:left;
 width: 100px;
