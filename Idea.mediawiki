@@ -50,11 +50,11 @@ HAVING Sum(Quantity) >= 100 need to put a HAVING after group by
 |MyISAM
 |InnoDB
 |-
-|feature
+|Feature
 |No
 |Yes
 |-
-|isolation level
+|Isolation level
 |No
 |4 level
 |-
@@ -76,7 +76,7 @@ HAVING Sum(Quantity) >= 100 need to put a HAVING after group by
 {| class="wikitable"
 |  
 | Dirty Read
-| fuzzy Read
+| Fuzzy Read
 | Phantom read
 |-
 | READ UNCOMMITTED
@@ -124,6 +124,8 @@ group bridge
  2 GPb:GPc
  3 GPc
 
+hmm...
+
 ;Entry form in the List -> trial,
  <p>default value at element, set as my meta in it. And make a dummy field, then only raw value is picked up by php or java script.</p>
  return 
@@ -170,30 +172,23 @@ View
  *view_line(block element on html) : media type - html,pdf,email....
  *view_list(block element on html) : media type - html,pdf,email....
 
- *<del>detail</del> -> can control on element read only or not ?
-
 group
  *group for read only element
  *group for form
  *group for view
  *group for record permission
  *group for record owner
- *group for roll <= joomla has managed
+ *group for roll based acl  <= joomla has managed maybe
 
 hmm...
 
 ;Logical Encording...
 
- Table ∋ Elements 
- Group ∋ Elements
- list ∋ group
- Form ∋ group
- Form ∈ 
- Element ∋ Field of Table
- Elements ⊆ Table
- Group ⊃ Elements 
- Table
- ¬(Form ⇔ Group)
+An Table ⇔ An Element
+
+
+
+
 hmm...
 
 
