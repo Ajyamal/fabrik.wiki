@@ -1,4 +1,4 @@
-Scratching..
+SScratching....investigate
 
 ;Transaction
 
@@ -21,28 +21,6 @@ Scratching..
  the values 101 can not be insert
  *Modifying lock or not
 SET [SESSION | GLOBAL] TRANSACTION ISOLATION LEVEL
-
-;The thing that understood
-*Upsert =>pull a records from other table, when the current form submitted
-*Clone =>push the records to other table, when the current form submitted
-
-;Tec memo
-*MySQL ENUM(for selection)
- eg'YEAR','QUARTER','MONTH','DAY','HOUR','MINUTE','WEEK','YEAR_MONTH','DAY_HOUR','DAY_MINUTE'
-*Trigger(for log & pk-fk)
-*ADD FOREIGN KEY(watch the P&C \ it is difficult to dump)
-*SQL Procedure? For update or insert all data without submitting
- Trigger: php or java script.
-hmhm.
- well this answer is probably the calc element + custom string method.
-
-;Grouped calculation
-<code>
-SELECT ProductID, Sum(Quantity)"
-FROM "Order Details"
-GROUP BY ProductID
-HAVING Sum(Quantity) >= 100 need to put a HAVING after group by
-</code>
 
 ;Transaction Feature
 {| class="wikitable"
@@ -126,27 +104,19 @@ group bridge
 
 hmm...
 
-;Entry form in the List -> trial,
- <p>default value at element, set as my meta in it. And make a dummy field, then only raw value is picked up by php or java script.</p>
- return 
- '<form>'
- .'<p>'
- .'<input type="checkbox" name="" value="1" checked="checked"> good' 
- .'<input type="checkbox" name="" value="2">bad' 
- .'</p>'
- .'</form>' ;
-
 ----
 ;Fabrik Structure
  *operand <=> element 
  *process for write <=> form & [list:java base] - thinking about recurrence units div,tr,td...
  *precess for read <=> list & detail 
+
 hmm....
 
 Form (html form)
 ::-> php(submission func + eval) -> sql
 
-;Submission Method
+;Submission Processing
+
 Import (html form)
 ::-> php(import func) -> php(submission func + eval) -> sql - submission func was passed though or not? 
 
@@ -154,13 +124,13 @@ hmm.... yes this is Abstract desgin maybe, however why does it be made with a br
 ::::::::3.1d has cleaned codes to the J! style.
 
 Collectlly,
-*Table- one of method for grouping against the elements.
-*Group - kind of Hub, mapper and join is one of them.
-*View - type of list,form,detail, whatever.
-*Pointer - should be floating above mysql.
+ *Table- one of method for grouping against the elements.
+ *Group - kind of Hub, mapper and join is one of them.
+ *View - type of list,form,detail, whatever.
+ *Pointer - should be floating above mysql.
+
 ----
-Element<br>
-Table<br>
+
 View
  *form_line(line element on html) : media type - html,pdf,email....
  *form_list(line element on html) : media type - html,pdf,email....
@@ -180,15 +150,10 @@ group
  *group for record owner
  *group for roll based acl  <= joomla has managed maybe
 
-hmm...
+Element<br>
 
-;Logical Encording...
-
-An Table ⇔ An Element
-
-
-
+Table<br>
+ *An Table ⇔ An Element !!!! Flexible Join will come on maybe.
 
 hmm...
-
 
