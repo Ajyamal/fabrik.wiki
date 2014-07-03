@@ -1,4 +1,4 @@
-### #mysql: IFNULL function
+###mysql: IFNULL function
 
 `WHERE {thistable}.subject_id = (SELECT subject_id FROM unit WHERE id = IFNULL('{unit___id}',0))`
 
@@ -38,6 +38,6 @@ document.id('group61').getElement('legend').set('text', "Im sorry Dave, I'm afra
 $radio_value = is_array($radio_value) ? $radio_value[0] : $radio_value;
 return $radio_value == '1';`
 
-### #Ordering repeated groups
+###Ordering repeated groups
 
 `http://fabrikar.com/forums/index.php?threads/ordering-repeated-groups.29074/#post-154016`
