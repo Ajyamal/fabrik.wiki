@@ -9,15 +9,15 @@ Fab 3.0.8-3.1b
 :->DBMS ought to design condistency by each tables, so this is ok, maybe? 
 
 ;I want to make the Upsert Schema to ride on cron,Can we do it?
- 
+
 ;How to design the access control for my data ?
 :->it depend on a design of user profile or all DB structure.
 
-;Where should I set the hooks on the table, Which lookup scheme should create for J!user or custom user table.
-<sub>hint1) http://www.ostraining.com/blog/joomla/fabrik-user-registration-form/
+;Where should I set the hooks on the table, Which lookup scheme should create for J!user or custom user table.<sub>hint1) http://www.ostraining.com/blog/joomla/fabrik-user-registration-form/
 </sub>
 
 How to set field id like c001 ?
+
 <sub>hint1) http://en.latindevelopers.com/ivancp/2012/simulating-sequences-in-mysql/</sub>
 <sub>hint2) Fetch with php after loading the data. https://github.com/Fabrik/fabrik/issues/668</sub>
 
