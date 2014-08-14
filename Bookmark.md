@@ -1,1 +1,6 @@
 [EMF Forms](http://marketplace.eclipse.org/content/emf-forms)
+[Using the union methods in database queries](http://docs.joomla.org/Using_the_union_methods_in_database_queries)
+[Using transactions in Joomla](http://docs.joomla.org/Using_transactions_in_Joomla)
+[Creating a custom form field type](http://docs.joomla.org/Creating_a_custom_form_field_type)
+[Inserting, Updating and Removing data using JDatabase](http://docs.joomla.org/Inserting,_Updating_and_Removing_data_using_JDatabase)
+[Jasper Studio](http://community.jaspersoft.com/project/jaspersoft-studio)
