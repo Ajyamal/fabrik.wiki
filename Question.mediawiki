@@ -24,46 +24,45 @@ Fab 3.0.8-3.1b
  
 =Done=
 
-'''<span style="color:#000000">Not be able</span>'''
+=====Not be able=====
 ;Q: Why Upsert does not have a window for any condition setting as creansing data.
  A: I make a php codes by form plugin
 
 ;Q: Be able to use CanUpdateRow with Dropdown which has Multi Selection ?
  A: No, they can not.
 
-
-<span style="color:#000000">'''Not sure'''</span>
+=====Not sure=====
 
 ;Q:Working on the autofill feature along with AutoComplete element in ?
 :->Be able to store the data to columns seperated by using Multi Selection on?
-::A: No, they can not.
-::->hint:json,php I v seen in somewhere.
+ A: No, they can not.
+:->hint:json,php I v seen in somewhere.
 
 
-<span style="color:#000000">'''Be able'''</span>
+=====Be able=====
 
 ;Q:How can I use the Upsert plugin feature that remains to establish the consistency by id?
 :-> Shift down the id field to the recieving table as appendix field ?
-::A: I have misunderstood, Simply
+ A: I have misunderstood, Simply
 
 ;Q:Transaction, if there is The Joined Tables on Updating, How is it working under the Fabrik ?
-:A: Not support Transaction.
-:->: but if does not have, this makes the problem like
-::->http://fabrikar.com/forums/index.php?threads/row-counter.26928/
-::->I think it is also related to counting element. And now the Counting seems to be working with :::Javascript, but this is not resolved. And then it makes a problem which is table join keys when it is updated or inserted by using auto increment.
-::∴　Shoud be useing the 'related link option' 
+ A: Not support Transaction.
+:-> but if does not have, this makes the problem like
+:-> http://fabrikar.com/forums/index.php?threads/row-counter.26928/
+::-> I think it is also related to counting element. And now the Counting seems to be working with Javascript, but this is not resolved. And then it makes a problem which is table join keys when it is updated or inserted by using auto increment.
+ ∴　Shoud be useing the 'related link option'
 
 ;Q: Guessing that calculating a unit of repeated elements is for only repeatable on a grouping meta? Not for table join ?
 :-> I guess that how do we count the joined elements. So it would be needed a java script ....
-:A: to wait, or Implement of Trigger on mysql and , count Insert action.
+ A: to wait, or Implement of Trigger on mysql and , count Insert action.
           →　The colne of Form plugin make a batchID, this maybe make it solve.
 :-> Repeating Groups was able to have until 1 stratum, but my database had 3 stratum....
-:A: -> Using a related link
-:∴ Shoud be useing 'Related Link option'
+ A: -> Using a related link
+ ∴ Shoud be useing 'Related Link option'
 
 ;Q: Can Update Column plugin feature modify the multi selection ?
-:A: this does not have it.
+ A: this does not have it.
 
 ;Q: Be able to to save the data to multi table with Upsert ? like cp command of unix (hardcopy).
-:A: No I can not do it. Only One to One. 
-:∴improved and solved 
+ A: No I can not do it. Only One to One. 
+ ∴improved and solved 
