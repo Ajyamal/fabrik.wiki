@@ -26,10 +26,10 @@ Fab 3.0.8-3.1b
 
 '''<span style="color:#000000">Not be able</span>'''
 ;Q: Why Upsert does not have a window for any condition setting as creansing data.
-:A: I make a php codes by form plugin
+ A: I make a php codes by form plugin
 
 ;Q: Be able to use CanUpdateRow with Dropdown which has Multi Selection ?
-:A: No, they can not.
+ A: No, they can not.
 
 
 <span style="color:#000000">'''Not sure'''</span>
