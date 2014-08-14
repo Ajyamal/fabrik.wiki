@@ -1,6 +1,11 @@
 Fab 3.0.8-3.1b
 
 =Remain=
+;Q: Can call a PHP function statement in the eval of php in a form ? Is this not saftiy otherwise ?
+<a href="http://ca.php.net/manual/en/function.eval.php">PHP: eval - Manual</a> - Caution
+The eval() language construct is very dangerous because it allows execution of arbitrary PHP code. Its use thus is discouraged. If you have carefully verified that there is no other option than to use this construct, pay special attention not to pass any user provided data into it without properly validating it beforehand.
+ -> Where Can I include into, or sub class. 
+
 ;Q: Tag on list will support a conditional filter and multi column selection?
 
 ;Q: Tag on Element is how to work? With the filter option? or The others?
