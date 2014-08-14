@@ -1,6 +1,7 @@
 Fab 3.0.8-3.1b
 
-'Remain'
+=Remain=
+[]
 
 [] Rihgt join Collect work ? that's habit seems to be Left join.
  A: RDBMS ought to design condistency by each tables, so this is ok, maybe? 
@@ -20,24 +21,23 @@ Fab 3.0.8-3.1b
 [] Does it pass the data via the my Submission of Form Proceccing, when I useed the Importing feature?
 Or Ajax fire method could have done it along with autofill if only a key field has imported ?
  
-Done
-----
-'Not be able'
+=Done=
+
+==Not be able==
  [X] Why Upsert does not have a window for any condition setting as creansing data.
  A: I make a php codes by form plugin
 
  [X] Be able to use CanUpdateRow with Dropdown which has Multi Selection ?
  A: No, they can not.
 
-
-'Not sure'
+==Not sure==
  [X]  Working on the autofill feature along with AutoComplete element in ?
 
  [X] Be able to store the data to columns seperated by using Multi Selection on?
  A: No, they can not.
  ->hint:json,php I v seen in somewhere.
 
-'Be able'
+==Be able==
 
  [X] How can I use the Upsert plugin feature that remains to establish the consistency by id?
     -> Shift down the id field to the recieving table as appendix field ?
