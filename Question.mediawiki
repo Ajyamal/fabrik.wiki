@@ -6,7 +6,7 @@ Fab 3.0.8-3.1b
 ;Q: Tag on Element is how to work? With the filter option? or The others?
 
 ;Q: Rihgt join Collect work ? that's habit seems to be Left join.
-:->DBMS ought to design condistency by each tables, so this is ok, maybe? 
+->DBMS ought to design condistency by each tables, so this is ok, maybe? 
 
 ;Q: I want to make the Upsert Schema to ride on cron,Can we do it?
 
