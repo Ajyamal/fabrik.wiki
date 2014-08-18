@@ -5,7 +5,7 @@ Scratching....investigate
  CREATE PROCEDURE procedure_name()
  ->SELECT LOCALTIME();
 2.Excute
- ->CALL procedure_name(3);
+ ->CALL procedure_name();
 *part-2
 1.Define
  delimiter //
