@@ -1,7 +1,7 @@
 Scratching....investigate
 ;Joomla calls Stored Procedure
 define the target
- $query = 'CALL createClassesWeekly('. $row->course . ',' . $sql_weekday . ',' . $info . ')';
+ $query = 'CALL procedure_name('. $row->para1 . ',' . $para2 . ',' . $para3 . ')';
 set it to the db object
  $this->_db->setQuery( $query );
 execute
