@@ -1,12 +1,12 @@
 Scratching....investigate
 ;Using a Procedure from CLI
-part-1
+*part-1
 1.Define
  CREATE PROCEDURE procedure_name()
  ->SELECT LOCALTIME();
 2.Excute
  ->CALL procedure_name(3);
-part-2
+*part-2
 1.Define
  delimiter //
  CREATE PROCEDURE procedure_name()
@@ -18,7 +18,7 @@ part-2
  ->//
  delimiter ;
 2.Excute
-:->CALL procedure_name();
+ ->CALL procedure_name();
 
 ;Sample
 http://marketplace.eclipse.org/sites/default/files/image00.png
