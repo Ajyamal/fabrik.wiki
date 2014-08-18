@@ -1,4 +1,11 @@
 Scratching....investigate
+;Joomla calls Stored Procedure
+pull the databae object
+ $query = 'CALL createClassesWeekly('. $row->course . ',' . $sql_weekday . ',' . $info . ')';
+Then set it to the db object
+ $this->_db->setQuery( $query );
+execute
+ $this->_db->query() ;
 ;Using a Procedure from CLI
 *part-1
 1.Define
