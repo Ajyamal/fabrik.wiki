@@ -1,6 +1,7 @@
 Fab 3.0.8-3.1b
 
 =Remain=
+;Q: Will Fabrik4 support Procesure of mysql ?
 ;Q: What does it means BatchID and what is ivolved in it ? And for what ?
 ;Q: Fabrik makes ISAM table, Does Fabrik had a consious with 'ALTER TABLE VOLATILE' sort of.
 ;Q: Fabrik has the optimizer(indexing) for table join ?
