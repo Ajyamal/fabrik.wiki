@@ -1,4 +1,24 @@
 Scratching....investigate
+;part-1
+1.Define a Procedure from CLI
+:CREATE PROCEDURE procedure_name()
+:->SELECT LOCALTIME();
+2.Excution
+:->CALL procedure_name(3);
+;part-2
+1.Define a Procedure from CLI
+:delimiter //
+:CREATE PROCEDURE procedure_name()
+:-> BEGIN
+:-> SELECT * FROM a_target_table WHERE category="A";
+:-> SELECT * FROM a_target_table WHERE category="B";
+:-> SELECT * FROM a_target_table WHERE category="C";
+:-> END;
+:-> //
+:delimiter ;
+2.Excution
+:->CALL procedure_name();
+
 ;Sample
 http://marketplace.eclipse.org/sites/default/files/image00.png
 
