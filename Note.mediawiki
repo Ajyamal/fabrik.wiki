@@ -1,12 +1,13 @@
 Scratching....investigate
-;part-1
-1.Define a Procedure from CLI
+;Using a Procedure from CLI
+part-1
+1.Define
  CREATE PROCEDURE procedure_name()
  ->SELECT LOCALTIME();
-2.Excution
+2.Excute
  ->CALL procedure_name(3);
-;part-2
-1.Define a Procedure from CLI
+part-2
+1.Define
  delimiter //
  CREATE PROCEDURE procedure_name()
  -> BEGIN
@@ -16,7 +17,7 @@ Scratching....investigate
  -> END;
  ->//
  delimiter ;
-2.Excution
+2.Excute
 :->CALL procedure_name();
 
 ;Sample
