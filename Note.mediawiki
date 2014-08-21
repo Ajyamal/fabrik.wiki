@@ -1,4 +1,7 @@
 Scratching....investigate
+
+;PHP class traits
+ http://php.net/manual/ja/language.oop5.traits.php
 ;Joomla calls Stored Procedure
 define the target
  $query = 'CALL procedure_name('. $row->para1 . ',' . $para2 . ',' . $para3 . ')';
