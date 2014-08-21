@@ -1,6 +1,7 @@
 Fab 3.0.8-3.1b
 
 =Remain=
+;Q: How does it Json do encoding a data for security on J!&Fab.
 ;Q: Will Fabrik4 support Procesure of mysql ?
 ;Q: What does it means BatchID and what is ivolved in it ? And for what ?
 ;Q: Fabrik makes ISAM table, Does Fabrik had a consious with 'ALTER TABLE VOLATILE' sort of.
