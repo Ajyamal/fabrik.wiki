@@ -160,32 +160,53 @@ Collectlly,
  *Table- one of method for grouping against the elements.
  *Group - kind of Hub, mapper and join is one of them.
  *View - type of list,form,detail, whatever.
- *Pointer - should be floating above mysql.
+ *Pointer - should be floating above mysql for divideing User data and System data.
 
 ----
 
 View
+IN
  *form_line(line element on html) : media type - html,pdf,email....
  *form_list(line element on html) : media type - html,pdf,email....
  *form_line(block element on html) : media type - html,pdf,email....
  *form_list(block element on html) : media type - html,pdf,email....
-
+OUT
  *view_line(line element on html) : media type - html,pdf,email....
  *view_list(line element on html) : media type - html,pdf,email....
  *view_line(block element on html) : media type - html,pdf,email....
  *view_list(block element on html) : media type - html,pdf,email....
 
-group
- *group for read only element
- *group for form
- *group for view
- *group for record permission
- *group for record owner
- *group for roll based acl  <= joomla has managed maybe
+;group
+*group for read only element
+*group for form
+*group for view
+*group for record permission
+*group for record owner
+*group for roll based acl  <= joomla has managed maybe
+*group for tags
+*whatever
 
-Element<br>
+;Element
+main data
+*namespace id
+*name
+sub data
+*created
+*modified
+*property
+*attribute
 
-Table<br>
+;Definision
+meta data
+*field
+*user
+*date
+*databasejoin
+*google
+*whatever
+
+;Table
  *An Table ⇔ An Element !!!! Flexible Join will come on maybe.
+ *Or Only One Table for User Data
 
 hmm...
