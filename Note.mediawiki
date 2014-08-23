@@ -165,12 +165,12 @@ Collectlly,
 ----
 
 View
-*IN
+*IN (new and add)
  form_line(line element on html) : media type - html,pdf,email....
  form_list(line element on html) : media type - html,pdf,email....
  form_line(block element on html) : media type - html,pdf,email....
  form_list(block element on html) : media type - html,pdf,email....
-*OUT
+*OUT (just read)
  view_line(line element on html) : media type - html,pdf,email....
  view_list(line element on html) : media type - html,pdf,email....
  view_line(block element on html) : media type - html,pdf,email....
@@ -178,10 +178,12 @@ View
 
 ;group
  group for read only element
- group for form
- group for view
- group for record permission
- group for record owner
+ group for rewritable element
+ group for form add
+ group for form unit
+ group for view unit
+ group for record permission unit
+ group for record owner unit
  group for roll based acl  <= joomla has managed maybe
  group for tags
  whatever
@@ -204,7 +206,7 @@ sub data
 **group
 
 ;Table
- *An Table ⇔ An Element !!!! Flexible Join will come on maybe.
- *Or Only One Table for User Data
+ A.One Table Name ⇔ One Element Name -> Flexible Join but make a bunch of join statements.
+ B.Only One Table for User Data -> 
 
 hmm...
