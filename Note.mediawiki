@@ -194,16 +194,14 @@ sub data
 *created
 *modified
 *property
+**field
+**user
+**date
+**databasejoin
+**google
+**whatever
 *attribute
-
-;Definision
-meta data
-*field
-*user
-*date
-*databasejoin
-*google
-*whatever
+**group
 
 ;Table
  *An Table ⇔ An Element !!!! Flexible Join will come on maybe.
