@@ -163,20 +163,25 @@ Collectlly,
  *Pointer - should be floating above mysql for divideing User data and System data.
 
 ----
-
 View
-*IN (new and add)
+Object
+*IN (write)
  form_line(line element on html) : media type - html,pdf,email....
  form_list(line element on html) : media type - html,pdf,email....
  form_line(block element on html) : media type - html,pdf,email....
  form_list(block element on html) : media type - html,pdf,email....
-*OUT (just read)
+*OUT (read)
  view_line(line element on html) : media type - html,pdf,email....
  view_list(line element on html) : media type - html,pdf,email....
  view_line(block element on html) : media type - html,pdf,email....
  view_list(block element on html) : media type - html,pdf,email....
 
 ;group
+object data
+*namespace id
+*group name
+
+meta data
  group for read only element
  group for rewritable element
  group for form add
@@ -189,10 +194,10 @@ View
  whatever
 
 ;Element
-main data
+object data
 *namespace id
 *name
-sub data
+meta data
 *created
 *modified
 *property
@@ -209,4 +214,16 @@ sub data
  A.One Table Name ⇔ One Element Name -> Flexible Join but make a bunch of join statements.
  B.Only One Table for User Data -> 
 
+model
+  IN (dynamic,static)
+  OUT(dynamic,static)
+
+Controler
+  IO(access,permmision)
+  Connection
+  Process
+  cahce
+  buffer
+  tmp
+  
 hmm...
