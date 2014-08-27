@@ -1,12 +1,20 @@
 ;Model
-IN (dynamic,static)
-OUT(dynamic,static)
+*IN
+**dynamic
+**static)
+*OUT
+**dynamic
+**static
 
 ;View
-Object(IN)
-*line: meta(media type) - html,Html5,javascript,pdf,email....
-*block:meta(media type) - html,Html5,javascript,pdf,email....
-*grid(X,Y): meta(media type) - Html5,javascript,pdf
+Object(IN),(OUT)
+*view id
+*name
+Meta
+*layout : line,block,grid(X,Y)
+*color : pink
+*mediatype : html,html5,javascript,pdf,email....
+
 Object(OUT)
 *line: meta(media type) - html,Html5,javascript,pdf,email....
 *block:meta(media type) - html,Html5,javascript,pdf,email....
