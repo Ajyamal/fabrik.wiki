@@ -1,13 +1,13 @@
 ;View
 IN
-*Objec
+*Object
 **view id
 **name
 *Meta
 **layout : cell,line,block,grid(X,Y)
 **mediatype : html,html5,javascript,pdf,email....
 OUT
-*Objec
+*Object
 **view id
 **name
 *Meta
