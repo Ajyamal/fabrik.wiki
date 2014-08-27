@@ -43,18 +43,19 @@ Meta
 ;Space(group of metapha)
 Object
 *space id
-*name
+*name(element,form,view,record,file,ACL.permission)
 Meta
-*element(read only,write at once,rewritable)
-*form(serach,new,edit)
-*view(search,new,edit)
-*file permission(R,W,RW,RWD)
-*ACLR for record
-*ACLV for view
-*ACLO for operater
-*tags
-*whatever
-
+*property
+**element(read only,write at once,rewritable)
+**form(serach,new,edit)
+**view(search,new,edit)
+**file permission(R,W,RW,RWD)
+**ACLR for record
+**ACLV for view
+**ACLO for operater
+**tags
+*Attribe
+**group
 ;Element
 Object
 *element id
