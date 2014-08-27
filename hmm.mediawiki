@@ -79,9 +79,7 @@ B.Only One Table for User Data
 ;Controler
 *IO(access roll, file permmision)
 *Connection (PDO,Joomla)
-*cahce
-*buffer
-*tmp
+*Memory(cahce,buffe,tmp)
 
 ;Magician
 *Render (setter,gettter,sorter,generator,modifier,calculator,encoder,decorder,optimizer)
