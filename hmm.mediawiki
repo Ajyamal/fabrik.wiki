@@ -70,6 +70,7 @@ Meta
 **whatever
 *attribute
 **group
+**space
 *format
 **datatype
 
@@ -89,6 +90,8 @@ Meta
 **tags
 *Attribe
 **group
+**space
+
 ;Table
 A.One Table Name ⇔ One Element Name
  -> Flexible Join but make a bunch of join statements.
