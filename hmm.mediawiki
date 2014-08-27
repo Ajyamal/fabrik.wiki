@@ -20,9 +20,9 @@ Object
 *group id
 *name
 Meta
-*elementA and B
-*elementA and C
-*elementD and E
+*elA:elB:elC:...
+*elB:elG
+*elG:elX
 *whatever
 
 ;Space(group of metapha)
