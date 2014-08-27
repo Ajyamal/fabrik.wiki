@@ -62,13 +62,16 @@ B.Only One Table for User Data ->
 ;Controler
 *IO(access roll, file permmision)
 *Connection (PDO,Joomla)
-*Render (setter,gettter,sorter,generator,modifier,calculator,encoder,decorder,optimizer)
-*Storer (setter,gettter,sorter,generator,modifier,calculator,encoder,decorder,optimizer)
-*reBuilder(data tree,data reclurcive...) 
-*Process (prepear,threader,modifier,excution,error,debug)
-*File generated (json,xml)
 *cahce
 *buffer
 *tmp
+
+;Magician
+*Render (setter,gettter,sorter,generator,modifier,calculator,encoder,decorder,optimizer)
+*Storer (setter,gettter,sorter,generator,modifier,calculator,encoder,decorder,optimizer)
+*reBuilder(data tree,data format...) 
+*Process (prepear,threader,modifier,excution,error,debug)
+*File generated (json,xml)
+
   
 hmm...
