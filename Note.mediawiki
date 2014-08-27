@@ -163,21 +163,22 @@ Collectlly,
  *Pointer - should be floating above mysql for divideing User data and System data.
 
 ----
+model
+  IN (dynamic,static)
+  OUT(dynamic,static)
+
 View
-Object
-*IN (write)
- form_line(line element on html) : media type - html,pdf,email....
- form_list(line element on html) : media type - html,pdf,email....
- form_line(block element on html) : media type - html,pdf,email....
- form_list(block element on html) : media type - html,pdf,email....
-*OUT (read)
- view_line(line element on html) : media type - html,pdf,email....
- view_list(line element on html) : media type - html,pdf,email....
- view_line(block element on html) : media type - html,pdf,email....
- view_list(block element on html) : media type - html,pdf,email....
+Object data(IN)
+ line: media type - html,Html5,javascript,pdf,email....
+ block: media type- html,Html5,javascript,pdf,email....
+ grid(X,Y): media type - Html5,javascript,pdf
+Object data(OUT)
+ line: media type - html,Html5,javascript,pdf,email....
+ block: media type- html,Html5,javascript,pdf,email....
+ grid(X,Y): media type - Html5,javascript,pdf
 
 ;group
-object data
+Object data
 *namespace id
 *group name
 
@@ -194,7 +195,7 @@ meta data
  whatever
 
 ;Element
-object data
+Object data
 *namespace id
 *name
 meta data
@@ -214,14 +215,13 @@ meta data
  A.One Table Name ⇔ One Element Name -> Flexible Join but make a bunch of join statements.
  B.Only One Table for User Data -> 
 
-model
-  IN (dynamic,static)
-  OUT(dynamic,static)
-
 Controler
   IO(access,permmision)
-  Connection
-  Process
+  Connection (PDO,Joomla)
+  Render (setter,gettter,sorter,generator,modifier,calculator,encoder,decorder,optimizer)
+  Storer (setter,gettter,sorter,generator,modifier,calculator,encoder,decorder,optimizer)
+  Process (prepear,modifier,excution,error,debug)
+  File generated (json,xml)
   cahce
   buffer
   tmp
