@@ -104,4 +104,19 @@ B.Only One Table for User Data
 *Process (prepear,threader,modifier,excution,error,debug)
 *File generated (json,xml)
 
+;Meta History 
+*view
+*form
+*element
+*group
+*control
+*magician
+
+;User History 
+*view
+*form
+*element
+*group
+
+
 hmm...
