@@ -2,7 +2,7 @@
 IN (dynamic,static)
 OUT(dynamic,static)
 
-View
+;View
 Object(IN)
 *line: meta(media type) - html,Html5,javascript,pdf,email....
 *block:meta(media type) - html,Html5,javascript,pdf,email....
