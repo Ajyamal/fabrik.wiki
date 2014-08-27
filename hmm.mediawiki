@@ -1,34 +1,34 @@
 ;Model
-*IN
-**dynamic
-***view
-***controller
-**static)
-***view
-***controller
-*OUT
-**dynamic
-***view
-***controller
-**static
-***view
-***controller
+IN
+*dynamic
+**view
+**controller
+*static)
+**view
+**controller
+OUT
+*dynamic
+**view
+**controller
+*static
+**view
+**controller
 
 ;View
-*IN
+IN
 Objec
-**view id
-**name
+*view id
+*name
 Meta
-**layout : cell,line,block,grid(X,Y)
-**mediatype : html,html5,javascript,pdf,email....
-*OUT
+*layout : cell,line,block,grid(X,Y)
+*mediatype : html,html5,javascript,pdf,email....
+OUT
 Objec
-**view id
-**name
+*view id
+*name
 Meta
-**layout : cell,line,block,grid(X,Y)
-**mediatype : html,html5,javascript,pdf,email....
+*layout : cell,line,block,grid(X,Y)
+*mediatype : html,html5,javascript,pdf,email....
 
 ;Group(relation of records)
 Object
