@@ -12,10 +12,20 @@ Object(OUT)
 *block:meta(media type) - html,Html5,javascript,pdf,email....
 *grid(X,Y): meta(media type) - Html5,javascript,pdf
 
-;group
+;Group
 Object
-*namespace id
-*group name
+*group id
+*name
+Meta
+*elementA and B
+*elementA and C
+*elementD and E
+*whatever
+
+;Space
+Object
+*space id
+*name
 Meta
 *read only element
 *rewritable element
@@ -54,6 +64,7 @@ B.Only One Table for User Data ->
 *Connection (PDO,Joomla)
 *Render (setter,gettter,sorter,generator,modifier,calculator,encoder,decorder,optimizer)
 *Storer (setter,gettter,sorter,generator,modifier,calculator,encoder,decorder,optimizer)
+*reBuilder(data tree,data reclurcive...) 
 *Process (prepear,threader,modifier,excution,error,debug)
 *File generated (json,xml)
 *cahce
