@@ -70,6 +70,9 @@ Meta
 **whatever
 *attribute
 **group
+*format
+**datatype
+
 ;"Space(group of metapha)" -> include to element?
 Object
 *space id
@@ -93,6 +96,7 @@ B.Only One Table for User Data
  -> 
 
 ;Controler
+;Track
 *IO(access roll, file permmision)
 *Connection (PDO,Joomla)
 *Memory(cahce,buffe,tmp)
