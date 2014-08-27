@@ -15,11 +15,6 @@ Meta
 *color : pink
 *mediatype : html,html5,javascript,pdf,email....
 
-Object(OUT)
-*line: meta(media type) - html,Html5,javascript,pdf,email....
-*block:meta(media type) - html,Html5,javascript,pdf,email....
-*grid(X,Y): meta(media type) - Html5,javascript,pdf
-
 ;Group
 Object
 *group id
@@ -30,25 +25,22 @@ Meta
 *elementD and E
 *whatever
 
-;Space
+;Space(group of metapha)
 Object
 *space id
 *name
 Meta
-*read only element
-*rewritable element
-*form add
-*form unit
-*view unit
-*record permission unit
-*record owner unit
+*element(read only,rewritable)
+*form(serach,new,edit,unit)
+*view(search,new,edit,unit)
+*file permission
 *roll based acl  <= joomla has managed maybe
 *tags
 *whatever
 
 ;Element
 Object
-*namespace id
+*element id
 *name
 Meta
 *created
