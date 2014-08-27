@@ -1,10 +1,18 @@
 ;Model
 *IN
 **dynamic
+***view
+***controller
 **static)
+***view
+***controller
 *OUT
 **dynamic
+***view
+***controller
 **static
+***view
+***controller
 
 ;View
 Object(IN),(OUT)
@@ -15,7 +23,7 @@ Meta
 *color : pink
 *mediatype : html,html5,javascript,pdf,email....
 
-;Group
+;Group(relation of records)
 Object
 *group id
 *name
@@ -30,11 +38,13 @@ Object
 *space id
 *name
 Meta
-*element(read only,rewritable)
-*form(serach,new,edit,unit)
-*view(search,new,edit,unit)
-*file permission
-*roll based acl  <= joomla has managed maybe
+*element(read only,write at once,rewritable)
+*form(serach,new,edit)
+*view(search,new,edit)
+*file permission(R,W,RW,RWD)
+*ACLR for record
+*ACLC for view
+*ACLH for handler
 *tags
 *whatever
 
@@ -43,8 +53,6 @@ Object
 *element id
 *name
 Meta
-*created
-*modified
 *property
 **field
 **user
@@ -56,8 +64,10 @@ Meta
 **group
 
 ;Table
-A.One Table Name ⇔ One Element Name -> Flexible Join but make a bunch of join statements.
-B.Only One Table for User Data -> 
+A.One Table Name ⇔ One Element Name
+ -> Flexible Join but make a bunch of join statements.
+B.Only One Table for User Data
+ -> 
 
 ;Controler
 *IO(access roll, file permmision)
@@ -73,5 +83,4 @@ B.Only One Table for User Data ->
 *Process (prepear,threader,modifier,excution,error,debug)
 *File generated (json,xml)
 
-  
 hmm...
