@@ -1,3 +1,8 @@
+;Long tail and big table metapha
+id,element - form,view,space,control,group,magician,history parm... 
+----------
+
+
 ;View
 IN
 *Object
