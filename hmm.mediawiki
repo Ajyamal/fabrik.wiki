@@ -15,13 +15,20 @@
 ***controller
 
 ;View
-Object(IN),(OUT)
-*view id
-*name
+*IN
+Objec
+**view id
+**name
 Meta
-*layout : line,block,grid(X,Y)
-*color : pink
-*mediatype : html,html5,javascript,pdf,email....
+**layout : cell,line,block,grid(X,Y)
+**mediatype : html,html5,javascript,pdf,email....
+*OUT
+Objec
+**view id
+**name
+Meta
+**layout : cell,line,block,grid(X,Y)
+**mediatype : html,html5,javascript,pdf,email....
 
 ;Group(relation of records)
 Object
@@ -43,8 +50,8 @@ Meta
 *view(search,new,edit)
 *file permission(R,W,RW,RWD)
 *ACLR for record
-*ACLC for view
-*ACLH for handler
+*ACLV for view
+*ACLO for operater
 *tags
 *whatever
 
