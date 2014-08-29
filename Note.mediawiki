@@ -1,5 +1,8 @@
 Scratching....investigate
 
+;Reset number of id when a record was deleted
+ALTER TABLE table_name AUTO_INCREMENT = 1
+
 ;PHP class traits
  http://php.net/manual/ja/language.oop5.traits.php
 ;Joomla calls Stored Procedure
