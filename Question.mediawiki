@@ -1,35 +1,23 @@
 Fab 3.0.8-3.1b
 
 =Remain=
-; How to make submisson form of quick responsible.
-; What is the main purpose about 'onafterProcess' in submission form.
-; How does it Json do encoding a data for security on J!&Fab.
+; How to make submisson form of quick responsible ?
+; How does it Json do encoding a data for security on J!&Fab ?
 ; Will Fabrik4 support Procesure of mysql ?
-; Fabrik makes ISAM table, Does Fabrik had a consious with 'ALTER TABLE VOLATILE' sort of.
+; Fabrik makes ISAM table, Does Fabrik had a consious with 'ALTER TABLE VOLATILE' sort of ?
 ; Fabrik has the optimizer(indexing) for table join ?
 ; Fabrik form plugin get to out of product at Fabrik4 ?
  -> will be these rewritten by javascript ?
-; Can get the value of statement which is 'edit' or 'new' to a custom code on the from plugin?
-
-; Can call a PHP function statement in the eval of php in a form ? Is this not saftiy otherwise ?
-<a href="http://ca.php.net/manual/en/function.eval.php">PHP: eval - Manual</a> - Caution
-The eval() language construct is very dangerous because it allows execution of arbitrary PHP code. Its use thus is discouraged. If you have carefully verified that there is no other option than to use this construct, pay special attention not to pass any user provided data into it without properly validating it beforehand.
--> Where Can I include into, or sub class. 
-->This would be sanitized tail codes.
-
-; Rihgt join Collect work ? that's habit seems to be Left join.
- ->DBMS ought to design condistency by each tables, so this is ok, maybe? 
-
+; Can get the value of statement which is 'edit' or 'new' to a custom code on the from plugin ?
+; Rihgt join Collect work ? that's habit seems to be Left join ?
+ ->DBMS ought to design condistency by each tables, so this is ok, maybe ? 
 ; How to design the access control for my data ?
- ->it depend on a design of user profile or all DB structure.
-
-; Where should I set the hooks on the table, Which lookup scheme should create for J!user or custom user table.
+ ->it depend on a design of user profile or all DB structure ?
+; Where should I set the hooks on the table, Which lookup scheme should create for J!user or custom user table ?
  -> http://www.ostraining.com/blog/joomla/fabrik-user-registration-form/
-
 ; How to set field id like c001 ?
 -> http://en.latindevelopers.com/ivancp/2012/simulating-sequences-in-mysql/</sub>
 -> Fetch with php after loading the data. https://github.com/Fabrik/fabrik/issues/668</sub>
-
 ;Does it pass the data via the my Submission of Form Proceccing, when I useed the Importing feature? Or Ajax fire method could have done it along with autofill if only a key field has imported ?
 
 =DO=
@@ -37,14 +25,15 @@ The eval() language construct is very dangerous because it allows execution of a
  -> Just try it
 ;I want to make the Pivot Schema to ride on cron,Can we do it?
  -> Just try it
-;Why Upsert does not have a window for any condition setting as creansing data.
+;Why Upsert does not have a window for any condition setting as creansing data ?
  A: I make a php codes by form plugin
+; What is the main purpose about 'onafterProcess' in submission form ?
+ -> clone plugin is useed afterProcess. Reffer it.
  
 =Done=
 =====Not be able=====
 ;Be able to use CanUpdateRow with Dropdown which has Multi Selection ?
  No, they can not.
-
 ;Transaction, if there is The Joined Tables on Updating, How is it working under the Fabrik ?
  Not support Transaction.
  -> but if does not have, this makes the problem like
@@ -53,19 +42,21 @@ The eval() language construct is very dangerous because it allows execution of a
  ∴　Shoud be useing the 'related link option'
 
 =====Not sure=====
-
 ;Working on the autofill feature along with AutoComplete element in ?
  ->Be able to store the data to columns seperated by using Multi Selection on?
  No, they can not.
  ->hint:json,php I v seen in somewhere.
-
+; Can call a PHP function statement in the eval of php in a form ? Is this not saftiy otherwise ?
+<a href="http://ca.php.net/manual/en/function.eval.php">PHP: eval - Manual</a> - Caution
+The eval() language construct is very dangerous because it allows execution of arbitrary PHP code. Its use thus is discouraged. If you have carefully verified that there is no other option than to use this construct, pay special attention not to pass any user provided data into it without properly validating it beforehand.
+-> Where Can I include into, or sub class. 
+->This would be sanitized tail codes.
 =====Be able=====
 ;Tag on List will support a conditional filter and multi column selection?
  ->This works as javascript filter.Only One field is enable. 
 ;Tag on Element is how to work? With the filter option? or The others? Only with Module ?
  ->This will send a URI adress which contains filter parameters.
  ->So this will be possible to be filtering with multiple parameter.
-
 ;What does it means BatchID and what is ivolved in it ? And for what ?
  kinda groping.
  -> I make a counter as ordering, and auto selection of dropdown lists.
