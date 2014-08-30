@@ -27,14 +27,12 @@ IN
 **group
 **space
 **controller
-**Magician
 *static)
 **form(list.line,detail....)
 **element
 **group
 **space
 **controller
-**Magician
 OUT
 *dynamic
 **view(list.line,detail....)
@@ -42,14 +40,12 @@ OUT
 **element
 **group
 **space
-**Magician
 *static
 **view(list.line,detail....)
 **controller
 **element
 **group
 **space
-**Magician
 
 ;Group(relation of records)
 Object
@@ -79,15 +75,15 @@ Meta
 *format
 **datatype
 
-;"Space(group of metapha)" -> include to element?
+;"Space(group of metapha)" -> include to element as long tail or tag?
 Object
 *space id
-*name(element,form,view,record,file,ACL.permission)
+*name
 Meta
 *property
 **element(read only,write at once,rewritable)
-**form(serach,new,edit)
-**view(search,new,edit)
+**form
+**view
 **file permission(R,W,RW,RWD)
 **ACLR for record
 **ACLV for view
@@ -100,21 +96,22 @@ Meta
 ;Table
 A.One Table Name ⇔ One Element Name
  -> Flexible Join but make a bunch of join statements.
+ -> Can join ON PHP.
 B.Only One Table for User Data
- -> 
+ -> If bigtable which is on mysql was avariable?
 
 ;Controler
 ;Track
 *IO(access roll, file permmision)
 *Connection (PDO,Joomla)
-*Memory(cahce,buffe,tmp)
+*Memory(cahce,buffer,tmp)
 
 ;Magician
 *Render (setter,gettter,sorter,generator,modifier,calculator,encoder,decorder,optimizer)
 *Storer (setter,gettter,sorter,generator,modifier,calculator,encoder,decorder,optimizer)
 *reBuilder(data tree,data format...) 
-*Process (prepear,threader,modifier,excution,error,debug)
 *File generated (json,xml)
+*Process (prepear,threader,modifier,excution,error,debug)
 
 ;Meta History 
 *view
