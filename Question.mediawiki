@@ -5,7 +5,7 @@ Fab 3.0.8-3.1b
 ;Q: What is the main purpose about 'onafterProcess' in submission form.
 ;Q: How does it Json do encoding a data for security on J!&Fab.
 ;Q: Will Fabrik4 support Procesure of mysql ?
-;Q: What does it means BatchID and what is ivolved in it ? And for what ?
+
 ;Q: Fabrik makes ISAM table, Does Fabrik had a consious with 'ALTER TABLE VOLATILE' sort of.
 ;Q: Fabrik has the optimizer(indexing) for table join ?
 ;Q: Fabrik form plugin get to out of product at Fabrik4 ?
@@ -17,15 +17,10 @@ Fab 3.0.8-3.1b
 The eval() language construct is very dangerous because it allows execution of arbitrary PHP code. Its use thus is discouraged. If you have carefully verified that there is no other option than to use this construct, pay special attention not to pass any user provided data into it without properly validating it beforehand.
  -> Where Can I include into, or sub class. 
  ->This would be sanitized tail codes.
-;Q: Tag on List will support a conditional filter and multi column selection?
- -This works as javascript filter.Only One field is enable. 
-;Q: Tag on Element is how to work? With the filter option? or The others? Only with Module ?
- ->This will send a URI adress which contains filter parameters.
- ->So this will be possible to be filtering with multiple parameter.
+
 ;Q: Rihgt join Collect work ? that's habit seems to be Left join.
 ->DBMS ought to design condistency by each tables, so this is ok, maybe? 
 
-;Q: I want to make the Upsert Schema to ride on cron,Can we do it?
 
 ;Q: How to design the access control for my data ?
 :->it depend on a design of user profile or all DB structure.
@@ -38,13 +33,18 @@ The eval() language construct is very dangerous because it allows execution of a
 :-> Fetch with php after loading the data. https://github.com/Fabrik/fabrik/issues/668</sub>
 
 ;Q:Does it pass the data via the my Submission of Form Proceccing, when I useed the Importing feature? Or Ajax fire method could have done it along with autofill if only a key field has imported ?
- 
-=Done=
 
-=====Not be able=====
+
+=DO=
+;Q: I want to make the Upsert Schema to ride on cron,Can we do it?
+ -> Just try it
+;Q: I want to make the Pivot Schema to ride on cron,Can we do it?
+ -> Just try it
 ;Q: Why Upsert does not have a window for any condition setting as creansing data.
  A: I make a php codes by form plugin
-
+ 
+=Done=
+=====Not be able=====
 ;Q: Be able to use CanUpdateRow with Dropdown which has Multi Selection ?
  A: No, they can not.
 
@@ -62,26 +62,31 @@ The eval() language construct is very dangerous because it allows execution of a
  A: No, they can not.
 :->hint:json,php I v seen in somewhere.
 
-
 =====Be able=====
+;Tag on List will support a conditional filter and multi column selection?
+ -This works as javascript filter.Only One field is enable. 
+;Tag on Element is how to work? With the filter option? or The others? Only with Module ?
+ ->This will send a URI adress which contains filter parameters.
+ ->So this will be possible to be filtering with multiple parameter.
 
-;Q:How can I use the Upsert plugin feature that remains to establish the consistency by id?
-:-> Shift down the id field to the recieving table as appendix field ?
- A: I have misunderstood, Simply
-
-;Q: Guessing that calculating a unit of repeated elements is for only repeatable on a grouping meta? Not for table join ?
-:-> I guess that how do we count the joined elements. So it would be needed a java script ....
- A: to wait, or Implement of Trigger on mysql and , count Insert action.
-:<del>The clone of Form plugin make a batchID, this maybe make it solve.</del>
+;What does it means BatchID and what is ivolved in it ? And for what ?
+ kinda groping.
+ -> I make a counter as ordering, and auto selection of dropdown lists.
 :Batchid proberbly means summary of fileds? And is this for tag ?
-
+ -> Same answer.
+;How can I use the Upsert plugin feature that remains to establish the consistency by id?
+:-> Shift down the id field to the recieving table as appendix field ?
+ I have misunderstood, Simply
+;Guessing that calculating a unit of repeated elements is for only repeatable on a grouping meta? Not for table join ?
+:-> I guess that how do we count the joined elements. So it would be needed a java script ....
+ to wait, or Implement of Trigger on mysql and , count Insert action.
 :-> Repeating Groups was able to have until 1 stratum, but my database had 3 stratum....
- A: -> Using a related link
+ -> Using a related link
  ∴ Shoud be useing 'Related Link option'
 
-;Q: Can Update Column plugin feature modify the multi selection ?
- A: this does not have it.
+;Can Update Column plugin feature modify the multi selection ?
+ this does not have it.
 
-;Q: Be able to to save the data to multi table with Upsert ? like cp command of unix (hardcopy).
- A: No I can not do it. Only One to One. 
+;Be able to to save the data to multi table with Upsert ? like cp command of unix (hardcopy).
+ No I can not do it. Only One to One. 
  ∴improved and solved 
