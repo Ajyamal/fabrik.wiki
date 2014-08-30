@@ -129,4 +129,16 @@ B.Only One Table for User Data
 *group
 
 
+Fabrik working bulild flow
+1. Make a field name list with datatype
+2. import it to element world
+3. Make a group name list
+4. import it to group world
+5. drop each element to these group.
+6. 
+7. Make a Paren and child.
+8. Add property and attribe
+
+
+
 hmm...
