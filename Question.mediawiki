@@ -1,8 +1,8 @@
 Fab 3.0.8-3.1b
 
 =Remain=
-
-; How to make submisson form of quick responsible ?
+; If the sql excution resault was big, it is makes slower to processing.
+; How to make a submisson form of quick responsible ?
 ; How does it Json do encoding a data for security on J!&Fab ?
 ; Will Fabrik4 support Procesure of mysql ?
 ; Fabrik makes ISAM table, Does Fabrik had a consious with 'ALTER TABLE VOLATILE' sort of ?
