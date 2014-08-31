@@ -1,8 +1,7 @@
 Fab 3.0.8-3.1b
 
 =Remain=
-; Toggle on the list
- Find the parameter posision, and customize as preset.  
+
 ; How to make submisson form of quick responsible ?
 ; How does it Json do encoding a data for security on J!&Fab ?
 ; Will Fabrik4 support Procesure of mysql ?
@@ -31,6 +30,10 @@ Fab 3.0.8-3.1b
  A: I make a php codes by form plugin
 ; What is the main purpose about 'onafterProcess' in submission form ?
  -> clone plugin is useed afterProcess. Reffer it.
+; How to put submission php's on cache ?
+ try to rewrite to class style.
+; Toggle on the list
+ Find the parameter posision, and customize as preset.  
  
 =Done=
 =====Not be able=====
