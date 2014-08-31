@@ -1,7 +1,10 @@
 ;Long tail and big table metapha
 id,element - form,view,space,control,group,magician,history parm... 
 ----------
-
+;UI
+ajyax -form
+js(moot) -filter,navigation,l-tag
+html -list,form,detail,e-tag
 
 ;View
 IN
