@@ -96,7 +96,7 @@ Meta
 **group
 **space
 
-;Table
+;Table(entity)
 A.One Table Name ⇔ One Element Name
  -> Flexible Join but make a bunch of join statements.
  -> Can join ON PHP.
