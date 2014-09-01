@@ -55,43 +55,44 @@ Object
 *group id
 *name
 Meta
-*elA:elB:elC:...
-*elB:elG
-*elG:elX
-*whatever
+* L1  L2  L3 
+*{elA:elB:elC:...}
+*{nnn:nnn,elB:elG}
+*{nnn:nnn,nnn:nnn,elG:elX}
+*{whatever}
 
-;Element
+;Element(free space)
 Object
 *element id
 *name
 Meta
 *property
-**field
-**user
-**date
-**databasejoin
-**google
-**whatever
+**field{x:y,....}
+**user{x:y,....}
+**date{x:y,....}
+**databasejoin{x:y,....}
+**google{x:y,....}
+**whatever{x:y,....}
 *attribute
 **group
 **space
 *format
 **datatype
 
-;Posision
+;Position(pointed space)
 Object
 *space id
 *name
 Meta
 *property
-**element(read only,write at once,rewritable)
-**form
-**view
-**file permission(R,W,RW,RWD)
+**element{3,9,21,18,83,25...}
+**form{1,2,5,8,83,25...}
+**view{4,12,48,80,320,240...}
+**file permission{N:0:R:1,W:2,RW:3,RWD:4...}
 **ACLR for record
 **ACLV for view
 **ACLO for operater
-**tags
+**tags{A,B,C,D,...}
 *Attribe
 **group
 **space
@@ -131,16 +132,15 @@ B.Only One Table for User Data
 *element
 *group
 
-
 Fabrik working bulild flow
-1. Make a field name list with datatype
-2. import it to element world
-3. Make a group name list
-4. import it to group world
-5. drop each element to these group.
-6. 
-7. Make a Paren and child.
-8. Add property and attribe
+ 1. Make a field name list with datatype
+ 2. import it to element world
+ 3. Make a group name list
+ 4. import it to group world
+ 5. drop each element to these group.
+ 6. 
+ 7. Make a Paren and child.
+ 8. Add property and attribe
 
 
 
