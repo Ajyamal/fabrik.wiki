@@ -78,7 +78,7 @@ Meta
 *format
 **datatype
 
-;"Space(group of metapha)" -> include to element as long tail or tag?
+;Posision
 Object
 *space id
 *name
