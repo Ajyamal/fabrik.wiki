@@ -114,7 +114,7 @@ B.Only One Table for User Data
 *Render (setter,gettter,sorter,generator,modifier,calculator,encoder,decorder,optimizer)
 *Storer (setter,gettter,sorter,generator,modifier,calculator,encoder,decorder,optimizer)
 *reBuilder(data tree,data format...) 
-*File generated (json,xml)
+*File generated (php array,json,xml)
 *Process (prepear,threader,modifier,excution,error,debug)
 
 ;Meta History 
