@@ -67,8 +67,8 @@ Space
 
 ;Space (constraint space)
 *Object
-**id
-**name
+***id
+***name
 *Meta
 **onForm | onView | onFilter | onImport | onExport
 ***System
