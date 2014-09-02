@@ -6,74 +6,34 @@ id,element - form,view,space,control,group,magician,history parm...
  js(moot) -filter,navigation,l-tag
  html -list,form,detail,e-tag
 ;Model
-IN
+IN | OUT | Filter
 *dynamic
 **form
 **element
 **group
+**template
 **space
 **controller
 *static)
 **form
 **element
 **group
+**template
 **space
 **controller
-OUT
-*dynamic
-**view
-**controller
-**element
-**group
-**space
-*static
-**view
-**controller
-**element
-**group
-**space
-Filter
-*dynamic
-**view
-**controller
-**element
-**group
-**space
-*static
-**view
-**controller
-**element
-**group
-**space
+
 ------
 ;View(manner)
-IN
+IN | OUT | FIlter | X
 *Object
 **id
 **name
 *Meta
-**layout : cell,line,block,grid(X,Y)
-**mediatype : html,html5,javascript,pdf,email....
-**template : matrix
-*State : form
-OUT
-*Object
-**id
-**name
-*Meta
-**layout : cell,line,block,grid(X,Y)
-**mediatype : html,html5,javascript,pdf,email....
-**template : list
-*State : view
-Filter
-*Object
-**id
-**name
-*Meta
-**layout : cell,line,block,grid(X,Y)
-**mediatype : html,html5,javascript,pdf,email....
-**template : list
-*State : filter
+**layout : cell|line|block|grid(X,Y)
+**mediatype : html|html5|javascript|pdf|email....
+**template : form | view | filter | X
+*State
+**form | view | filter | X
 
 ;Group
 Object
@@ -83,15 +43,19 @@ Meta
 *parent id
 **elA:elB,elC:elG...
 State
-*form | x | x | x
-Object
-*id
-*name
-Meta
-*parent id
-**null:null,null:null,elG:elX
-State
-*view | x | x | x
+*form | view | filter | x
+*Space
+**1
+*Object
+**id
+**name
+*Meta
+**parent id
+***null:null,null:null,elG:elX
+*State
+**view | form | filter | x
+*Space
+**3
 
 ;Element
 Object
@@ -100,39 +64,39 @@ Object
 *tags
 **A,B,C,D,E
 Meta
+*plugin
+**3
 State
-**element
-Space
-**X
+*element
 
 ;Plugin
-**field{x:y,....}
-**user{x:y,....}
-**date{x:y,....}
-**databasejoin{x:y,....}
-**google{x:y,....}
-**whatever{x:y,....}
+*field{x:y,....}
+*user{x:y,....}
+*date{x:y,....}
+*databasejoin{x:y,....}
+*google{x:y,....}
+*whatever{x:y,....}
 
 ;Space (constraint space)
-Object
-*id
-*name
-Meta
-*property
-*onform(line,list,grid) | onview(line,list,grid) 
-**System
-***File{R:Off,W:Off,RW:Off,RWD:On}
-****format{datatype:date}
-****Count{R:1,W:1,RW:1,RWD:1}
-***Session{R:Off,W:Off,RW:Off,RWD:On}
-****format{datatype:text}
-****Count{R:1,W:1,RW:1,RWD:1}
-**User
-***File{R:On,W:Off,RW:Off,RWD:Off}
-****format{datatype:date}
-****Count{R:1,W:1,RW:1,RWD:1}
-***Session{R:On,W:Off,RW:Off,RWD:Off}
-****format{datatype:date}
+*Object
+**id
+**name
+*Meta
+**property
+**onform(line,list,grid) | onview(line,list,grid) 
+***System
+****File{R:Off,W:Off,RW:Off,RWD:On}
+*****format{datatype:date}
+*****Count{R:1,W:1,RW:1,RWD:1}
+****Session{R:Off,W:Off,RW:Off,RWD:On}
+*****format{datatype:text}
+*****Count{R:1,W:1,RW:1,RWD:1}
+***User
+****File{R:On,W:Off,RW:Off,RWD:Off}
+*****format{datatype:date}
+*****Count{R:1,W:1,RW:1,RWD:1}
+****Session{R:On,W:Off,RW:Off,RWD:Off}
+*****format{datatype:date}
 ****Count{R:1,W:1,RW:1,RWD:1}
 ***Show_body{view:On,form:Off}
 ***Show_option{filter:On,navigation:On}
