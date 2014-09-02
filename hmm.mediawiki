@@ -85,18 +85,19 @@ Object
 *name
 Meta
 *property
-**element
-**form
-**view
-**file permission
-**ACLR for record
+**ACLF for file permission
+**ACLR for data record
 **ACLV for view
 **ACLO for operater
+*onform
+**1,2,5,12
+*onview
+**1,3,4,12
+*onSession
+**load,display...
+*state
+**space
 **tags
-*Attribe
-**group
-*state:space
-
 ;Table(entity)
 A.One Table Name ⇔ One Element Name
  -> Flexible Join but make a bunch of join statements.
