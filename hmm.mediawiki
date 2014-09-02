@@ -87,7 +87,6 @@ Space
 *****Count{R:1,W:1,RW:1,RWD:1}
 ****Showin_view{load:On,show:Off}
 ****Showin_form{load:On,show:On}
-
 ;Table(entity)
 A.One Table Name ⇔ One Element Name
  -> Flexible Join but make a bunch of join statements.
@@ -99,11 +98,10 @@ B.Only One Table for User Data
 *ACLR for data record
 *ACLV for view
 *ACLO for operater
-
 ;Session
 *Object
-*id
-*name
+**id
+**name
 *Meta
 **body
 ***stack
@@ -116,7 +114,6 @@ B.Only One Table for User Data
 *State
 **form | view
 ...
-
 ;Controler
 ;Track
 *IO(access roll, file permmision)
