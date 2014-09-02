@@ -94,28 +94,38 @@ A.One Table Name ⇔ One Element Name
  -> Can join ON PHP.
 B.Only One Table for User Data
  -> If bigtable which is on mysql was avariable?
-;---
-**ACLF for file permission
-**ACLR for data record
-**ACLV for view
-**ACLO for operater
-
+;ACL
+*ACLF for file permission
+*ACLR for data record
+*ACLV for view
+*ACLO for operater
 
 ;Session
+*Object
+*id
+*name
+*Meta
+**form
+**filter
+...
+...
 
 ;Controler
 ;Track
 *IO(access roll, file permmision)
 *Connection (PDO,Joomla)
 *Memory(cahce,buffer,tmp)
-
+*log(binary)
 ;Magician
-*Render (setter,gettter,sorter,generator,modifier,calculator,encoder,decorder,optimizer)
-*Storer (setter,gettter,sorter,generator,modifier,calculator,encoder,decorder,optimizer)
-*reBuilder(data tree,data format...) 
-*File generated (php array,json,xml,csv)
-*Process (prepear,threader,modifier,excution,error,debug)
-
+*Render (setter,gettter,sorter,generator,generator,modifier,calculator,decorder,optimizer)
+*Storer (setter,gettter,sorter,generator,modifier,calculator,encoder,optimizer)
+*Builder(formater,transformer(tree,regroup),converter...) 
+*Process (prepear,threader,excution,error,debug)
+;Format
+*php array
+*json
+*xml
+*csv
 ;Meta History 
 *view
 *form
