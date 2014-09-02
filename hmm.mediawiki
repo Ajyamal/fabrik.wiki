@@ -5,24 +5,6 @@ id,element - form,view,space,control,group,magician,history parm...
  ajyax -form
  js(moot) -filter,navigation,l-tag
  html -list,form,detail,e-tag
-
-;View(manner)
-IN
-*Object
-**id
-**name
-*Meta
-**layout : cell,line,block,grid(X,Y)
-**mediatype : html,html5,javascript,pdf,email....
-**state : form
-OUT
-*Object
-**id
-**name
-*Meta
-**layout : cell,line,block,grid(X,Y)
-**mediatype : html,html5,javascript,pdf,email....
-**state : view
 ;Model
 IN
 *dynamic
@@ -50,7 +32,23 @@ OUT
 **element
 **group
 **space
-
+;View(manner)
+IN
+*Object
+**id
+**name
+*Meta
+**layout : cell,line,block,grid(X,Y)
+**mediatype : html,html5,javascript,pdf,email....
+**state : form
+OUT
+*Object
+**id
+**name
+*Meta
+**layout : cell,line,block,grid(X,Y)
+**mediatype : html,html5,javascript,pdf,email....
+**state : view
 ;Group(relation of records)
 Object
 *id
