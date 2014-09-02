@@ -105,11 +105,16 @@ B.Only One Table for User Data
 *id
 *name
 *Meta
-**form
-**filter
-**State
+**body
+***stack
+***data
 ***opened | closed
-...
+**filter
+***stack
+***data
+***opened | closed
+*State
+**form | view
 ...
 
 ;Controler
