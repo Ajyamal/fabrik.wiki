@@ -81,10 +81,13 @@ Meta
 **datatype
 *state :element
 *onform
-**System(File{R:Off,W:Off,RW:Off,RWD:On}Session{R:Off,W:Off,RW:Off,RWD:On})
-**User(File{R:On,W:Off,RW:Off,RWD:Off}Session{R:On,W:Off,RW:Off,RWD:Off})
+**System
+***File{R:Off,W:Off,RW:Off,RWD:On}Session{R:Off,W:Off,RW:Off,RWD:On}
+**User
+***File{R:On,W:Off,RW:Off,RWD:Off}Session{R:On,W:Off,RW:Off,RWD:Off}
 *onview
-**File{R:On,W:Off,RW:Off,RWD:Off}Session{R:On,W:Off,RW:Off,RWD:Off}
+**File
+***{R:On,W:Off,RW:Off,RWD:Off}Session{R:On,W:Off,RW:Off,RWD:Off}
 **tags
 *state
 **element
