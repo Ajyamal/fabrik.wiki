@@ -45,18 +45,18 @@ IN | OUT | Filter
 **form | view | filter | x
 
 ;Element
-Object
-*id
-*name
-*tags
-**A,B,C,D,E
-Meta
-*plugin
-**3
-State
-*element
-Space
-*1
+*Object
+**id
+**name
+**tags
+***A,B,C,D,E
+*Meta
+**plugin
+***3
+*State
+**element
+*Space
+**1
 ;Plugin
 *field{x:y,....}
 *user{x:y,....}
