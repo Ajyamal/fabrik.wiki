@@ -79,16 +79,6 @@ Meta
 *format
 **datatype
 *state :element
-;Position(pointed space)
-Object
-*id
-*name
-Meta
-*property
-**ACLF for file permission
-**ACLR for data record
-**ACLV for view
-**ACLO for operater
 *onform
 **1,2,5,12
 *onview
@@ -98,6 +88,16 @@ Meta
 *state
 **space
 **tags
+;Stage
+Object
+*id
+*name
+Meta
+*property
+**ACLF for file permission
+**ACLR for data record
+**ACLV for view
+**ACLO for operater
 ;Table(entity)
 A.One Table Name ⇔ One Element Name
  -> Flexible Join but make a bunch of join statements.
