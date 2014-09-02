@@ -9,19 +9,20 @@ id,element - form,view,space,control,group,magician,history parm...
 ;View(manner)
 IN
 *Object
-**form id
+**id
 **name
 *Meta
 **layout : cell,line,block,grid(X,Y)
 **mediatype : html,html5,javascript,pdf,email....
+**state : form
 OUT
 *Object
-**view id
+**id
 **name
 *Meta
 **layout : cell,line,block,grid(X,Y)
 **mediatype : html,html5,javascript,pdf,email....
-
+**state : view
 ;Model
 IN
 *dynamic
@@ -52,7 +53,7 @@ OUT
 
 ;Group(relation of records)
 Object
-*group id
+*id
 *name
 Meta
 * L1  L2  L3 
@@ -60,10 +61,11 @@ Meta
 *{nnn:nnn,elB:elG}
 *{nnn:nnn,nnn:nnn,elG:elX}
 *{whatever}
+**state : group
 
 ;Element(free space)
 Object
-*element id
+*id
 *name
 Meta
 *property
@@ -78,10 +80,10 @@ Meta
 **space
 *format
 **datatype
-
+*state :element
 ;Position(pointed space)
 Object
-*space id
+*id
 *name
 Meta
 *property
@@ -95,7 +97,7 @@ Meta
 **tags
 *Attribe
 **group
-**space
+*state:space
 
 ;Table(entity)
 A.One Table Name ⇔ One Element Name
