@@ -32,8 +32,8 @@ OUT
 **element
 **group
 **space
-;View(manner)
 ------
+;View(manner)
 IN
 *Object
 **id
@@ -50,19 +50,31 @@ OUT
 **layout : cell,line,block,grid(X,Y)
 **mediatype : html,html5,javascript,pdf,email....
 **state : view
-;Group(relation of records)
+
+;Group
 Object
 *id
 *name
 Meta
-* L1  L2  L3 
-*{elA:elB:elC:...}
-*{nnn:nnn,elB:elG}
-*{nnn:nnn,nnn:nnn,elG:elX}
-*{whatever}
-**state : group
+*{elA:elB,elC:elG...}
+Category
+*form
+Object
+*id
+*name
+Meta
+*{null:null,null:null,elG:elX}
+Category
+*view
+Object
+*id
+*name
+Meta
+*{null:null,elG:elX}
+Category
+*join
 
-;Element(free space)
+;Element
 Object
 *id
 *name
@@ -75,10 +87,9 @@ Meta
 **google{x:y,....}
 **whatever{x:y,....}
 *attribute
-**group
-**space
+**{view:1,form:1}
 *format
-**datatype
+**{datatype:date}
 *state :element
 *onform
 **System
@@ -87,11 +98,17 @@ Meta
 **User
 ***File{R:On,W:Off,RW:Off,RWD:Off}
 ***Session{R:On,W:Off,RW:Off,RWD:Off}
-***Show{list:On,form:Off,detail:off,filter:On,navigation:On}
+***Show_body{view:On,form:Off}
+***Show_option{filter:On,navigation:On}
 *onview
 ***File{R:On,W:Off,RW:Off,RWD:Off}
 ***Session{R:On,W:Off,RW:Off,RWD:Off}
-**tags
+**User
+***File{R:On,W:Off,RW:Off,RWD:Off}
+***Session{R:On,W:Off,RW:Off,RWD:Off}
+***Show_body{view:On,form:Off}
+***Show_option{filter:On,navigation:On}
+*tags
 *state
 **element
 ;Stage
