@@ -43,8 +43,6 @@ IN | OUT | Filter
 ***elA:elB,elC:elG | null:null,null:null,elG:elX
 *State
 **form | view | filter | x
-*Space
-***1
 
 ;Element
 Object
@@ -57,7 +55,8 @@ Meta
 **3
 State
 *element
-
+Space
+*1
 ;Plugin
 *field{x:y,....}
 *user{x:y,....}
@@ -71,7 +70,7 @@ State
 **id
 **name
 *Meta
-**onForm(line,list,grid) | onView(line,list,grid) 
+**onForm | onView | onFilter | onImport | onExport
 ***System
 ****File {R:Off,W:Off,RW:Off,RWD:On}
 *****format {datatype:date}
@@ -85,9 +84,9 @@ State
 *****Count{R:1,W:1,RW:1,RWD:1}
 ****Session{R:On,W:Off,RW:Off,RWD:Off}
 *****format{datatype:date}
-****Count{R:1,W:1,RW:1,RWD:1}
-***Show_body{view:On,form:Off}
-***Show_option{filter:On,navigation:On}
+*****Count{R:1,W:1,RW:1,RWD:1}
+****Showin_view{load:On,show:Off}
+****Showin_form{load:On,show:On}
 
 ;Table(entity)
 A.One Table Name ⇔ One Element Name
@@ -95,7 +94,7 @@ A.One Table Name ⇔ One Element Name
  -> Can join ON PHP.
 B.Only One Table for User Data
  -> If bigtable which is on mysql was avariable?
-
+;---
 **ACLF for file permission
 **ACLR for data record
 **ACLV for view
@@ -114,7 +113,7 @@ B.Only One Table for User Data
 *Render (setter,gettter,sorter,generator,modifier,calculator,encoder,decorder,optimizer)
 *Storer (setter,gettter,sorter,generator,modifier,calculator,encoder,decorder,optimizer)
 *reBuilder(data tree,data format...) 
-*File generated (php array,json,xml)
+*File generated (php array,json,xml,csv)
 *Process (prepear,threader,modifier,excution,error,debug)
 
 ;Meta History 
