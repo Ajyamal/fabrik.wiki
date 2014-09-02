@@ -23,8 +23,7 @@ IN | OUT | Filter
 **controller
 
 ------
-;View(manner)
-IN | OUT | FIlter | X
+;View
 *Object
 **id
 **name
@@ -41,21 +40,11 @@ IN | OUT | FIlter | X
 **name
 *Meta
 **parent id
-***elA:elB,elC:elG...
+***elA:elB,elC:elG | null:null,null:null,elG:elX
 *State
 **form | view | filter | x
-**Space
-***1
-*Object
-**id
-**name
-*Meta
-**parent id
-***null:null,null:null,elG:elX
-*State
-**view | form | filter | x
 *Space
-**3
+***1
 
 ;Element
 Object
