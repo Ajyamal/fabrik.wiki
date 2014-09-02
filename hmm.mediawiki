@@ -6,10 +6,10 @@ id,element - form,view,space,control,group,magician,history parm...
  js(moot) -filter,navigation,l-tag
  html -list,form,detail,e-tag
 
-;View
+;View(manner)
 IN
 *Object
-**view id
+**form id
 **name
 *Meta
 **layout : cell,line,block,grid(X,Y)
@@ -85,14 +85,14 @@ Object
 *name
 Meta
 *property
-**element{3,9,21,18,83,25...}
-**form{1,2,5,8,83,25...}
-**view{4,12,48,80,320,240...}
-**file permission{N:0:R:1,W:2,RW:3,RWD:4...}
+**element
+**form
+**view
+**file permission
 **ACLR for record
 **ACLV for view
 **ACLO for operater
-**tags{A,B,C,D,...}
+**tags
 *Attribe
 **group
 **space
