@@ -41,6 +41,7 @@ IN
 *Meta
 **layout : cell,line,block,grid(X,Y)
 **mediatype : html,html5,javascript,pdf,email....
+**template : matrix
 **state : form
 OUT
 *Object
@@ -49,6 +50,7 @@ OUT
 *Meta
 **layout : cell,line,block,grid(X,Y)
 **mediatype : html,html5,javascript,pdf,email....
+**template : list
 **state : view
 
 ;Group
@@ -66,19 +68,16 @@ Meta
 *{null:null,null:null,elG:elX}
 Category
 *view
-Object
-*id
-*name
-Meta
-*{null:null,elG:elX}
-Category
-*join
 
 ;Element
 Object
 *id
 *name
+*tags
+**A,B,C,D,E
 Meta
+*state
+**element
 *property
 **field{x:y,....}
 **user{x:y,....}
@@ -86,31 +85,25 @@ Meta
 **databasejoin{x:y,....}
 **google{x:y,....}
 **whatever{x:y,....}
-*attribute
-**{view:1,form:1}
-*format
-**{datatype:date}
-*state :element
 *onform
 **System
-***File{R:Off,W:Off,RW:Off,RWD:On}
-***Session{R:Off,W:Off,RW:Off,RWD:On}
+***File{R:Off,W:Off,RW:Off,RWD:On},format{datatype:date},Count{R:1,W:1,RW:1,RWD:1}
+***Session{R:Off,W:Off,RW:Off,RWD:On},format{datatype:text},Count{R:1,W:1,RW:1,RWD:1}
 **User
-***File{R:On,W:Off,RW:Off,RWD:Off}
-***Session{R:On,W:Off,RW:Off,RWD:Off}
+***File{R:On,W:Off,RW:Off,RWD:Off},Count{R:1,W:1,RW:1,RWD:1}
+***Session{R:On,W:Off,RW:Off,RWD:Off},Count{R:1,W:1,RW:1,RWD:1}
 ***Show_body{view:On,form:Off}
 ***Show_option{filter:On,navigation:On}
 *onview
-***File{R:On,W:Off,RW:Off,RWD:Off}
+**System
+***File{R:On,W:Off,RW:Off,RWD:Off},Count{R:1,W:0,RW:0,RWD:0}
 ***Session{R:On,W:Off,RW:Off,RWD:Off}
 **User
-***File{R:On,W:Off,RW:Off,RWD:Off}
+***File{R:On,W:Off,RW:Off,RWD:Off},Count{R:1,W:0,RW:0,RWD:0}
 ***Session{R:On,W:Off,RW:Off,RWD:Off}
 ***Show_body{view:On,form:Off}
 ***Show_option{filter:On,navigation:On}
-*tags
-*state
-**element
+
 ;Stage
 Object
 *id
