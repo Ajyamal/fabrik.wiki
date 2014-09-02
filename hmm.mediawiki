@@ -107,6 +107,8 @@ B.Only One Table for User Data
 *Meta
 **form
 **filter
+**State
+***opened | closed
 ...
 ...
 
