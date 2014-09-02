@@ -29,23 +29,23 @@ IN | OUT | FIlter | X
 **id
 **name
 *Meta
-**layout : cell|line|block|grid(X,Y)
-**mediatype : html|html5|javascript|pdf|email....
+**layout : cell | line | block | grid(X,Y)
+**mediatype : html  |html5 | javascript | pdf | email....
 **template : form | view | filter | X
 *State
 **form | view | filter | X
 
 ;Group
-Object
-*id
-*name
-Meta
-*parent id
-**elA:elB,elC:elG...
-State
-*form | view | filter | x
-*Space
-**1
+*Object
+**id
+**name
+*Meta
+**parent id
+***elA:elB,elC:elG...
+*State
+**form | view | filter | x
+**Space
+***1
 *Object
 **id
 **name
@@ -82,15 +82,14 @@ State
 **id
 **name
 *Meta
-**property
-**onform(line,list,grid) | onview(line,list,grid) 
+**onForm(line,list,grid) | onView(line,list,grid) 
 ***System
-****File{R:Off,W:Off,RW:Off,RWD:On}
-*****format{datatype:date}
-*****Count{R:1,W:1,RW:1,RWD:1}
-****Session{R:Off,W:Off,RW:Off,RWD:On}
-*****format{datatype:text}
-*****Count{R:1,W:1,RW:1,RWD:1}
+****File {R:Off,W:Off,RW:Off,RWD:On}
+*****format {datatype:date}
+*****Count {R:1,W:1,RW:1,RWD:1}
+****Session {R:Off,W:Off,RW:Off,RWD:On}
+*****format {datatype:text}
+*****Count {R:1,W:1,RW:1,RWD:1}
 ***User
 ****File{R:On,W:Off,RW:Off,RWD:Off}
 *****format{datatype:date}
