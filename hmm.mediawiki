@@ -45,6 +45,12 @@ IN | OUT | Filter
 **branch id ?
 **parent id
 ***elA:elB,elC:elG | null:null,null:null,elG:elX
+**Owner
+***1
+**user group
+***2
+**view group
+***2
 ;Option
 **state
 ***form | display | filter | x 
@@ -64,12 +70,6 @@ IN | OUT | Filter
 ***3
 **State
 ***element
-**Owner
-***1
-**group
-***2
-**user
-***!2
 **tags
 ***1D,2D,3D,4D,5D
 ;Option
