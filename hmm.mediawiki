@@ -33,8 +33,10 @@ IN | OUT | Filter
 **template : form | view | filter | X
 **state
 ***form | view | filter | X
+**tags
+***1D,2D,3D,4D,5D
 
-;Group
+;View Group
 *Object
 **id
 **name
@@ -42,14 +44,14 @@ IN | OUT | Filter
 **parent id
 ***elA:elB,elC:elG | null:null,null:null,elG:elX
 **state
-***form | view | filter | x
+***form | view | filter | x 
+**tags
+***1D,2D,3D,4D,5D
 
 ;Element
 *Object
 **id
 **name
-**tags
-***A,B,C,D,E
 *Meta
 **option
 ***3
@@ -57,6 +59,9 @@ IN | OUT | Filter
 ***1
 **State
 ***element
+**tags
+***1D,2D,3D,4D,5D
+
 ;Option
 *field{x:y,....}
 *user{x:y,....}
@@ -64,20 +69,19 @@ IN | OUT | Filter
 *databasejoin{x:y,....}
 *google{x:y,....}
 *whatever{x:y,....}
+;Table(entity)
+A.One Table Name ⇔ One Element Name
+ -> Flexible Join but make a bunch of join statements.
+ -> Can join ON PHP.
+B.Only One Table for User Data
+ -> If bigtable which is on mysql was avariable?
 
-;Space (constraint space)
-*Object
-***id
-***name
-*Meta
-**System
-***File {R:Off,W:Off,RW:Off,RWD:On}
-****format {datatype:date}
-****Count {R:1,W:1,RW:1,RWD:1}
-***Session {R:Off,W:Off,RW:Off,RWD:On}
-****format {datatype:text}
-****Count {R:1,W:1,RW:1,RWD:1}
-**User
+;ACL passport
+*ACLF for file permission
+*ACLR for data record
+*ACLV for view
+*ACLO for operater
+;Option
 ***File{R:On,W:Off,RW:Off,RWD:Off}
 ****format{datatype:date}
 ****Count{R:1,W:1,RW:1,RWD:1}
@@ -89,33 +93,29 @@ IN | OUT | Filter
 *State
 **onForm | onView | onFilter | onImport | onExport
 
-;Table(entity)
-A.One Table Name ⇔ One Element Name
- -> Flexible Join but make a bunch of join statements.
- -> Can join ON PHP.
-B.Only One Table for User Data
- -> If bigtable which is on mysql was avariable?
-;ACL
-*ACLF for file permission
-*ACLR for data record
-*ACLV for view
-*ACLO for operater
 ;Session
 *Object
 **id
-**name
+**stack
+***intro
+***body
+***outro
+***filter
+**data
+***intro
+***body
+***outro
+***filter
+**tmp
+***intro
+***body
+***outro
+***filter
 *Meta
-**body
-***stack
-***data
-***opened | closed
-**filter
-***stack
-***data
-***opened | closed
-*State
+*state
+**opened | closed
 **form | view
-...
+
 ;Controler
 ;Track
 *IO(access roll, file permmision)
