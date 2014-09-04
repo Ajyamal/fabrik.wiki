@@ -1,4 +1,5 @@
-[Setting up your workstation for web development](http://docs.joomla.org/Setting_up_your_workstation_for_web_development)
+[Securing Joomla extensions](http://docs.joomla.org/Securing_Joomla_extensions)
+[Adding ACL rules to your component](http://docs.joomla.org/Adding_ACL_rules_to_your_component)[Setting up your workstation for web development](http://docs.joomla.org/Setting_up_your_workstation_for_web_development)
 
 [PHP Quick Sort](http://elitamarp.com/recipes/index/Programming_PHP/Programming_PHP_Quick_Sort)
 
