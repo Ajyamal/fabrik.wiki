@@ -93,7 +93,9 @@ IN | OUT | Filter
 **Session{R:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
 **OperaterR:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
 **Showin_view{load:On,show:Off}Count{R:1,W:1,RW:1,RWD:1}
+***form | display | filter | import | export | mail | pdf
 **Showin_form{load:On,show:On}Count{R:1,W:1,RW:1,RWD:1}
+***form | display | filter | import | export | mail | pdf
 
 ;Table(entity)
 A.One Table Name ⇔ One Element Name
@@ -118,7 +120,7 @@ B.Only One Table for User Data
 ***outro
 ***filter
 **sesion id
-;data
+;stdin
 *Object
 **id
 ***intro
@@ -126,15 +128,7 @@ B.Only One Table for User Data
 ***outro
 ***filter
 **sesion id
-;tmp
-*Object
-**id
-***intro
-***body
-***outro
-***filter
-**sesion id
-;format
+;stdout
 *Object
 **id
 ***intro
