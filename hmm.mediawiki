@@ -9,14 +9,14 @@ id,element - form,view,space,control,group,magician,history parm...
 ;View Model
 IN | OUT | Filter
 *dynamic
-**form | view
+**form | display
 **element
 **group
 **template
 **space
 **controller
 *static)
-**form | view
+**form | display
 **element
 **group
 **template
@@ -31,9 +31,9 @@ IN | OUT | Filter
 *Meta
 **layout : cell | line | block | grid(X,Y)
 **mediatype : html  |html5 | javascript | pdf | email....
-**template : form | view | filter | X
+**template : form | display | filter | X
 **state
-***form | view | filter | X
+***form | display | filter | X
 **tags
 ***1D,2D,3D,4D,5D
 
@@ -45,8 +45,9 @@ IN | OUT | Filter
 **branch id ?
 **parent id
 ***elA:elB,elC:elG | null:null,null:null,elG:elX
+;Option
 **state
-***form | view | filter | x 
+***form | display | filter | x 
 **tags
 ***1D,2D,3D,4D,5D
 
@@ -63,6 +64,12 @@ IN | OUT | Filter
 ***3
 **State
 ***element
+**Owner
+***1
+**group
+***2
+**user
+***!2
 **tags
 ***1D,2D,3D,4D,5D
 ;Option
@@ -72,6 +79,24 @@ IN | OUT | Filter
 *databasejoin{x:y,....}
 *google{x:y,....}
 *whatever{x:y,....}
+*Manner
+**view:R,form:RW
+*Show/Hide
+**view&1:S,form&1:H,filter&1:S
+
+;group
+*Object
+**id
+**name
+**state
+***user group
+***view level
+*Option
+**File{R:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
+**Session{R:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
+**OperaterR:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
+**Showin_view{load:On,show:Off}Count{R:1,W:1,RW:1,RWD:1}
+**Showin_form{load:On,show:On}Count{R:1,W:1,RW:1,RWD:1}
 
 ;Table(entity)
 A.One Table Name ⇔ One Element Name
@@ -79,23 +104,6 @@ A.One Table Name ⇔ One Element Name
  -> Can join ON PHP.
 B.Only One Table for User Data
  -> If bigtable which is on mysql was avariable?
-
-;ACL passport
-*ACLF for file permission
-*ACLR for data record
-*ACLV for view
-*ACLO for operater
-;Option
-***File{R:On,W:Off,RW:Off,RWD:Off}
-****format{datatype:date}
-****Count{R:1,W:1,RW:1,RWD:1}
-***Session{R:On,W:Off,RW:Off,RWD:Off}
-****format{datatype:date}
-****Count{R:1,W:1,RW:1,RWD:1}
-***Showin_view{load:On,show:Off}
-***Showin_form{load:On,show:On}
-*State
-**onForm | onView | onFilter | onImport | onExport
 
 ;Session
 *Object
@@ -105,7 +113,6 @@ B.Only One Table for User Data
 ***opened | closed
 **manner
 ***form | view
-
 ;stack
 *Object
 **id
@@ -123,6 +130,14 @@ B.Only One Table for User Data
 ***filter
 **sesion id
 ;tmp
+*Object
+**id
+***intro
+***body
+***outro
+***filter
+**sesion id
+;format
 *Object
 **id
 ***intro
