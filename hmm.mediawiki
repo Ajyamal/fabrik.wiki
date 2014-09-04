@@ -96,26 +96,36 @@ B.Only One Table for User Data
 ;Session
 *Object
 **id
-**parent id
-**stack
-***intro
-***body
-***outro
-***filter
-**data
-***intro
-***body
-***outro
-***filter
-**tmp
-***intro
-***body
-***outro
-***filter
 *Meta
-*state
-**opened | closed
-**form | view
+**state
+***opened | closed
+**manner
+***form | view
+
+;stack
+*Object
+**id
+***intro
+***body
+***outro
+***filter
+**sesion id
+;data
+*Object
+**id
+***intro
+***body
+***outro
+***filter
+**sesion id
+;tmp
+*Object
+**id
+***intro
+***body
+***outro
+***filter
+**sesion id
 
 ;Controler
 ;Track
