@@ -1,3 +1,5 @@
+[Creating a Plugin for Joomla](http://docs.joomla.org/J3.x:Creating_a_Plugin_for_Joomla)
+
 [Form field](http://docs.joomla.org/Form_field)
 
 [Creating a custom form field type](http://docs.joomla.org/Creating_a_custom_form_field_type)
