@@ -42,6 +42,7 @@ IN | OUT | Filter
 **id
 **name
 *Meta
+**branch id ?
 **parent id
 ***elA:elB,elC:elG | null:null,null:null,elG:elX
 **state
@@ -54,7 +55,9 @@ IN | OUT | Filter
 **id
 **name
 *Meta
+**id
 **parent id
+**branch id ?
 ***el1 - el1.1 | el1 - el1.2
 **option
 ***3
