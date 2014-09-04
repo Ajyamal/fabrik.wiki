@@ -96,6 +96,7 @@ B.Only One Table for User Data
 ;Session
 *Object
 **id
+**parent id
 **stack
 ***intro
 ***body
