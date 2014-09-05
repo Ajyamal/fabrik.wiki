@@ -1,3 +1,5 @@
+[JParameter/bind - 1.5](http://docs.joomla.org/API15:JParameter/bind)
+
 [Creating a Plugin for Joomla](http://docs.joomla.org/J3.x:Creating_a_Plugin_for_Joomla)
 
 [Form field](http://docs.joomla.org/Form_field)
