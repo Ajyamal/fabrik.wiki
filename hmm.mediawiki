@@ -51,16 +51,15 @@ IN | OUT | Filter
 **id
 **name
 *Meta
+*junction
 **parent id
 **branch id ?
 ***el1 - el1.1 | el1 - el1.2
-**state
-***form | display | filter | x 
 **tags(records)
 ***1D,2D,3D,4D,5D
 **Space
-***elA:elB,elC:elG | null:null,null:null,elG:elX
-;Option
+***elA:elB | null:null,null:null,elG:elX
+
  type
  label
  description
@@ -75,19 +74,16 @@ IN | OUT | Filter
 **id
 **name
 *Meta
-**option
-***3
 **State
 ***element
-**tags
-***1D,2D,3D,4D,5D
-;Option
+**elements tags
+***elementsA,elementsC...
+**Type Option
 *field{x:y,....}
 *user{x:y,....}
 *date{x:y,....}
 *databasejoin{x:y,....}
 *google{x:y,....}
-*whatever{x:y,....}
 *Manner
 **view:R,form:RW
 *Show/Hide
