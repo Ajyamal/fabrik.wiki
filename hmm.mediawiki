@@ -51,6 +51,9 @@ IN | OUT | Filter
 **id
 **name
 *Meta
+**parent id
+**branch id ?
+***el1 - el1.1 | el1 - el1.2
 **state
 ***form | display | filter | x 
 **tags(records)
@@ -72,10 +75,6 @@ IN | OUT | Filter
 **id
 **name
 *Meta
-**id
-**parent id
-**branch id ?
-***el1 - el1.1 | el1 - el1.2
 **option
 ***3
 **State
