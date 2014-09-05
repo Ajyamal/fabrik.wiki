@@ -22,12 +22,13 @@ Fab 3.0.8-3.1b
 ;Does it pass the data via the my Submission of Form Proceccing, when I useed the Importing feature? Or Ajax fire method could have done it along with autofill if only a key field has imported ?
 
 =DO=
+;Clone
+ 1.Adding a counter as ordering number and as Self Join key.
+ 2.Adding a injecter to insert a preset data to the each records.
+ 3.Adding a caliculation mechanism which gets some arguments from a preset data. 
 ;I want to make the Upsert Schema to ride on cron,Can we do it?
  -> Just try it
-;I want to make the Pivot Schema to ride on cron,Can we do it?
- -> Just try it
-;Why Upsert does not have a window for any condition setting as creansing data ?
- A: I make a php codes by form plugin
+
 ; What is the main purpose about 'onafterProcess' in submission form ?
  -> clone plugin is useed afterProcess. Reffer it.
 ; How to put submission php's on cache ?
@@ -57,6 +58,8 @@ The eval() language construct is very dangerous because it allows execution of a
 -> Where Can I include into, or sub class. 
 ->This would be sanitized tail codes.
 =====Be able=====
+;Why Upsert does not have a window for any condition setting as creansing data ?
+ A: This had made as transfer map.
 ;Tag on List will support a conditional filter and multi column selection?
  ->This works as javascript filter.Only One field is enable. 
 ;Tag on Element is how to work? With the filter option? or The others? Only with Module ?
