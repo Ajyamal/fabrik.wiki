@@ -68,10 +68,11 @@ IN | OUT | Filter
 **State
 ***element
 *Propertiy
+Option
+*Form
+---------
 **databse access
 ***view:R,form:RW
-;Option
-*Form
 **Show/Hide
 ***display=1:Show,form=1:hide,filter=1:Show
 **access groups white list
@@ -80,6 +81,7 @@ IN | OUT | Filter
 ***2,6,8,9...
 **activate group white list
 ***2,6,8,9...
+---------
 **Dom
 ***type
 ***label
