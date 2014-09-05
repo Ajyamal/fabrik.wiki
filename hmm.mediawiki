@@ -35,12 +35,6 @@ IN | OUT | Filter
 ***html  |html5 | javascript | pdf | email....
 **template
 ***form | display | filter | X
-**access groups white list
-***2,5,8,9...
-**view groups white list
-***2,6,8,9...
-**activate group white list
-***2,6,8,9...
 **state
 ***form | display | filter | X
 **tags(fields)
@@ -59,7 +53,6 @@ IN | OUT | Filter
 ***1D,2D,3D,4D,5D
 **Space
 ***elA:elB | null:null,null:null,elG:elX
-
  type
  label
  description
@@ -73,21 +66,28 @@ IN | OUT | Filter
 *Object
 **id
 **name
-*Meta
 **State
 ***element
+*Meta
 **elements tags
 ***elementsA,elementsC...
-**Type Option
-*field{x:y,....}
-*user{x:y,....}
-*date{x:y,....}
-*databasejoin{x:y,....}
-*google{x:y,....}
-*Manner
+*databse access
 **view:R,form:RW
 *Show/Hide
-**view&1:S,form&1:H,filter&1:S
+**display=1:Show,form=1:hide,filter=1:Show
+**access groups white list
+***2,5,8,9...
+**view groups white list
+***2,6,8,9...
+**activate group white list
+***2,6,8,9...
+;Form Option
+*field{x:y,....}
+*date{x:y,....}
+*google{x:y,....}
+;Join Option
+*user{x:y,....}
+*databasejoin{x:y,....}
 
 ;Structual Model : group
 *Object
