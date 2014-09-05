@@ -24,13 +24,17 @@ IN | OUT | Filter
 **controller
 
 ------
-;View Model : Frame
+;View Model : Document Frame
 *Object
 **id
 **name
-*Meta
+*Propertiy
 **layout
-***cell | line | block | grid(X,Y)
+***cell:typeA
+***line:typeE
+***block:typeD
+***grid(X,Y):typeB
+***section:typeA
 **mediatype
 ***html  |html5 | javascript | pdf | email....
 **template
@@ -40,19 +44,18 @@ IN | OUT | Filter
 **tags(fields)
 ***1D,2D,3D,4D,5D
 
-;View Model : Elements
+;View Model : Space
 *Object
 **id
 **name
-*Meta
-*junction
-**parent id
-**branch id ?
-***el1 - el1.1 | el1 - el1.2
-**tags(records)
-***1D,2D,3D,4D,5D
+*state
 **Space
+*Property
+*junction & nest
+**parent id | branch id ?
+***el1 - el1.1 | el1 - el1.2
 ***elA:elB | null:null,null:null,elG:elX
+**Dom
  type
  label
  description
