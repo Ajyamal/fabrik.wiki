@@ -22,10 +22,10 @@
 
 [Creating a custom form field type](http://docs.joomla.org/Creating_a_custom_form_field_type)
 
-
-[PHP Quick Sort](http://elitamarp.com/recipes/index/Programming_PHP/Programming_PHP_Quick_Sort)
-
 [Inserting, Updating and Removing data using JDatabase](http://docs.joomla.org/Inserting,_Updating_and_Removing_data_using_JDatabase)
+
+### Sample
+[PHP Quick Sort](http://elitamarp.com/recipes/index/Programming_PHP/Programming_PHP_Quick_Sort)
 
 [Jasper Studio](http://community.jaspersoft.com/project/jaspersoft-studio)
 
