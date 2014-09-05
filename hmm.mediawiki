@@ -24,7 +24,7 @@ IN | OUT | Filter
 **controller
 
 ------
-;View Model : Document Frame
+;View Model : Document group
 *Object
 **id
 **name
@@ -47,21 +47,22 @@ IN | OUT | Filter
 **tags(fields)
 ***1D,2D,3D,4D,5D
 
-;View Model : Space
+;View Model : Element
 *Object
-**id
+**child_id
+**root_id
 **name
+*Attribute
 **state
-***Space
-*Property
-**elements
-***elementsA,elementsC...
+***Element
+**Xpath
+***FieldA,FieldC...
 **hierarical
 ***el1 - el1.1 | el1 - el1.2
 ***elA:elB | null:null,null:null,elG:elX
 **connection
 
-;View Model : Element
+;View Model : Field
 *Object
 **id
 **name
