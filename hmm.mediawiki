@@ -70,18 +70,6 @@ IN | OUT | Filter
 *Propertiy
 Option
 *Form
----------
-**databse access
-***view:R,form:RW
-**Show/Hide
-***display=1:Show,form=1:hide,filter=1:Show
-**access groups white list
-***2,5,8,9...
-**view groups white list
-***2,6,8,9...
-**activate group white list
-***2,6,8,9...
----------
 **Dom
 ***type
 ***label
@@ -109,7 +97,18 @@ Option
 *export
 *mail
 *pdf
-
+---------
+**databse access
+***view:R,form:RW
+**Show/Hide
+***display=1:Show,form=1:hide,filter=1:Show
+**access groups white list
+***2,5,8,9...
+**view groups white list
+***2,6,8,9...
+**activate group white list
+***2,6,8,9...
+---------
 ;Structual Model : Table(entity)
 A.One Table Name ⇔ One Element Name
  -> Flexible Join but make a bunch of join statements.
