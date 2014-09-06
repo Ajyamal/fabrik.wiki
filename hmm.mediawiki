@@ -47,29 +47,29 @@ IN | OUT | Filter
 **tags(fields)
 ***1D,2D,3D,4D,5D
 
-;View Model : Element
-*Object
-**child_id
-**root_id
-**name
-*Attribute
-**state
-***Element
-**Xpath
-***FieldA,FieldC...
-**hierarical
-***el1 - el1.1 | el1 - el1.2
-***elA:elB | null:null,null:null,elG:elX
-**connection
+;Element : Data Model
+*id
+*parent_id
+*name
+*connection
+**1,2,4,7,9
 
-;View Model : Field
-*Object
+;Element : view Model
+*state
+**element
+*Xpath
+**FieldA,FieldC...
+*hierarical
+**el1 - el1.1 | el1 - el1.2
+**elA:elB | null:null,null:null,elG:elX
+
+;Field : Data Model
 **id
 **name
 **State
 ***element
-*Propertiy
-Option
+
+;Field : View Model
 *Form
 **Dom
 ***type
@@ -80,6 +80,7 @@ Option
 ***disabled
 ***size
 ***required
+***whatever
 **Type
 ***field{x:y,....}
 ***date{x:y,....}
