@@ -53,14 +53,14 @@ Object
 *mediatype
 **html | pdf | email....
 *template
-**form | display | filter | X
+**form | display | filter | import | export | mail | pdf
 *state
-**form | display | filter | X
+**form | display | modal
 ;Group
 *Xpath
 **FieldA,FieldC...
 *hierarical
-**el1 - el1.1 | el1 - el1.2
+**el1-el1.1 | el1-el1.2
 **elA:elB | null:null,null:null,elG:elX
 *connection
 **1,2,4,7,9
@@ -84,6 +84,11 @@ Object
 **block:typeD
 **grid(X,Y):typeB
 **section:typeA
+*Statement
+**select
+**inster
+**update
+**delete
 ;Field
 *Dom
 **type
@@ -111,8 +116,7 @@ Object
 *databse access
 **view:R,form:RW
 *State
-**Form | Didplay | Filter | import | export | mail | pdf
-
+**Form | Didplay | Modal
 ;Session
 *id
 *intro
@@ -131,11 +135,8 @@ Object
 **database
 **table
 **param
-*Excution
-**select
-**inster
-**update
-**delete
+*acl
+**select:1,inster:1,update:1,delete:0
 *Track
 *IO(access roll, file permmision)
 *Memory(cahce,buffer,tmp)
@@ -143,7 +144,7 @@ Object
 
 ;Magician
 *Render
-**setter,gettter,sorter,generator,generator,modifier,calculator,decorder,optimizer
+**setter,gettter,sorter,generator,modifier,calculator,decorder,optimizer
 *Storer
 **setter,gettter,sorter,generator,modifier,calculator,encoder,optimizer
 *Builder
