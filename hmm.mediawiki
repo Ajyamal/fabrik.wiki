@@ -4,29 +4,25 @@ id,element - form,view,space,control,group,magician,history parm...
 ===Data Model===
 
 ;Session
- Object
+Object
 *id
-
 ;Document
- Object
+Object
 *id
 *name
-
 ;Element
- Object
+Object
 *id
 *parent_id
 *name
 *state
 **element
-
 ;Field
 Object
 *id
 *name
 *state
 **field
-
 ;Table(entity)
 A.One Table Name ⇔ One Element Name
  -> Flexible Join but make a bunch of join statements.
