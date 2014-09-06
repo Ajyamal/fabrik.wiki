@@ -127,8 +127,10 @@ Object
 *Connection (PDO,Joomla)
 **user
 **password
+**host
 **database
 **table
+**param
 *Excution
 **select
 **inster
