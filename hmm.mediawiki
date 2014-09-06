@@ -23,6 +23,7 @@ Object
 *name
 *parent_id
 *child_id
+*group_id
 *state
 **element
 ;Field
