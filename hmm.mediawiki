@@ -24,24 +24,24 @@ IN | OUT | Filter
 **controller
 
 ------
-;View Model : Document group
-*Object
-**id
-**name
-*Propertiy
-**layout
-**simple line
-**seperate line
-**element
-***cell:typeA
-***line:typeE
-***block:typeD
-***grid(X,Y):typeB
-***section:typeA
-**mediatype
-***html  |html5 | javascript | pdf | email....
-**template
-***form | display | filter | X
+;Document : View Model
+Object
+*id
+*name
+Propertiy
+*layout
+*simple line
+*seperate line
+*element
+**cell:typeA
+**line:typeE
+**block:typeD
+**grid(X,Y):typeB
+**section:typeA
+*mediatype
+**html  |html5 | javascript | pdf | email....
+*template
+**form | display | filter | X
 **state
 ***form | display | filter | X
 **tags(fields)
