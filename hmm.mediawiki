@@ -6,14 +6,17 @@ id,element - form,view,space,control,group,magician,history parm...
 ;Session
 Object
 *id
-*state
-**opened | closed
 *manner
+**opened | closed
 **form | display | filter
+*state
+**Session
 ;Document
 Object
 *id
 *name
+*state
+**document
 ;Element
 Object
 *id
@@ -28,11 +31,11 @@ Object
 *state
 **field
 ;Table(entity)
-A.One Table Name ⇔ One Element Name
- -> Flexible Join but make a bunch of join statements.
- -> Can join ON PHP.
-B.Only One Table for User Data
- -> If bigtable which is on mysql was avariable?
+*A.One Table Name ⇔ One Element Name
+**Flexible Join but make a bunch of join statements.
+**Can join ON PHP.
+*B.Only One Table for User Data
+**If bigtable which is on mysql was avariable?
 
 ===View Model===
 ;Form & Display
@@ -49,13 +52,12 @@ B.Only One Table for User Data
 **element
 **group
 **template
-**space
 **controller
 
 ;Document
 *layout
-*simple line
-*seperate line
+**simple line
+**seperate line
 *element
 **cell:typeA
 **line:typeE
@@ -66,8 +68,8 @@ B.Only One Table for User Data
 **html  |html5 | javascript | pdf | email....
 *template
 **form | display | filter | X
-**state
-***form | display | filter | X
+*state
+**form | display | filter | X
 
 ;Element
 *Xpath
@@ -109,14 +111,14 @@ B.Only One Table for User Data
 **Form | Didplay | Filter | import | export | mail | pdf
 
 ;Session
-*id
-**intro
-**body
-**outro
-**filter
-*sesion id
-*state
-**stack | stdin | buffer | stdout
+**id
+***intro
+***body
+***outro
+***filter
+**sesion id
+**state
+***stack | stdin | buffer | stdout
 
 ;UI
 *ajyax -form
@@ -124,17 +126,16 @@ B.Only One Table for User Data
 *html -list,form,detail,e-tag
 
 ;Controler
-*Components
-**Connection (PDO,Joomla)
-***user
-***password
-***database
-***table
-**Excution
-***select
-***inster
-***update
-***delete
+*Connection (PDO,Joomla)
+**user
+**password
+**database
+**table
+*Excution
+**select
+**inster
+**update
+**delete
 *Track
 *IO(access roll, file permmision)
 *Memory(cahce,buffer,tmp)
@@ -142,16 +143,16 @@ B.Only One Table for User Data
 
 
 ---------
-**databse access
-***view:R,form:RW
-**Show/Hide
-***display=1:Show,form=1:hide,filter=1:Show
-**access groups white list
-***2,5,8,9...
-**view groups white list
-***2,6,8,9...
-**activate group white list
-***2,6,8,9...
+*databse access
+**view:R,form:RW
+*Show/Hide
+**display=1:Show,form=1:hide,filter=1:Show
+*access groups white list
+**2,5,8,9...
+*view groups white list
+**2,6,8,9...
+*activate group white list
+**2,6,8,9...
 
 ;Magician
 *Render (setter,gettter,sorter,generator,generator,modifier,calculator,decorder,optimizer)
