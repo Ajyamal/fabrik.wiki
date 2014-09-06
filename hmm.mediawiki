@@ -140,10 +140,14 @@ Object
 *log(binary)
 
 ;Magician
-*Render (setter,gettter,sorter,generator,generator,modifier,calculator,decorder,optimizer)
-*Storer (setter,gettter,sorter,generator,modifier,calculator,encoder,optimizer)
-*Builder(formater,transformer(tree,regroup),converter...) 
-*Process (prepear,threader,excution,error,debug)
+*Render
+**setter,gettter,sorter,generator,generator,modifier,calculator,decorder,optimizer
+*Storer
+**setter,gettter,sorter,generator,modifier,calculator,encoder,optimizer
+*Builder
+**formater,transformer(tree,regroup),converter...
+*Process
+**prepear,threader,excution,error,debug
 ;Format
 *php array
 *json
