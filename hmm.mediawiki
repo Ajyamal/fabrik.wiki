@@ -51,10 +51,6 @@ IN | OUT | Filter
 *id
 *parent_id
 *name
-*connection
-**1,2,4,7,9
-
-;Element : view Model
 *state
 **element
 *Xpath
@@ -62,12 +58,16 @@ IN | OUT | Filter
 *hierarical
 **el1 - el1.1 | el1 - el1.2
 **elA:elB | null:null,null:null,elG:elX
+*connection
+**1,2,4,7,9
+*entity
+**1
 
 ;Field : Data Model
-**id
-**name
-**State
-***element
+*id
+*name
+*state
+**element
 
 ;Field : View Model
 *Form
@@ -92,7 +92,7 @@ IN | OUT | Filter
 ***Session{R:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
 ***OperaterR:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
 ***Showin_view{load:On,show:Off}Count{R:1,W:1,RW:1,RWD:1}
-**Showin_form{load:On,show:On}Count{R:1,W:1,RW:1,RWD:1}
+***Showin_form{load:On,show:On}Count{R:1,W:1,RW:1,RWD:1}
 *Didplay
 *Filter
 *import
@@ -160,11 +160,22 @@ B.Only One Table for User Data
 **sesion id
 
 ;Controler
-;Track
+*Components
+**Connection (PDO,Joomla)
+***user
+***password
+***database
+***table
+**Excution
+***select
+***inster
+***update
+***delete
+*Track
 *IO(access roll, file permmision)
-*Connection (PDO,Joomla)
 *Memory(cahce,buffer,tmp)
 *log(binary)
+
 ;Magician
 *Render (setter,gettter,sorter,generator,generator,modifier,calculator,decorder,optimizer)
 *Storer (setter,gettter,sorter,generator,modifier,calculator,encoder,optimizer)
