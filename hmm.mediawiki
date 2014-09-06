@@ -10,18 +10,19 @@ Object
 **opened | closed
 **form | display | filter
 *state
-**Session
-;Document
+**session
+;Section
 Object
 *id
 *name
 *state
-**document
+**section
 ;Element
 Object
 *id
-*parent_id
 *name
+*parent_id
+*child_id
 *state
 **element
 ;Field
@@ -38,23 +39,16 @@ Object
 **If bigtable which is on mysql was avariable?
 
 ===View Model===
-;Form & Display
+;UI
 *state
-**IN | OUT | Filter
-*modal
+**Ajyax | html5 | javascript |Jquery
+*manner
 **form | display
-**element
+**elements
 *template
-**space
-**controller
-*static)
-**form | display
-**element
-**group
-**template
-**controller
+*controller
 
-;Document
+;Section
 *layout
 **simple line
 **seperate line
@@ -65,7 +59,7 @@ Object
 **grid(X,Y):typeB
 **section:typeA
 *mediatype
-**html  |html5 | javascript | pdf | email....
+**html | pdf | email....
 *template
 **form | display | filter | X
 *state
@@ -119,11 +113,6 @@ Object
 **sesion id
 **state
 ***stack | stdin | buffer | stdout
-
-;UI
-*ajyax -form
-*js(moot) -filter,navigation,l-tag
-*html -list,form,detail,e-tag
 
 ;Controler
 *Connection (PDO,Joomla)
