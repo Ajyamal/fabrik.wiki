@@ -64,6 +64,14 @@ Object
 **elA:elB | null:null,null:null,elG:elX
 *connection
 **1,2,4,7,9
+*Show/Hide
+**display=1:Show,form=1:hide,filter=1:Show
+*access groups white list
+**2,5,8,9...
+*view groups white list
+**2,6,8,9...
+*activate group white list
+**2,6,8,9...
 ;Element
 *table
 **1
@@ -87,7 +95,7 @@ Object
 **size
 **required
 **whatever
-*Type
+*Option
 **field{x:y,....}
 **date{x:y,....}
 **google{x:y,....}
@@ -100,6 +108,8 @@ Object
 ***Ajyax,Mootool
 **Showin_display{load:On,show:Off}Count{R:1,W:1,RW:1,RWD:1}
 **Showin_form{load:On,show:On}Count{R:1,W:1,RW:1,RWD:1}
+*databse access
+**view:R,form:RW
 *State
 **Form | Didplay | Filter | import | export | mail | pdf
 
@@ -128,19 +138,6 @@ Object
 *IO(access roll, file permmision)
 *Memory(cahce,buffer,tmp)
 *log(binary)
-
-
----------
-*databse access
-**view:R,form:RW
-*Show/Hide
-**display=1:Show,form=1:hide,filter=1:Show
-*access groups white list
-**2,5,8,9...
-*view groups white list
-**2,6,8,9...
-*activate group white list
-**2,6,8,9...
 
 ;Magician
 *Render (setter,gettter,sorter,generator,generator,modifier,calculator,decorder,optimizer)
