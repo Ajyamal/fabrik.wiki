@@ -1,12 +1,40 @@
 ;Long tail and big table metapha
 id,element - form,view,space,control,group,magician,history parm... 
 ----------
-;UI
- ajyax -form
- js(moot) -filter,navigation,l-tag
- html -list,form,detail,e-tag
+===Data Model===
 
-<span style="font-size:1em">View Model</span>
+;Session
+*Object
+**id
+
+;Document
+Object
+*id
+*name
+
+;Element
+Object
+*id
+*parent_id
+*name
+*state
+**element
+
+;Field
+Object
+*id
+*name
+*state
+**field
+
+;Table(entity)
+A.One Table Name ⇔ One Element Name
+ -> Flexible Join but make a bunch of join statements.
+ -> Can join ON PHP.
+B.Only One Table for User Data
+ -> If bigtable which is on mysql was avariable?
+
+===View Model===
 ;Form & Display
 *state
 **IN | OUT | Filter
@@ -83,51 +111,7 @@ id,element - form,view,space,control,group,magician,history parm...
 *mail
 *pdf
 
-<span style="font-size:1em">Data Model</span>
-;Document
-Object
-*id
-*name
-
-;Element
-Object
-*id
-*parent_id
-*name
-*state
-**element
-
-;Field
-Object
-*id
-*name
-*state
-**field
-
----------
-**databse access
-***view:R,form:RW
-**Show/Hide
-***display=1:Show,form=1:hide,filter=1:Show
-**access groups white list
-***2,5,8,9...
-**view groups white list
-***2,6,8,9...
-**activate group white list
-***2,6,8,9...
-
----------
-;Structual Model : Table(entity)
-A.One Table Name ⇔ One Element Name
- -> Flexible Join but make a bunch of join statements.
- -> Can join ON PHP.
-B.Only One Table for User Data
- -> If bigtable which is on mysql was avariable?
-
-;Structual Model : Session
-*Object
-**id
-*Meta
+;Session
 **state
 ***opened | closed
 **manner
@@ -140,6 +124,8 @@ B.Only One Table for User Data
 ***outro
 ***filter
 **sesion id
+**state
+***stack
 ;stdin
 *Object
 **id
@@ -148,6 +134,8 @@ B.Only One Table for User Data
 ***outro
 ***filter
 **sesion id
+**state
+***stdin
 ;buffer
 *Object
 **id
@@ -156,6 +144,8 @@ B.Only One Table for User Data
 ***outro
 ***filter
 **sesion id
+**state
+***buffer
 ;stdout
 *Object
 **id
@@ -164,6 +154,13 @@ B.Only One Table for User Data
 ***outro
 ***filter
 **sesion id
+**state
+***stdout
+
+;UI
+*ajyax -form
+*js(moot) -filter,navigation,l-tag
+*html -list,form,detail,e-tag
 
 ;Controler
 *Components
@@ -181,6 +178,19 @@ B.Only One Table for User Data
 *IO(access roll, file permmision)
 *Memory(cahce,buffer,tmp)
 *log(binary)
+
+
+---------
+**databse access
+***view:R,form:RW
+**Show/Hide
+***display=1:Show,form=1:hide,filter=1:Show
+**access groups white list
+***2,5,8,9...
+**view groups white list
+***2,6,8,9...
+**activate group white list
+***2,6,8,9...
 
 ;Magician
 *Render (setter,gettter,sorter,generator,generator,modifier,calculator,decorder,optimizer)
