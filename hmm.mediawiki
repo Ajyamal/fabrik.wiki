@@ -50,6 +50,23 @@ Object
 *controller
 
 ;Section
+*mediatype
+**html | pdf | email....
+*template
+**form | display | filter | X
+*state
+**form | display | filter | X
+;Group
+*Xpath
+**FieldA,FieldC...
+*hierarical
+**el1 - el1.1 | el1 - el1.2
+**elA:elB | null:null,null:null,elG:elX
+*connection
+**1,2,4,7,9
+;Element
+*table
+**1
 *layout
 **simple line
 **seperate line
@@ -59,26 +76,7 @@ Object
 **block:typeD
 **grid(X,Y):typeB
 **section:typeA
-*mediatype
-**html | pdf | email....
-*template
-**form | display | filter | X
-*state
-**form | display | filter | X
-
-;Element
-*Xpath
-**FieldA,FieldC...
-*hierarical
-**el1 - el1.1 | el1 - el1.2
-**elA:elB | null:null,null:null,elG:elX
-*connection
-**1,2,4,7,9
-*entity
-**1
-
 ;Field
-
 *Dom
 **type
 **label
