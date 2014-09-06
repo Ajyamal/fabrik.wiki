@@ -104,14 +104,14 @@ Object
 **Form | Didplay | Filter | import | export | mail | pdf
 
 ;Session
-**id
-***intro
-***body
-***outro
-***filter
-**sesion id
-**state
-***stack | stdin | buffer | stdout
+*id
+*intro
+*body
+*outro
+*filter
+*sesion id
+*state
+**stack | stdin | buffer | stdout
 
 ;Controler
 *Connection (PDO,Joomla)
