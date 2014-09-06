@@ -6,6 +6,10 @@ id,element - form,view,space,control,group,magician,history parm...
 ;Session
 Object
 *id
+*state
+**opened | closed
+*manner
+**form | display | filter
 ;Document
 Object
 *id
@@ -77,43 +81,34 @@ B.Only One Table for User Data
 **1
 
 ;Field
-*Form
-**Dom
-***type
-***label
-***description
-***class
-***readonly
-***disabled
-***size
-***required
-***whatever
-**Type
-***field{x:y,....}
-***date{x:y,....}
-***google{x:y,....}
-***user{x:y,....}
-***databasejoin{x:y,....}
-**Access
-***File{R:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
-***Session{R:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
-***OperaterR:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
-***Showin_view{load:On,show:Off}Count{R:1,W:1,RW:1,RWD:1}
-***Showin_form{load:On,show:On}Count{R:1,W:1,RW:1,RWD:1}
-*Didplay
-*Filter
-*import
-*export
-*mail
-*pdf
+
+*Dom
+**type
+**label
+**description
+**class
+**readonly
+**disabled
+**size
+**required
+**whatever
+*Type
+**field{x:y,....}
+**date{x:y,....}
+**google{x:y,....}
+**user{x:y,....}
+**databasejoin{x:y,....}
+*Access
+**Database{R:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
+**Session{R:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
+**OperaterR:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
+***Ajyax,Mootool
+**Showin_display{load:On,show:Off}Count{R:1,W:1,RW:1,RWD:1}
+**Showin_form{load:On,show:On}Count{R:1,W:1,RW:1,RWD:1}
+*State
+**Form | Didplay | Filter | import | export | mail | pdf
 
 ;Session
-**state
-***opened | closed
-**manner
-***form | view
-;stack
-*Object
 **id
 ***intro
 ***body
@@ -121,37 +116,7 @@ B.Only One Table for User Data
 ***filter
 **sesion id
 **state
-***stack
-;stdin
-*Object
-**id
-***intro
-***body
-***outro
-***filter
-**sesion id
-**state
-***stdin
-;buffer
-*Object
-**id
-***intro
-***body
-***outro
-***filter
-**sesion id
-**state
-***buffer
-;stdout
-*Object
-**id
-***intro
-***body
-***outro
-***filter
-**sesion id
-**state
-***stdout
+***stack | stdin | buffer | stdout
 
 ;UI
 *ajyax -form
