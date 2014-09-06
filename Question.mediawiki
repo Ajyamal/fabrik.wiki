@@ -34,7 +34,7 @@ Fab 3.0.8-3.1b
 ; How to put submission php's on cache ?
  try to rewrite to class style.
 ; Toggle on the list
- Find the parameter posision, and customize as preset.  
+ Find the parameter posision, and customize as preset.
  
 =Done=
 =====Not be able=====
