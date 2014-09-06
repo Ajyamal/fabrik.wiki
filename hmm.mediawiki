@@ -109,14 +109,14 @@ B.Only One Table for User Data
 **Form | Didplay | Filter | import | export | mail | pdf
 
 ;Session
-**id
-***intro
-***body
-***outro
-***filter
-**sesion id
-**state
-***stack | stdin | buffer | stdout
+*id
+**intro
+**body
+**outro
+**filter
+*sesion id
+*state
+**stack | stdin | buffer | stdout
 
 ;UI
 *ajyax -form
