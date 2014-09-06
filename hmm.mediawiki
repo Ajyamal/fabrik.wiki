@@ -6,13 +6,14 @@ id,element - form,view,space,control,group,magician,history parm...
  js(moot) -filter,navigation,l-tag
  html -list,form,detail,e-tag
 
-;View Model : Form & Display
-IN | OUT | Filter
-*dynamic
+<span style="font-size:1em">View Model</span>
+;Form & Display
+*state
+**IN | OUT | Filter
+*modal
 **form | display
 **element
-**group
-**template
+*template
 **space
 **controller
 *static)
@@ -23,12 +24,7 @@ IN | OUT | Filter
 **space
 **controller
 
-------
-;Document : View Model
-Object
-*id
-*name
-Propertiy
+;Document
 *layout
 *simple line
 *seperate line
@@ -44,15 +40,8 @@ Propertiy
 **form | display | filter | X
 **state
 ***form | display | filter | X
-**tags(fields)
-***1D,2D,3D,4D,5D
 
-;Element : Data Model
-*id
-*parent_id
-*name
-*state
-**element
+;Element
 *Xpath
 **FieldA,FieldC...
 *hierarical
@@ -63,13 +52,7 @@ Propertiy
 *entity
 **1
 
-;Field : Data Model
-*id
-*name
-*state
-**element
-
-;Field : View Model
+;Field
 *Form
 **Dom
 ***type
@@ -99,6 +82,28 @@ Propertiy
 *export
 *mail
 *pdf
+
+<span style="font-size:1em">Data Model</span>
+;Document
+Object
+*id
+*name
+
+;Element
+Object
+*id
+*parent_id
+*name
+*state
+**element
+
+;Field
+Object
+*id
+*name
+*state
+**field
+
 ---------
 **databse access
 ***view:R,form:RW
@@ -110,6 +115,7 @@ Propertiy
 ***2,6,8,9...
 **activate group white list
 ***2,6,8,9...
+
 ---------
 ;Structual Model : Table(entity)
 A.One Table Name ⇔ One Element Name
@@ -209,7 +215,5 @@ Fabrik working bulild flow
  6. 
  7. Make a Paren and child.
  8. Add property and attribe
-
-
 
 hmm...
