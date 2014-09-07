@@ -63,11 +63,11 @@ id,element - form,view,space,control,group,magician,history parm...
 ;HTML
 *layout
 **inline
-***<a>,<abbr>,<acronym>,<b>,<basefont>,<bdo>,<big>,<br>,<cite>,<code>,<dfn>,<em>,<font>,<i>,<img>,<input>,<kbd>,<label>,<q>,<s>,<samp>,<select>,
-<small>,<span>,<strike>,<strong>,<sub>,<sup>,<textarea>,<tt>,<u>,<var> 
+<code><a>,<abbr>,<acronym>,<b>,<basefont>,<bdo>,<big>,<br>,<cite>,<code>,<dfn>,<em>,<font>,<i>,<img>,<input>,<kbd>,<label>,<q>,<s>,<samp>,<select>,
+<small>,<span>,<strike>,<strong>,<sub>,<sup>,<textarea>,<tt>,<u>,<var></code>
 **block
-***<address>,<blockquote>,<center>,<div>,<dl>,<fieldset>,<form>,<h1>-<h6>,
-<hr>,<noframes>,<noscript>,<ol>,<p>,<pre>,<table>,<ul> 
+<code><code><address>,<blockquote>,<center>,<div>,<dl>,<fieldset>,<form>,<h1>-<h6>,
+<hr>,<noframes>,<noscript>,<ol>,<p>,<pre>,<table>,<ul></code>
 *Field
 **type
 **label
