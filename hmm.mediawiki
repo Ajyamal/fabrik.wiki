@@ -5,21 +5,18 @@ id,element - form,view,space,control,group,magician,history parm...
 ===Data===
 
 ;View/Session
-Object
 *id
 *name
 *state
 **form | display | filter
 
 ;Section
-Object
 *id
 *name
 *state
 **section
 
 ;Element
-Object
 *id
 *name
 *parent_id
@@ -29,14 +26,17 @@ Object
 **element
 
 ;Field
-Object
 *id
 *name
 *state
 **field
 
 ;Group
-*Xpath
+*id
+*name
+*state
+**group
+*xpath
 **FieldA,FieldC...
 *hierarical
 **el1-el1.1 | el1-el1.2
