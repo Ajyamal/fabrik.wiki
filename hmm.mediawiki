@@ -116,8 +116,7 @@ id,element - form,view,space,control,group,magician,history parm...
 **databasejoin{x:y,....}
 *State
 **Form | Didplay | Modal
-
-;Controler
+===Controler===
 JS
 *ConnectSesson(Ajyax,JS)
 *data
