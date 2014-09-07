@@ -32,7 +32,7 @@ Object
 *name
 *state
 **field
-;Table(entity)
+;Table(records)
 *A.One Table Name ⇔ One Element Name
 **Flexible Join but make a bunch of join statements.
 **Can join ON PHP.
@@ -48,7 +48,6 @@ Object
 **elements
 *template
 *controller
-
 ;Section
 *mediatype
 **html | pdf | email....
@@ -84,11 +83,8 @@ Object
 **block:typeD
 **grid(X,Y):typeB
 **section:typeA
-*Statement
-**select
-**inster
-**update
-**delete
+*Operator
+**
 ;Field
 *Dom
 **type
@@ -100,23 +96,9 @@ Object
 **size
 **required
 **whatever
-*Option
-**field{x:y,....}
-**date{x:y,....}
-**google{x:y,....}
-**user{x:y,....}
-**databasejoin{x:y,....}
-*Access
-**Database{R:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
-**Session{R:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
-**OperaterR:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
-***Ajyax,Mootool
-**Showin_display{load:On,show:Off}Count{R:1,W:1,RW:1,RWD:1}
-**Showin_form{load:On,show:On}Count{R:1,W:1,RW:1,RWD:1}
-*databse access
-**view:R,form:RW
 *State
 **Form | Didplay | Modal
+
 ;Session
 *id
 *intro
@@ -126,21 +108,58 @@ Object
 *sesion id
 *state
 **stack | stdin | buffer | stdout
+*Plugin
+*field{x:y,....}
+*date{x:y,....}
+*google{x:y,....}
+*user{x:y,....}
+*databasejoin{x:y,....}
 
 ;Controler
-*Connection (PDO,Joomla)
+*ConnectSesson(Ajyax,JS)
+*col
+**filter
+**toggle
+*row
+**filter
+**toggle
+*ConnectDB (PDO,Joomla)
 **user
 **password
 **host
 **database
 **table
 **param
-*acl
+*SQL
+**select
+**inster
+**update
+**delete
+*URI
+
+
+;IO
+*access
+*file
+;Memory
+*cahce
+*buffer
+*tmp
+;log(binary)
+
+;Criteria
 **select:1,inster:1,update:1,delete:0
-*Track
-*IO(access roll, file permmision)
-*Memory(cahce,buffer,tmp)
-*log(binary)
+*Access
+**Database
+***Right{R:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
+**Session
+***Right{R:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
+**Operator
+***Right{R:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
+**Showin_display
+***Right{load:On,show:Off}Count{R:1,W:1,RW:1,RWD:1}
+**Showin_form
+***Right{load:On,show:On}Count{R:1,W:1,RW:1,RWD:1}
 
 ;Magician
 *Render
@@ -151,6 +170,7 @@ Object
 **formater,transformer(tree,regroup),converter...
 *Process
 **prepear,threader,excution,error,debug
+
 ;Format
 *php array
 *json
