@@ -30,13 +30,14 @@ id,element - form,view,space,control,group,magician,history parm...
 **2,5,8,9...
 *activate group white list
 **2,6,8,9...
-*class
-**Form | Didplay | Modal 
-===View===
 *Show/Hide
 **1,2,6,8
 *view groups white list
 **2,6,8,9...
+*class
+**Form | Didplay | Modal 
+===View===
+
 ==Element Model==
 ===Data===
 ;Field
