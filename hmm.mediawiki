@@ -1,25 +1,8 @@
 ;Long tail and big table metapha
 id,element - form,view,space,control,group,magician,history parm... 
 ----------
-==SessionModel==
-===Data===
-;View/Session
-*id
-*name
-*class
-**form | display | filter
-===View===
-;Session
-*id
-*intro
-*body
-*outro
-*filter
-*sesion id
-*state
-**stack | stdin | buffer | stdout
 
-==ElementModel==
+==Element Model==
 ===Data===
 ;Element
 *id
@@ -142,15 +125,6 @@ SQL
 **delete
 URI
 
-;IO
-*access
-*file
-;Memory
-*cahce
-*buffer
-*tmp
-;log(binary)
-
 ;Criteria
 *select:1,inster:1,update:1,delete:0
 *Access
@@ -165,6 +139,25 @@ URI
 **Showin_form
 ***Right{load:On,show:On} Count{R:1,W:1,RW:1,RWD:1}
 
+==Session Model==
+===Data===
+*id
+*name
+*class
+**stack | stdin | buffer | stdout
+===View===
+*id
+*intro
+*body
+*outro
+*filter
+*sesion id
+*state
+**form | display | filter
+===Control===
+
+==Form Model==
+
 ;Magician
 *Render
 **setter,gettter,sorter,generator,modifier,calculator,decorder,optimizer
@@ -175,11 +168,21 @@ URI
 *Process
 **prepear,threader,excution,error,debug
 
+;IO
+*access
+*file
+;Memory
+*cahce
+*buffer
+*tmp
+;log(binary)
+
 ;Format
 *php array
 *json
 *xml
 *csv
+
 ;Meta History 
 *view
 *form
