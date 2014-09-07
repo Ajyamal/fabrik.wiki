@@ -1,7 +1,8 @@
 ;Long tail and big table metapha
 id,element - form,view,space,control,group,magician,history parm... 
 ----------
-===Data Model===
+==ElementModel==
+===Data===
 
 ;View/Session
 Object
@@ -38,7 +39,7 @@ Object
 *B.Only One Table for User Data
 **If bigtable which is on mysql was avariable?
 
-===View Model===
+===View===
 ;UI
 *state
 **Ajyax | html5 | javascript |Jquery
@@ -136,7 +137,6 @@ Object
 **update
 **delete
 *URI
-
 
 ;IO
 *access
