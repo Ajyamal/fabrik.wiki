@@ -101,15 +101,19 @@ id,element - form,view,space,control,group,magician,history parm...
 **Form | Didplay | Modal
 ===Controler===
 JS
-*ConnectSesson(Ajyax,JS)
 *data
 **filter,add,edit,delete,copy,batch
 ***row | col
 *view
-**Show,Hide,toggle
+**show,hide,toggle
 ***row | col
 PHP
-
+*data
+**filter,add,edit,delete,copy,batch
+***row | col
+*view
+**show,hide,toggle
+***row | col
 SQL
 *ConnectDB (PDO,Joomla)
 **user
