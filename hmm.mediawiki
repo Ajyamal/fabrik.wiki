@@ -57,9 +57,15 @@ id,element - form,view,space,control,group,magician,history parm...
 ;HTML4
 *layout
 **inline
-***<code><a>,<abbr>,<acronym>,<b>,<basefont>,<bdo>,<big>,<br>,<cite>,<code>,<dfn>,<em>,<font>,<i>,<img>,<input>,<kbd>,<label>,<q>,<s>,<samp>,<select>,<small>,<span>,<strike>,<strong>,<sub>,<sup>,<textarea>,<tt>,<u>,<var></code>
+***input
+****<code><input>,<label></code>
+***output
+****<code><a>,<abbr>,<acronym>,<b>,<basefont>,<bdo>,<big>,<br>,<cite>,<code>,<dfn>,<em>,<font>,<i>,<img>,<kbd>,<q>,<s>,<samp>,<select>,<small>,<span>,<strike>,<strong>,<sub>,<sup>,<textarea>,<tt>,<u>,<var></code>
 **block
-***<code><code><address>,<blockquote>,<center>,<div>,<dl>,<fieldset>,<form>,<h1>-<h6>,<hr>,<noframes>,<noscript>,<ol>,<p>,<pre>,<table>,<ul></code>
+***input
+****<code><form>,<fieldset></code>
+***output
+****<code><code><address>,<blockquote>,<center>,<div>,<dl>,<h1>-<h6>,<hr>,<noframes>,<noscript>,<ol>,<p>,<pre>,<table>,<ul></code>
 *Field
 **type
 **label
