@@ -1,29 +1,41 @@
 ;Long tail and big table metapha
 id,element - form,view,space,control,group,magician,history parm... 
 ----------
-==ElementModel==
+==SessionModel==
 ===Data===
-
 ;View/Session
 *id
 *name
 *class
 **form | display | filter
+===View===
+;Session
+*id
+*intro
+*body
+*outro
+*filter
+*sesion id
+*state
+**stack | stdin | buffer | stdout
+
+==ElementModel==
+===Data===
+;Element
+*id
+*name
+*parent_id
+*child_id
+*section_id
+*group_id
+*class
+**element
 
 ;Section
 *id
 *name
 *class
 **section
-
-;Element
-*id
-*name
-*parent_id
-*child_id
-*group_id
-*class
-**element
 
 ;Field
 *id
@@ -85,7 +97,7 @@ id,element - form,view,space,control,group,magician,history parm...
 **grid(X,Y):typeB
 **section:typeA
 *Operator
-**
+**Ajyax:on
 ;Field
 *Dom
 **type
@@ -96,26 +108,14 @@ id,element - form,view,space,control,group,magician,history parm...
 **disabled
 **size
 **required
-**whatever
+*Extention
+**field{x:y,....}
+**date{x:y,....}
+**google{x:y,....}
+**user{x:y,....}
+**databasejoin{x:y,....}
 *State
 **Form | Didplay | Modal
-
-;Session
-*id
-*intro
-*body
-*outro
-*filter
-*sesion id
-*state
-**stack | stdin | buffer | stdout
-
-;Plugin
-*field{x:y,....}
-*date{x:y,....}
-*google{x:y,....}
-*user{x:y,....}
-*databasejoin{x:y,....}
 
 ;Controler
 JS
