@@ -1,7 +1,7 @@
 ;Long tail and big table metapha
 id,element - form,view,space,control,group,magician,history parm... 
 ----------
-===UI Model===
+==UI Model==
 *name
 **Ajyax | html5 | javascript |Jquery
 *state
@@ -18,26 +18,23 @@ id,element - form,view,space,control,group,magician,history parm...
 **form | display | modal
 ==Group Model==
 ===Data===
-*xpath
+*composite
 **FieldA,FieldC...
 *hierarical
 **el1-el1.1 | el1-el1.2
 **elA:elB | null:null,null:null,elG:elX
 *connection
 **1,2,4,7,9
-*Show/Hide
-**1,2,6,8
 *access groups white list
 **2,5,8,9...
-*view groups white list
-**2,6,8,9...
 *activate group white list
 **2,6,8,9...
+===View===
+*Show/Hide
+**1,2,6,8
+*view groups white list
+**2,6,8,9...
 *Section
-**id
-**name
-**class
-***section
 
 ==Element Model==
 ===Data===
