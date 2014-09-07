@@ -35,7 +35,7 @@ id,element - form,view,space,control,group,magician,history parm...
 *id
 *name
 *state
-**group
+**form | display | filter
 *xpath
 **FieldA,FieldC...
 *hierarical
