@@ -16,24 +16,27 @@ id,element - form,view,space,control,group,magician,history parm...
 *controller
 ==Group Model==
 ===Data===
-*hierarical
+*Composite
 **elA:elB | null:null,null:null,elG:elX
+*Section
+**FieldSetA,FieldSetC...
+*FieldSet
+**FieldA,FieldC..
 *connection
 **1,2,4,7,9
+*user groups white list
+**2,5,8,9...
 *access groups white list
 **2,5,8,9...
 *activate group white list
 **2,6,8,9...
-*Section
-**FieldSetA,FieldSetC...
-*FieldSet
-**FieldA,FieldC...
+*class
+**Form | Didplay | Modal 
 ===View===
 *Show/Hide
 **1,2,6,8
 *view groups white list
 **2,6,8,9...
-*Section
 ==Element Model==
 ===Data===
 ;Field
@@ -157,26 +160,25 @@ URI
 **form | display | filter
 ===Control===
 
-==Form Model==
-
-;Magician
-*Render
+==Processing Model==
+*Display
 **setter,gettter,sorter,generator,modifier,calculator,decorder,optimizer
-*Storer
+*Form
 **setter,gettter,sorter,generator,modifier,calculator,encoder,optimizer
 *Builder
 **formater,transformer(tree,regroup),converter...
-*Process
-**prepear,threader,excution,error,debug
 
-;IO
-*access
+**prepear,threader,excution,error,debug
+*Request
+*Response
+*Redirect
+
 *file
 ;Memory
 *cahce
 *buffer
 *tmp
-;log(binary)
+*log(binary)
 
 ;Format
 *php array
