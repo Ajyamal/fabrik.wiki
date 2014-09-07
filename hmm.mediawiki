@@ -32,10 +32,6 @@ id,element - form,view,space,control,group,magician,history parm...
 **field
 
 ;Group
-*id
-*name
-*class
-**form | display | filter
 *xpath
 **FieldA,FieldC...
 *hierarical
@@ -44,7 +40,7 @@ id,element - form,view,space,control,group,magician,history parm...
 *connection
 **1,2,4,7,9
 *Show/Hide
-**display=1:Show,form=1:hide,filter=1:Show
+**1,2,6,8
 *access groups white list
 **2,5,8,9...
 *view groups white list
@@ -124,13 +120,15 @@ id,element - form,view,space,control,group,magician,history parm...
 ;Controler
 JS
 *ConnectSesson(Ajyax,JS)
-**col
-***filter
-***toggle
-**row
-***filter
-***toggle
+*data
+**filter,add,edit,delete,copy,batch
+***row | col
+*view
+**Show,Hide,toggle
+***row | col
 PHP
+
+SQL
 *ConnectDB (PDO,Joomla)
 **user
 **password
@@ -138,13 +136,12 @@ PHP
 **database
 **table
 **param
-SQL
 *ConectTBL
 **select
 **inster
 **update
 **delete
-*URI
+URI
 
 ;IO
 *access
