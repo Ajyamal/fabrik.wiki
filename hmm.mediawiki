@@ -51,7 +51,7 @@ id,element - form,view,space,control,group,magician,history parm...
 *B.Only One Table for User Data
 **If bigtable which is on mysql was avariable?
 ===View===
-;HTML
+;HTML4
 *layout
 **inline
 ***<code><a>,<abbr>,<acronym>,<b>,<basefont>,<bdo>,<big>,<br>,<cite>,<code>,<dfn>,<em>,<font>,<i>,<img>,<input>,<kbd>,<label>,<q>,<s>,<samp>,<select>,<small>,<span>,<strike>,<strong>,<sub>,<sup>,<textarea>,<tt>,<u>,<var></code>
@@ -66,18 +66,21 @@ id,element - form,view,space,control,group,magician,history parm...
 **disabled
 **size
 **required
-*Extention
+
+*class
+**Form | Didplay | Modal
+;HTML5
+*Type
+**button,checkbox,color,date,datetime,datetime-local,email,file,hidden,image,month,number,password,radio,range,reset,search,submit,tel,text,time,url,week 
+*Drag and Drop
+
+*Plugin
 **field{x:y,....}
 **date{x:y,....}
 **google{x:y,....}
 **user{x:y,....}
 **databasejoin{x:y,....}
-*class
-**Form | Didplay | Modal
-;HTML5
-Drag and Drop
-*Type
-**button,checkbox,color,date,datetime,datetime-local,email,file,hidden,image,month,number,password,radio,range,reset,search,submit,tel,text,time,url,week 
+
 ===Controler===
 JS
 *data
@@ -99,6 +102,9 @@ PHP
 *session
 **filter,add,edit,delete,copy,paste,batch,calc
 ***row | col
+*connection
+**database
+**table
 SQL
 *DB
 **user
