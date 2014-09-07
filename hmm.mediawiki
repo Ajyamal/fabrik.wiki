@@ -6,6 +6,7 @@ id,element - form,view,space,control,group,magician,history parm...
 ;View/Session
 Object
 *id
+*name
 *state
 **form | display | filter
 
