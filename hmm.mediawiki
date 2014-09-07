@@ -72,9 +72,12 @@ id,element - form,view,space,control,group,magician,history parm...
 **google{x:y,....}
 **user{x:y,....}
 **databasejoin{x:y,....}
-*State
+*class
 **Form | Didplay | Modal
 ;HTML5
+Drag and Drop
+*Type
+**button,checkbox,color,date,datetime,datetime-local,email,file,hidden,image,month,number,password,radio,range,reset,search,submit,tel,text,time,url,week 
 ===Controler===
 JS
 *data
@@ -194,7 +197,7 @@ Fabrik working bulild flow
  2. import it to element world
  3. Make a group name list
  4. import it to group world
- 5. drop each element to these group.
+ 5. drag & drop each element to these group.
  6. 
  7. Make a Paren and child.
  8. Add property and attribe
