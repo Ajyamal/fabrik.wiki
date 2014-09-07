@@ -1,6 +1,21 @@
 ;Long tail and big table metapha
 id,element - form,view,space,control,group,magician,history parm... 
 ----------
+===UI Model===
+*name
+**Ajyax | html5 | javascript |Jquery
+*state
+**form | display
+*elements
+*template
+*controller
+;Section
+*mediatype
+**html | pdf | email....
+*template
+**form | display | filter | import | export | mail | pdf
+*state
+**form | display | modal
 ==Group Model==
 ===Data===
 *xpath
@@ -50,22 +65,6 @@ id,element - form,view,space,control,group,magician,history parm...
 **If bigtable which is on mysql was avariable?
 
 ===View===
-;UI
-*name
-**Ajyax | html5 | javascript |Jquery
-*state
-**form | display
-*elements
-*template
-*controller
-;Section
-*mediatype
-**html | pdf | email....
-*template
-**form | display | filter | import | export | mail | pdf
-*state
-**form | display | modal
-
 ;Element
 *table
 **1
