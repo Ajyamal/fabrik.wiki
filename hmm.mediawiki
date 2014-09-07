@@ -107,6 +107,8 @@ JS
 *view
 **show,hide,toggle
 ***row | col
+*session
+**filter,add,edit,delete,copy,batch
 PHP
 *data
 **filter,add,edit,delete,copy,batch
@@ -114,20 +116,25 @@ PHP
 *view
 **show,hide,toggle
 ***row | col
+*session
+**filter,add,edit,delete,copy,batch
 SQL
-*ConnectDB (PDO,Joomla)
+*DB
 **user
 **password
 **host
 **database
 **table
 **param
-*ConectTBL
+*TBL
 **select
 **inster
 **update
 **delete
 URI
+*object
+*prameter
+*opeland
 
 ;Criteria
 *select:1,inster:1,update:1,delete:0
