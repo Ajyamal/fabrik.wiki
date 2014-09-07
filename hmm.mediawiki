@@ -3,14 +3,12 @@ id,element - form,view,space,control,group,magician,history parm...
 ----------
 ===Data Model===
 
-;Session
+;View/Session
 Object
 *id
-*manner
-**opened | closed
-**form | display | filter
 *state
-**session
+**form | display | filter
+
 ;Section
 Object
 *id
@@ -45,7 +43,7 @@ Object
 **Ajyax | html5 | javascript |Jquery
 *manner
 **form | display
-**elements
+*elements
 *template
 *controller
 ;Section
@@ -108,7 +106,8 @@ Object
 *sesion id
 *state
 **stack | stdin | buffer | stdout
-*Plugin
+
+;Plugin
 *field{x:y,....}
 *date{x:y,....}
 *google{x:y,....}
@@ -117,12 +116,12 @@ Object
 
 ;Controler
 *ConnectSesson(Ajyax,JS)
-*col
-**filter
-**toggle
-*row
-**filter
-**toggle
+**col
+***filter
+***toggle
+**row
+***filter
+***toggle
 *ConnectDB (PDO,Joomla)
 **user
 **password
@@ -148,18 +147,18 @@ Object
 ;log(binary)
 
 ;Criteria
-**select:1,inster:1,update:1,delete:0
+*select:1,inster:1,update:1,delete:0
 *Access
 **Database
-***Right{R:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
+***Right{R:On,W:Off,RW:Off,RWD:Off} Count{R:1,W:1,RW:1,RWD:1}
 **Session
-***Right{R:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
+***Right{R:On,W:Off,RW:Off,RWD:Off} Count{R:1,W:1,RW:1,RWD:1}
 **Operator
-***Right{R:On,W:Off,RW:Off,RWD:Off}Count{R:1,W:1,RW:1,RWD:1}
+***Right{R:On,W:Off,RW:Off,RWD:Off} Count{R:1,W:1,RW:1,RWD:1}
 **Showin_display
-***Right{load:On,show:Off}Count{R:1,W:1,RW:1,RWD:1}
+***Right{load:On,show:Off} Count{R:1,W:1,RW:1,RWD:1}
 **Showin_form
-***Right{load:On,show:On}Count{R:1,W:1,RW:1,RWD:1}
+***Right{load:On,show:On} Count{R:1,W:1,RW:1,RWD:1}
 
 ;Magician
 *Render
