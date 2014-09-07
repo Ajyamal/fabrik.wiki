@@ -7,13 +7,13 @@ id,element - form,view,space,control,group,magician,history parm...
 ;View/Session
 *id
 *name
-*state
+*class
 **form | display | filter
 
 ;Section
 *id
 *name
-*state
+*class
 **section
 
 ;Element
@@ -22,19 +22,19 @@ id,element - form,view,space,control,group,magician,history parm...
 *parent_id
 *child_id
 *group_id
-*state
+*class
 **element
 
 ;Field
 *id
 *name
-*state
+*class
 **field
 
 ;Group
 *id
 *name
-*state
+*class
 **form | display | filter
 *xpath
 **FieldA,FieldC...
@@ -122,6 +122,7 @@ id,element - form,view,space,control,group,magician,history parm...
 *databasejoin{x:y,....}
 
 ;Controler
+JS
 *ConnectSesson(Ajyax,JS)
 **col
 ***filter
@@ -129,6 +130,7 @@ id,element - form,view,space,control,group,magician,history parm...
 **row
 ***filter
 ***toggle
+PHP
 *ConnectDB (PDO,Joomla)
 **user
 **password
@@ -136,7 +138,8 @@ id,element - form,view,space,control,group,magician,history parm...
 **database
 **table
 **param
-*SQL
+SQL
+*ConectTBL
 **select
 **inster
 **update
