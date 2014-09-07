@@ -102,6 +102,8 @@ JS
 *session
 **filter,add,edit,delete,copy,paste,batch
 ***row | col
+*class
+**Form | Didplay | Modal
 PHP
 *data
 **filter,add,edit,delete,copy,paste,batch,calc
@@ -115,6 +117,8 @@ PHP
 *connection
 **database
 **table
+*class
+**Form | Didplay | Modal
 SQL
 *DB
 **user
@@ -131,10 +135,14 @@ SQL
 *ATL
 **table
 **field
+*class
+**Form | Didplay | Modal
 URI
 *object
 *prameter
 *opeland
+*class
+**Form | Didplay | Modal
 
 ;Criteria
 *select:1,inster:1,update:1,delete:0
