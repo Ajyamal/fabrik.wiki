@@ -16,10 +16,7 @@ id,element - form,view,space,control,group,magician,history parm...
 *controller
 ==Group Model==
 ===Data===
-*composite
-**FieldA,FieldC...
 *hierarical
-**el1-el1.1 | el1-el1.2
 **elA:elB | null:null,null:null,elG:elX
 *connection
 **1,2,4,7,9
@@ -27,44 +24,32 @@ id,element - form,view,space,control,group,magician,history parm...
 **2,5,8,9...
 *activate group white list
 **2,6,8,9...
+*Section
+**FieldSetA,FieldSetC...
+*FieldSet
+**FieldA,FieldC...
 ===View===
 *Show/Hide
 **1,2,6,8
 *view groups white list
 **2,6,8,9...
 *Section
-
 ==Element Model==
 ===Data===
-;Section
-*id
-*name
-*class
-**section
-
-;FieldSet
-*id
-*name
-*class
-**fieldset
-
 ;Field
 *id
 *name
-*class
-**field
-*parent_id
-*child_id
 *section_id
+*field_set_id
 *group_id
-
+*class
+**Form | Didplay | Modal 
 ;Row
 *A.One Table Name ⇔ One Element Name
 **Flexible Join but make a bunch of join statements.
 **Can join ON PHP.
 *B.Only One Table for User Data
 **If bigtable which is on mysql was avariable?
-
 ===View===
 ;HTML
 *layout
