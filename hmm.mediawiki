@@ -60,7 +60,7 @@ id,element - form,view,space,control,group,magician,history parm...
 ***input
 ****<code><input>,<label></code>
 ***output
-****<code><a>,<abbr>,<acronym>,<b>,<basefont>,<bdo>,<big>,<br>,<cite>,<code>,<dfn>,<em>,<font>,<i>,<img>,<kbd>,<q>,<s>,<samp>,<select>,<small>,<span>,<strike>,<strong>,<sub>,<sup>,<textarea>,<tt>,<u>,<var></code>
+****<code><a>,<abbr>,<acronym>,<b>,<basefont>,<bdo>,<br>,<cite>,<code>,<dfn>,<em>,<font>,<i>,<img>,<kbd>,<q>,<s>,<samp>,<select>,<small>,<span>,<strike>,<strong>,<sub>,<sup>,<textarea>,<tt>,<u>,<var></code>
 **block
 ***input
 ****<code><form>,<fieldset></code>
