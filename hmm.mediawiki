@@ -1,32 +1,8 @@
 ;Long tail and big table metapha
 id,element - form,view,space,control,group,magician,history parm... 
 ----------
-
-==Element Model==
+==Group Model==
 ===Data===
-;Element
-*id
-*name
-*parent_id
-*child_id
-*section_id
-*group_id
-*class
-**element
-
-;Section
-*id
-*name
-*class
-**section
-
-;Field
-*id
-*name
-*class
-**field
-
-;Group
 *xpath
 **FieldA,FieldC...
 *hierarical
@@ -42,8 +18,31 @@ id,element - form,view,space,control,group,magician,history parm...
 **2,6,8,9...
 *activate group white list
 **2,6,8,9...
+*Section
+**id
+**name
+**class
+***section
 
-;Records
+==Element Model==
+===Data===
+;Element
+*id
+*name
+*parent_id
+*child_id
+*section_id
+*group_id
+*class
+**element
+
+;Field
+*id
+*name
+*class
+**field
+
+;Row
 *A.One Table Name ⇔ One Element Name
 **Flexible Join but make a bunch of join statements.
 **Can join ON PHP.
@@ -102,22 +101,24 @@ id,element - form,view,space,control,group,magician,history parm...
 ===Controler===
 JS
 *data
-**filter,add,edit,delete,copy,batch
+**filter,add,edit,delete,copy,paste,batch,calc
 ***row | col
 *view
 **show,hide,toggle
 ***row | col
 *session
-**filter,add,edit,delete,copy,batch
+**filter,add,edit,delete,copy,paste,batch
+***row | col
 PHP
 *data
-**filter,add,edit,delete,copy,batch
+**filter,add,edit,delete,copy,paste,batch,calc
 ***row | col
 *view
 **show,hide,toggle
 ***row | col
 *session
-**filter,add,edit,delete,copy,batch
+**filter,add,edit,delete,copy,paste,batch,calc
+***row | col
 SQL
 *DB
 **user
@@ -131,6 +132,9 @@ SQL
 **inster
 **update
 **delete
+*ATL
+**table
+**field
 URI
 *object
 *prameter
