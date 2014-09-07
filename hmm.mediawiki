@@ -36,21 +36,27 @@ id,element - form,view,space,control,group,magician,history parm...
 
 ==Element Model==
 ===Data===
+;Section
+*id
+*name
+*class
+**section
+
 ;FieldSet
 *id
 *name
-*parent_id
-*child_id
-*section_id
-*group_id
 *class
-**element
+**fieldset
 
 ;Field
 *id
 *name
 *class
 **field
+*parent_id
+*child_id
+*section_id
+*group_id
 
 ;Row
 *A.One Table Name ⇔ One Element Name
