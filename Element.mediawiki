@@ -17,7 +17,9 @@ Form
 ****input
 ****output
 Didplay
-*layout
+-layout
+-frame
+*section
 **list
 ***parent
 ****output
@@ -45,6 +47,7 @@ Modal
 ****input
 ****output
 ===Data===
+zeroData -> pushed: 1st Data x n -> arranged : 2nd Data x n -> pulled : 3rd Data x n
 ;Field
 *id
 *name
