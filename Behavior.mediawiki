@@ -1,23 +1,13 @@
 make -> go&come -> work -> run -> fix -> do -> make | break
-     -> get -> take->
-                   -> have -> catch -> stay ---> hang -> keep -> break
-                   -> let -> give -> put -> break | miss  
+:::::-> get -> take->
+:::::::::::::::::::-> have -> catch -> stay ---> hang -> keep -> break
+:::::::::::::::::::-> let -> give -> put -> break | miss  
 get
-
 is,has,
-
 set,unset,reset
-
 do,run,excute
-
 send,catch
-
 bind
-
-
-
-
-
 
 in,at,on,by
 
