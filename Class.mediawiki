@@ -1,18 +1,21 @@
 ;Form
 *layout
 **frame
-***section(root)
-****list(class)
+***section(root)<section>
+****list(class)<div><fieldset><legend>
 *****parent(node)
-******input
+******input <div><label>
+*******field <div><input>
 ******output
 *****child(node)
 ******input
 ******output
-****table(class)
-*****parent(node)
+****table(class)<form>
+*****parent(node)<thead><tr>
 ******input
+*******field <td><input>
 ******output
+*******field <td></td>
 *****child(node)
 ******input
 ******output
