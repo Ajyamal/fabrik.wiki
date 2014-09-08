@@ -1,45 +1,63 @@
 ==Element Model==
 ===Class===
-*Form
-**layout
-***list
-****parent
-*****input
-****child
-*****input
-****table
-*****input
-******parent
-******child
-***Didplay
-***layout
-****list
-*****output
-******parent
-******child
-****table
-*****output
-******parent
-******child
-***Modal
-***layout
-****list
-*****parent
-****child
-***table
-****parent
-****child
+Form
+*layout
+**list
+***parent
+****input
+****output
+***child
+****input
+****output
+**table
+***parent
+****input
+****output
+***child
+****input
+****output
+Didplay
+*layout
+**list
+***parent
+****output
+***child
+****output
+**table
+***parent
+****output
+***child
+****output
+Modal
+*layout
+**list
+***parent
+****input
+****output
+***child
+****input
+****output
+**table
+***parent
+****input
+****output
+***child
+****input
+****output
 ===Data===
-;Namespace
+;Field
 *id
 *name
 *parent_id
 *section_id
 *group_set_id
 *class
-;Entity
-*A.One Table Name ⇔ One Element Name
-**Flexible Join but make a bunch of join statements.But it is more simple Exchanging.
+;record(Entity)
+*A.One Table Name ⇔ One Filed Name
+**connection(Class) x n, database(Model) x n, table(field) x n column(extention) xn
+**Flexible Join but make a bunch of join statements.
+**But it is more simple Exchanging.
+**Likly transaction behavior.
 **Can join ON PHP.
 *B.Only One Table for User Data
 **If bigtable which is on mysql was avariable?But it is more simple Exchanging.
