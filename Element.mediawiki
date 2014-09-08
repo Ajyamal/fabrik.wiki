@@ -1,4 +1,33 @@
 ==Element Model==
+===Class===
+**Form
+***layout
+****list
+*****input
+******parent
+******child
+****table
+*****input
+******parent
+******child
+***Didplay
+***layout
+****list
+*****output
+******parent
+******child
+****table
+*****output
+******parent
+******child
+***Modal
+***layout
+****list
+*****parent
+****child
+***table
+****parent
+****child
 ===Data===
 ;Namespace
 *id
@@ -7,31 +36,6 @@
 *section_id
 *group_set_id
 *class
-**Form
-***list
-****input
-*****parent
-*****child
-***table
-****input
-*****parent
-*****child
-**Didplay
-***list
-****output
-*****parent
-*****child
-***table
-****output
-*****parent
-*****child
-**Modal
-***list
-****parent
-****child
-***table
-****parent
-****child
 ;Entity
 *A.One Table Name ⇔ One Element Name
 **Flexible Join but make a bunch of join statements.But it is more simple Exchanging.
@@ -60,7 +64,6 @@
 **disabled
 **size
 **required
-
 *class
 **Form | Didplay | Modal
 ;HTML5
