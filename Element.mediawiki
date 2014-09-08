@@ -121,6 +121,17 @@ zeroData -> pushed: 1st Data x n -> arranged : 2nd Data x n -> pulled : 3rd Data
 ***Right{R:On,W:Off,D:Off} Count{R:1,W:1,D:1}
 **Operator
 ***Right{R:On,W:Off,D:Off} Count{R:1,W:1,D:1}
+*Publish
+**display
+***list
+****On|Off
+***table
+****On|Off
+**form
+***list
+****On|Off
+***table
+****On|Off
 *Activation
 **display
 ***list
