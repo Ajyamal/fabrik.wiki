@@ -1,21 +1,6 @@
 ;Form
 *layout
-**frame
-***section(root) <code><section></code>
-****list(class) <code><form></code>
-*****parent(node) <code><div><fieldset><legend></code>
-******input <code><div><label></code>
-******output <code><div><label></code>
-*****child(node) <code><div></code>
-******input <code><input></code>
-******output
-****table(class) <code><form><table></code>
-*****parent(node) <code><thead></code>
-******input  <code><tr></code>
-******output <code><tr></code>
-*****child(node) <code><td></code>
-******input  <code><input></code>
-******output
+
 **canvas
 ;Didplay
 *layout
