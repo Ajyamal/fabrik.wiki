@@ -107,15 +107,33 @@ URI
 **Form | Didplay | Modal
 
 ;Fragment
-*select:1,inster:1,update:1,delete:0
 *Access
 **Database
-***Right{R:On,W:Off,RW:Off,RWD:Off} Count{R:1,W:1,RW:1,RWD:1}
+***Right{I:On,U:Off,D:Off......} Count{R:1,W:1,D:1}
 **Session
-***Right{R:On,W:Off,RW:Off,RWD:Off} Count{R:1,W:1,RW:1,RWD:1}
+***Right{R:On,W:Off,D:Off} Count{R:1,W:1,D:1}
 **Operator
-***Right{R:On,W:Off,RW:Off,RWD:Off} Count{R:1,W:1,RW:1,RWD:1}
-**Showin_display
-***Right{load:On,show:Off} Count{R:1,W:1,RW:1,RWD:1}
-**Showin_form
-***Right{load:On,show:On} Count{R:1,W:1,RW:1,RWD:1}
+***Right{R:On,W:Off,D:Off} Count{R:1,W:1,D:1}
+*Activation
+**display
+***list
+****On|Off
+***table
+****On|Off
+**form
+***list
+****On|Off
+***table
+****On|Off
+*Visible 
+**display
+***list
+****On|Off
+***table
+****On|Off
+**form
+***list
+****On|Off
+***table
+****On|Off
+
