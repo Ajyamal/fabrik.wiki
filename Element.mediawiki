@@ -9,7 +9,10 @@
 *groupB_id
 *groupC_id
 *tag
-;record(Entity)
+;$Entity(records)
+*inputtype
+**text | password | checkbox | radio | submit | reset | file | image | button | hidden
+*value
 *A.One Table Name ⇔ One Filed Name
 **connection(Class) x n, database(Model) x n, table(field) x n column(extention) xn
 **Flexible Join but make a bunch of join statements.
