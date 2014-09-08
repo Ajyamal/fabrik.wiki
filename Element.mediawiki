@@ -1,6 +1,5 @@
 ==Element Model==
 ===Data===
-zeroData -> pushed: 1st Data x n -> arranged : 2nd Data x n -> pulled : 3rd Data x n
 ;Field
 *id
 *name
@@ -107,6 +106,14 @@ URI
 **Form | Didplay | Modal
 
 ;Fragment
+zeroData -> pushed: 1st Data x n -> arranged : 2nd Data x n -> pulled : 3rd Data x n
+*Data
+**transdata1:x
+***0|1,2,3...
+**transdata2:x
+***0|1,2,3...
+**transdata3:x
+***0|1,2,3...
 *Access
 **Database
 ***Right{I:On,U:Off,D:Off......} Count{R:1,W:1,D:1}
