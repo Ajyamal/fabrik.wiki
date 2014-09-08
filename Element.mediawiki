@@ -1,6 +1,6 @@
 ==Element Model==
 ===Data===
-;Field
+;Namespace
 *id
 *name
 *section_id
@@ -8,7 +8,7 @@
 *group_id
 *class
 **Form | Didplay | Modal 
-;Row
+;Entity
 *A.One Table Name ⇔ One Element Name
 **Flexible Join but make a bunch of join statements.
 **Can join ON PHP.
