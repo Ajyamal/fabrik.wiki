@@ -1,5 +1,4 @@
-===Class===
-Form
+;Form
 *layout
 **frame
 ***section(root)
@@ -18,7 +17,7 @@ Form
 ******input
 ******output
 **canvas
-Didplay
+;Didplay
 *layout
 **frame
 ***section(root)
@@ -33,7 +32,7 @@ Didplay
 *****child(node)
 ******output
 **canvas
-Modal
+;Modal
 *layout
 **frame
 ***section(root)
