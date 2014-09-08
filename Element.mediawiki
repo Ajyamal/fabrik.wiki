@@ -1,11 +1,12 @@
 ==Element Model==
 ===Class===
-**Form
-***layout
-****list
+*Form
+**layout
+***list
+****parent
 *****input
-******parent
-******child
+****child
+*****input
 ****table
 *****input
 ******parent
