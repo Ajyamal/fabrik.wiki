@@ -2,23 +2,20 @@
 *layout
 **frame
 ***section(root) <code><section></code>
-****list(class) <code><div><fieldset><legend></code>
-*****parent(node)
+****list(class) <code><form></code>
+*****parent(node) <code><div><fieldset><legend></code>
 ******input <code><div><label></code>
-*******field <code><div><input></code>
 ******output
-*****child(node)
+*****child(node) <code><div><input></code>
 ******input
 ******output
 ****table(class) <code><form></code>
-*****parent(node) <code><thead><tr></code>
-******input
-*******field <code><td><input></code>
-******output
-*******field <code><td></code>
-*****child(node)
+*****parent(node) <code><table></code>
 ******input
 ******output
+*****child(node) <code><thead><tr></code>
+******input  <code><td><input></code>
+******output <code><td></code>
 **canvas
 ;Didplay
 *layout
