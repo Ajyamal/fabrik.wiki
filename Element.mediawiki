@@ -7,7 +7,12 @@
 *section_id
 *group_set_id
 *class
-**Form | Didplay | Modal 
+**Form
+***list,table
+**Didplay
+***list,table
+**Modal
+***list,table
 ;Entity
 *A.One Table Name ⇔ One Element Name
 **Flexible Join but make a bunch of join statements.But it is more simple Exchanging.
