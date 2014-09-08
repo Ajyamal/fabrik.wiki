@@ -133,7 +133,7 @@ URI
 ****On|Off
 **form
 ***list
-****On|Off
+****On|Off|RO
 ***table
-****On|Off
+****On|Off|RO
 
