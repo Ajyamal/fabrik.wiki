@@ -8,8 +8,8 @@
 ******output <code><div><label></code>
 *****child(node) <code><div></code>
 ******input <code><input></code>
-******output <code><div></code>
-****table(class) <code><form></code>
+******output
+****table(class) <code><form><table></code>
 *****parent(node) <code><thead></code>
 ******input  <code><tr></code>
 ******output <code><tr></code>
