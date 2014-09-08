@@ -3,9 +3,9 @@
 ;Namespace
 *id
 *name
+*parent_id
 *section_id
-*field_set_id
-*group_id
+*group_set_id
 *class
 **Form | Didplay | Modal 
 ;Entity
