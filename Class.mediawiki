@@ -11,8 +11,8 @@
 ******output
 ****table(class) <code><form></code>
 *****parent(node) <code><table></code>
-******input
-******output
+******input  <code><thead><tr></code>
+******output <code><thead><tr></code>
 *****child(node) <code><thead><tr></code>
 ******input  <code><td><input></code>
 ******output <code><td></code>
