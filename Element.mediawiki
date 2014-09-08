@@ -5,8 +5,10 @@
 *name
 *parent_id
 *section_id
-*group_set_id
-*class
+*groupA_id
+*groupB_id
+*groupC_id
+*tag
 ;record(Entity)
 *A.One Table Name ⇔ One Filed Name
 **connection(Class) x n, database(Model) x n, table(field) x n column(extention) xn
