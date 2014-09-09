@@ -14,23 +14,6 @@ id,element - form,view,space,control,group,magician,history parm...
 **form | display | modal
 *elements
 *controller
-==Session Model==
-===Data===
-*id
-*name
-*class
-**stack | stdin | buffer | stdout
-===View===
-*id
-*intro
-*body
-*outro
-*filter
-*sesion id
-*state
-**form | display | filter
-===Control===
-
 ==Processing Model==
 *Display
 **setter,gettter,sorter,generator,modifier,calculator,decorder,optimizer
