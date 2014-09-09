@@ -9,6 +9,8 @@
 *****parent(node)  <code><table><thead><tr></code>
 *****child(node)  <code><tbbody><tr><td>entity</code>
 **canvas
+***line(element)
+***cell(element)
 ;Didplay
 *layout
 **frame  <code>iframe</code>
@@ -20,6 +22,8 @@
 *****parent(node)  <code><table><thead><tr></code>
 *****child(node)  <code><tbbody><tr><td>entity</code>
 **canvas
+***line(element)
+***cell(element)
 ;Modal
 *layout
 **frame  <code>iframe</code>
@@ -31,3 +35,6 @@
 *****parent(node)  <code><table><thead><tr></code>
 *****child(node)  <code><tbbody><td>entity</code>
 **canvas
+**canvas
+***line(element)
+***cell(element)
