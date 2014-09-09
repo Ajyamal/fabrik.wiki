@@ -12,12 +12,26 @@
 in,at,on,by
 
 ;Math
-*additionData
-*minusELData
-*multiplyELDataData
-*divideELData
-*equalsELData
-
+*addition
+**cell
+**Column
+**Row
+*minus
+**cell
+**Column
+**Row
+*multiply
+**cell
+**Column
+**Row
+*divide
+**cell
+**Column
+**Row
+*equals
+**cell
+**Column
+**Row
 
 
 
