@@ -3,8 +3,8 @@
 **frame  <code>iframe</code>
 ***section(root)  <code><section></code>
 ****list(element)  <code><form></code>
-******parent(node)  <code><div><fieldset><div><legend></code>
-******child(node)  <code><div><label><div><input>entity</code>
+*****parent(node)  <code><div><fieldset><div><legend></code>
+*****child(node)  <code><div><label><div><input>entity</code>
 ****table(element)  <code><form></code>
 *****parent(node)  <code><table><thead><tr></code>
 *****child(node)  <code><tbbody><tr><td>entity</code>
@@ -14,8 +14,8 @@
 **frame  <code>iframe</code>
 ***section(root)  <code><section></code>
 ****list(element)  <code></code>
-******parent(node)  <code><div><fieldset><div><legend></code>
-******child(node)  <code><div><label><div><input>entity</code>
+*****parent(node)  <code><div><fieldset><div><legend></code>
+*****child(node)  <code><div><label><div><input>entity</code>
 ****table(element)  <code></code>
 *****parent(node)  <code><table><thead><tr></code>
 *****child(node)  <code><tbbody><tr><td>entity</code>
@@ -25,8 +25,8 @@
 **frame  <code>iframe</code>
 ***section(root)  <code><section></code>
 ****list(element)  <code><form></code>
-******parent(node)  <code><div><fieldset><div><legend></code>
-******child(node)  <code><div><label><div><input>entity</code>
+*****parent(node)  <code><div><fieldset><div><legend></code>
+*****child(node)  <code><div><label><div><input>entity</code>
 ****table(element)  <code><form></code>
 *****parent(node)  <code><table><thead><tr></code>
 *****child(node)  <code><tbbody><td>entity</code>
