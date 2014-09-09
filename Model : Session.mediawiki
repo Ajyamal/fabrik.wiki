@@ -4,11 +4,11 @@
 *class
 **stack | stdin | buffer | stdout
 ===View===
-*id
-*intro
-*body
-*outro
-*filter
+*Section
+**intro
+**body
+**outro
+**filter
 *sesion id
 *state
 **form | display | filter
