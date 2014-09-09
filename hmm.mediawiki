@@ -14,7 +14,7 @@ id,element - form,view,space,control,group,magician,history parm...
 **form | display | modal
 *elements
 *controller
-==Group Model==
+==Tag space (Group) Model==
 ===Data===
 *Composite
 **elA:elB | null:null,null:null,elG:elX
