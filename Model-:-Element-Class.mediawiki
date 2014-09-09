@@ -38,7 +38,11 @@
 ******line
 ******cell
 
-
+<canvas id="canvas" width="200" height="50"></canvas>
+var input = new CanvasInput({
+  canvas: document.getElementById('canvas')
+});
+;CanvasInput.js
 var input = new CanvasInput({
   canvas: document.getElementById('canvas'),
   fontSize: 18,
