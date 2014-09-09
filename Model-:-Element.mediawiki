@@ -8,6 +8,7 @@
 **node
 **parent_node
 **child_node
+**brother_node
 *groupid
 **section(GPa)
 **form(GPb)
