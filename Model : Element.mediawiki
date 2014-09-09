@@ -29,45 +29,57 @@
 ===Controler Fragment===
 JS
 *data
-**filter,add,edit,delete,copy,paste,batch,calc
-***row | col
+**row
+***filter,add,edit,delete,copy,paste,batch,calc
+**col
+***filter,add,edit,delete,copy,paste,batch,calc
 *view
+**row
 **show,hide,toggle
-***row | col
+**col
+**show,hide,toggle
 *session
-**filter,add,edit,delete,copy,paste,batch
-***row | col
+**row 
+***filter,add,edit,delete,copy,paste,batch,calc
+**col
+***filter,add,edit,delete,copy,paste,batch,calc
 *class
 **Form | Didplay | Modal
 PHP
 *data
-**filter,add,edit,delete,copy,paste,batch,calc
-***row | col
+**row 
+***filter,add,edit,delete,copy,paste,batch,calc
+**col
+***filter,add,edit,delete,copy,paste,batch,calc
 *view
+**row
 **show,hide,toggle
-***row | col
+**col
+**show,hide,toggle
 *session
-**filter,add,edit,delete,copy,paste,batch,calc
-***row | col
+**row 
+***filter,add,edit,delete,copy,paste,batch,calc
+**col
+***filter,add,edit,delete,copy,paste,batch,calc
 *connection
 **database
 **table
 *class
 **Form | Didplay | Modal
 SQL
-*DB
+*Database
 **user
 **password
 **host
 **database
 **table
 **param
-*TBL
+*Table
 **select
 **inster
 **update
 **delete
-*ATL
+*Alter
 **table
 **field
 *class
@@ -79,7 +91,8 @@ URI
 *class
 **Form | Didplay | Modal
 Fabrik
-*Data : zeroData -> pushed: 1st Data x n -> arranged : 2nd Data x n -> pulled : 3rd Data x n
+*Data
+**zeroData -> pushed: 1st Data x n -> arranged : 2nd Data x n -> pulled : 3rd Data x n
 **transData1:x
 ***0|1,2,3...
 **tranData2:x
