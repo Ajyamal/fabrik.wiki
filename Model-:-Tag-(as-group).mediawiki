@@ -1,6 +1,6 @@
 Element
 *Composite
-**elA:elB | null:null,null:null,elG:elX
+**SectionA,SectionB...
 *Section
 **FieldSetA,FieldSetC...
 *FieldSet
