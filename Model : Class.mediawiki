@@ -8,10 +8,10 @@
 ****table(element)  <code><form></code>
 *****parent(root)  <code><table><thead><tr></code>
 *****child(node)  <code><tbbody><tr><td>entity</code>
-**canvas
+**canvas(element)
 ***section(tag)
-****line(element)
-****cell(element)
+****line
+****cell
 ;Didplay
 *layout
 **frame  <code>iframe</code>
@@ -22,10 +22,10 @@
 ****table(element)  <code></code>
 *****parent(root)  <code><table><thead><tr></code>
 *****child(node)  <code><tbbody><tr><td>entity</code>
-**canvas
+**canvas(element)
 ***section(tag)
-****line(element)
-****cell(element)
+****line
+****cell
 ;Modal
 *layout
 **frame  <code>iframe</code>
@@ -36,7 +36,7 @@
 ****table(element)  <code><form></code>
 *****parent(root)  <code><table><thead><tr></code>
 *****child(node)  <code><tbbody><td>entity</code>
-**canvas
+**canvas(element)
 ***section(tag)
-****line(element)
-****cell(element)
+****line
+****cell
