@@ -109,9 +109,8 @@ URI
 *opeland
 *class
 **Form | Didplay | Modal
-
-*Data
-zeroData -> pushed: 1st Data x n -> arranged : 2nd Data x n -> pulled : 3rd Data x n
+Fabrik
+*Data : zeroData -> pushed: 1st Data x n -> arranged : 2nd Data x n -> pulled : 3rd Data x n
 **transData1:x
 ***0|1,2,3...
 **tranData2:x
