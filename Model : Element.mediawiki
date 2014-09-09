@@ -1,9 +1,9 @@
 ===Data===
 ;Element
-*field_name(tag)
-*space(tag)
-**space,space,space
------
+*tagid
+**field_name
+**space
+***space,space,space
 *rowid
 **node
 **parent_node
