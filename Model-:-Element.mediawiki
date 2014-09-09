@@ -13,7 +13,7 @@
 **form(GPb)
 **display(Gpc)
 
-;$Entity(records)
+;VirualData(Entity records)
 *value
 *inputtype
 **text | password | checkbox | radio | submit | reset | file | image | button | hidden
