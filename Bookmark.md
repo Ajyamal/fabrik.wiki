@@ -1,3 +1,5 @@
+###HTML
+[CanvasInput](https://github.com/goldfire/CanvasInput/blob/master/CanvasInput.js)
 ### XML
 [XMLForm](http://www.datamech.com/XMLForm/)
 
