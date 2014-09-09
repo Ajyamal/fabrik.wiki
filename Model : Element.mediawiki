@@ -28,7 +28,7 @@
 *B.Only One Table for User Data
 **If bigtable which is on mysql was avariable?But it is more simple Exchanging.
 ===Controler Fragment===
-JS
+;JS
 *data
 **row
 ***filter,add,edit,delete,copy,paste,batch,calc
@@ -46,7 +46,7 @@ JS
 ***filter,add,edit,delete,copy,paste,batch,calc
 *class
 **Form | Didplay | Modal
-PHP
+;PHP
 *data
 **row 
 ***filter,add,edit,delete,copy,paste,batch,calc
@@ -55,43 +55,18 @@ PHP
 *view
 **row
 ***show,hide,toggle
-***col
-**show,hide,toggle
+**col
+***show,hide,toggle
 *session
 **row 
-****filter,add,edit,delete,copy,paste,batch,calc
+***filter,add,edit,delete,copy,paste,batch,calc
 **col
-****filter,add,edit,delete,copy,paste,batch,calc
+***filter,add,edit,delete,copy,paste,batch,calc
 *connection
 **database
 **table
 *class
 **Form | Didplay | Modal
-SQL
-*Database
-**user
-**password
-**host
-**database
-**table
-**param
-*Table
-**select
-**inster
-**update
-**delete
-*Alter
-**table
-**field
-*class
-**Form | Didplay | Modal
-URI
-*object
-*prameter
-*opeland
-*class
-**Form | Didplay | Modal
-Fabrik
 *Data
 **zeroData -> pushed: 1st Data x n -> arranged : 2nd Data x n -> pulled : 3rd Data x n
 **transData1:x
@@ -109,7 +84,7 @@ Fabrik
 ***Count{R:1,W:1,D:1}
 **Operator
 ***Right{R:On,W:Off,D:Off}
-***Count{R:1,W:1,D:1}
+***Count{R:2,W:1,D:1}
 *Publish
 **display
 ***list
@@ -143,13 +118,13 @@ Fabrik
 ****On|Off|RO
 ***table
 ****On|Off|RO
-===View===
+==Properties===
 ;HTML4
 *group
 **Form | Didplay | Modal
 *Field
 **comboType
-**internalid,field,calendar(date),googlemap,databasejoin,user,cascade
+***internalid,field,calendar(date),googlemap,databasejoin,user,cascade
 **inputType
 ***button,checkbox,color,date,datetime,datetime-local,email,file,hidden,image,month,number,password,radio,range,reset,search,submit,tel,text,time,url,week
 **label
@@ -175,7 +150,7 @@ Fabrik
 **Form | Didplay | Modal
 *Field
 **comboType
-**internalid,field,calendar(date),googlemap,databasejoin,user,cascade
+***internalid,field,calendar(date),googlemap,databasejoin,user,cascade
 **inputType
 ***button,checkbox,color,date,datetime,datetime-local,email,file,hidden,image,month,number,password,radio,range,reset,search,submit,tel,text,time,url,week
 **label
@@ -205,9 +180,3 @@ Fabrik
 ***allocate
 ****<code><a>,<abbr>,<acronym>,<b>,<basefont>,<bdo>,<br>,<cite>,<code>,<dfn>,<em>,<font>,<i>,<img>,<kbd>,<q>,<s>,<samp>,<select>,<small>,<span>,<strike>,<strong>,<sub>,<sup>,<textarea>,<tt>,<u>,<var></code>
 
-*Plugin
-**field{x:y,....}
-**date{x:y,....}
-**google{x:y,....}
-**user{x:y,....}
-**databasejoin{x:y,....}
