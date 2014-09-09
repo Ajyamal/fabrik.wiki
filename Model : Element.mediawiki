@@ -57,7 +57,7 @@
 **user{x:y,....}
 **databasejoin{x:y,....}
 
-===Controler===
+===Controler Fragment===
 JS
 *data
 **filter,add,edit,delete,copy,paste,batch,calc
@@ -110,14 +110,13 @@ URI
 *class
 **Form | Didplay | Modal
 
-;Fragment
-zeroData -> pushed: 1st Data x n -> arranged : 2nd Data x n -> pulled : 3rd Data x n
 *Data
-**transdata1:x
+zeroData -> pushed: 1st Data x n -> arranged : 2nd Data x n -> pulled : 3rd Data x n
+**transData1:x
 ***0|1,2,3...
-**transdata2:x
+**tranData2:x
 ***0|1,2,3...
-**transdata3:x
+**transData3:x
 ***0|1,2,3...
 *Access
 **Database
