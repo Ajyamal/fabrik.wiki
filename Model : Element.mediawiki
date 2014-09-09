@@ -51,6 +51,7 @@
 ***input
 ****<code><form>,<fieldset></code>
 ***output
+****<code><output></code>
 ***allocate
 ****<code><code><address>,<blockquote>,<center>,<div>,<dl>,<h1>-<h6>,<hr>,<noframes>,<noscript>,<ol>,<p>,<pre>,<table>,<ul></code>
 
@@ -58,6 +59,7 @@
 ***input
 ****<code><input>,<label></code>
 ***output
+****<code><output></code>
 ***allocate
 ****<code><a>,<abbr>,<acronym>,<b>,<basefont>,<bdo>,<br>,<cite>,<code>,<dfn>,<em>,<font>,<i>,<img>,<kbd>,<q>,<s>,<samp>,<select>,<small>,<span>,<strike>,<strong>,<sub>,<sup>,<textarea>,<tt>,<u>,<var></code>
 
