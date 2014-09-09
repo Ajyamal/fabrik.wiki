@@ -1,9 +1,13 @@
 ===Data===
 *id
 *name
-*class
+*state
 **stack | stdin | buffer | stdout
 ===View===
+*TrancCoun
+**trans1
+**trans2
+**trans3
 *Section
 **intro
 **body
