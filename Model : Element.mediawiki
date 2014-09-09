@@ -19,7 +19,7 @@
 **space
 ***space,space,space
 *rowid
-**node
+**root_node
 **parent_node
 **child_node
 **brother_node
@@ -28,7 +28,25 @@
 **form(GPb)
 **display(Gpc)
 
-==Properties===
+===Fragments===
+;PHP
+filter
+*accept| dishonor
+add
+*accept| dishonor
+edit
+*accept| dishonor
+delete
+*accept| dishonor
+copy
+*accept| dishonor
+paste
+*accept| dishonor
+clone
+*accept| dishonor
+calc
+*accept| dishonor
+
 ;JS
 *data
 **row
@@ -121,6 +139,7 @@
 ***table
 ****On|Off|RO
 
+===Properties===
 ;HTML4
 *group
 **Form | Didplay | Modal
@@ -135,6 +154,7 @@
 **disabled
 **size
 **required
+**description
 *layout
 **block(parent order)
 ***input
@@ -172,7 +192,6 @@
 ****<code><output></code>
 ***allocate
 ****<code><code><address>,<blockquote>,<center>,<div>,<dl>,<h1>-<h6>,<hr>,<noframes>,<noscript>,<ol>,<p>,<pre>,<table>,<ul></code>
-
 **inline(child order)
 ***input
 ****<code><input>,<label></code>
@@ -180,3 +199,4 @@
 ****<code><output></code>
 ***allocate
 ****<code><a>,<abbr>,<acronym>,<b>,<basefont>,<bdo>,<br>,<cite>,<code>,<dfn>,<em>,<font>,<i>,<img>,<kbd>,<q>,<s>,<samp>,<select>,<small>,<span>,<strike>,<strong>,<sub>,<sup>,<textarea>,<tt>,<u>,<var></code>
+
