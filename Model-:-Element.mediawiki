@@ -26,61 +26,6 @@
 **Can join ON PHP.
 *B.Only One Table for User Data
 **If bigtable which is on mysql was avariable?But it is more simple Exchanging.
-===View===
-;HTML4
-*layout
-**block(parent order)
-***input
-****<code><form>,<fieldset></code>
-***allocate
-****<code><code><address>,<blockquote>,<center>,<div>,<dl>,<h1>-<h6>,<hr>,<noframes>,<noscript>,<ol>,<p>,<pre>,<table>,<ul></code>
-**inline(child order)
-***input
-****<code><input>,<label></code>
-***allocate
-****<code><a>,<abbr>,<acronym>,<b>,<basefont>,<bdo>,<br>,<cite>,<code>,<dfn>,<em>,<font>,<i>,<img>,<kbd>,<q>,<s>,<samp>,<select>,<small>,<span>,<strike>,<strong>,<sub>,<sup>,<textarea>,<tt>,<u>,<var></code>
-*Field
-**type
-**label
-**description
-**class
-**readonly
-**disabled
-**size
-**required
-*class
-**Form | Didplay | Modal
-;HTML5
-*layout
-**block(parent order)
-***input
-****<code><form>,<fieldset></code>
-***output
-****<code><output></code>
-***allocate
-****<code><code><address>,<blockquote>,<center>,<div>,<dl>,<h1>-<h6>,<hr>,<noframes>,<noscript>,<ol>,<p>,<pre>,<table>,<ul></code>
-
-**inline(child order)
-***input
-****<code><input>,<label></code>
-***output
-****<code><output></code>
-***allocate
-****<code><a>,<abbr>,<acronym>,<b>,<basefont>,<bdo>,<br>,<cite>,<code>,<dfn>,<em>,<font>,<i>,<img>,<kbd>,<q>,<s>,<samp>,<select>,<small>,<span>,<strike>,<strong>,<sub>,<sup>,<textarea>,<tt>,<u>,<var></code>
-
-
-
-*Type
-**button,checkbox,color,date,datetime,datetime-local,email,file,hidden,image,month,number,password,radio,range,reset,search,submit,tel,text,time,url,week 
-*Drag and Drop
-
-*Plugin
-**field{x:y,....}
-**date{x:y,....}
-**google{x:y,....}
-**user{x:y,....}
-**databasejoin{x:y,....}
-
 ===Controler Fragment===
 JS
 *data
@@ -181,4 +126,55 @@ Fabrik
 ****On|Off|RO
 ***table
 ****On|Off|RO
+===View===
+;HTML4
+*layout
+**block(parent order)
+***input
+****<code><form>,<fieldset></code>
+***allocate
+****<code><code><address>,<blockquote>,<center>,<div>,<dl>,<h1>-<h6>,<hr>,<noframes>,<noscript>,<ol>,<p>,<pre>,<table>,<ul></code>
+**inline(child order)
+***input
+****<code><input>,<label></code>
+***allocate
+****<code><a>,<abbr>,<acronym>,<b>,<basefont>,<bdo>,<br>,<cite>,<code>,<dfn>,<em>,<font>,<i>,<img>,<kbd>,<q>,<s>,<samp>,<select>,<small>,<span>,<strike>,<strong>,<sub>,<sup>,<textarea>,<tt>,<u>,<var></code>
+*Field
+**type
+**label
+**description
+**class
+**readonly
+**disabled
+**size
+**required
+*class
+**Form | Didplay | Modal
+;HTML5
+*layout
+**block(parent order)
+***input
+****<code><form>,<fieldset></code>
+***output
+****<code><output></code>
+***allocate
+****<code><code><address>,<blockquote>,<center>,<div>,<dl>,<h1>-<h6>,<hr>,<noframes>,<noscript>,<ol>,<p>,<pre>,<table>,<ul></code>
 
+**inline(child order)
+***input
+****<code><input>,<label></code>
+***output
+****<code><output></code>
+***allocate
+****<code><a>,<abbr>,<acronym>,<b>,<basefont>,<bdo>,<br>,<cite>,<code>,<dfn>,<em>,<font>,<i>,<img>,<kbd>,<q>,<s>,<samp>,<select>,<small>,<span>,<strike>,<strong>,<sub>,<sup>,<textarea>,<tt>,<u>,<var></code>
+
+*Type
+**button,checkbox,color,date,datetime,datetime-local,email,file,hidden,image,month,number,password,radio,range,reset,search,submit,tel,text,time,url,week 
+*Drag and Drop
+
+*Plugin
+**field{x:y,....}
+**date{x:y,....}
+**google{x:y,....}
+**user{x:y,....}
+**databasejoin{x:y,....}
