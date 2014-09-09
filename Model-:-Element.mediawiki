@@ -102,11 +102,14 @@ Fabrik
 ***0|1,2,3...
 *Access
 **Database
-***Right{I:On,U:Off,D:Off......} Count{R:1,W:1,D:1}
+***Right{I:On,U:Off,D:Off......} 
+***Count{R:1,W:1,D:1}
 **Session
-***Right{R:On,W:Off,D:Off} Count{R:1,W:1,D:1}
+***Right{R:On,W:Off,D:Off}
+***Count{R:1,W:1,D:1}
 **Operator
-***Right{R:On,W:Off,D:Off} Count{R:1,W:1,D:1}
+***Right{R:On,W:Off,D:Off}
+***Count{R:1,W:1,D:1}
 *Publish
 **display
 ***list
@@ -145,7 +148,10 @@ Fabrik
 *group
 **Form | Didplay | Modal
 *Field
-**inputtype
+**comboType
+**internalid,field,calendar(date),googlemap,databasejoin,user,cascade
+**inputType
+***button,checkbox,color,date,datetime,datetime-local,email,file,hidden,image,month,number,password,radio,range,reset,search,submit,tel,text,time,url,week
 **label
 **description
 **class
@@ -168,11 +174,14 @@ Fabrik
 *group
 **Form | Didplay | Modal
 *Field
-**inputtype
-**button,checkbox,color,date,datetime,datetime-local,email,file,hidden,image,month,number,password,radio,range,reset,search,submit,tel,text,time,url,week
+**comboType
+**internalid,field,calendar(date),googlemap,databasejoin,user,cascade
+**inputType
+***button,checkbox,color,date,datetime,datetime-local,email,file,hidden,image,month,number,password,radio,range,reset,search,submit,tel,text,time,url,week
 **label
 **description
 **class
+***H1
 **readonly
 **disabled
 **size
