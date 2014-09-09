@@ -1,9 +1,9 @@
 ==Element Model==
 ===Data===
 ;Field
-*id
+*node
 *name
-*parent_id
+*parent_node
 *section_id
 *groupA_id
 *groupB_id
