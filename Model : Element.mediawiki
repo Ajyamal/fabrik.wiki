@@ -27,12 +27,12 @@
 **block(parent order)
 ***input
 ****<code><form>,<fieldset></code>
-***output
+***openfile
 ****<code><code><address>,<blockquote>,<center>,<div>,<dl>,<h1>-<h6>,<hr>,<noframes>,<noscript>,<ol>,<p>,<pre>,<table>,<ul></code>
 **inline(child order)
 ***input
 ****<code><input>,<label></code>
-***output
+***openfile
 ****<code><a>,<abbr>,<acronym>,<b>,<basefont>,<bdo>,<br>,<cite>,<code>,<dfn>,<em>,<font>,<i>,<img>,<kbd>,<q>,<s>,<samp>,<select>,<small>,<span>,<strike>,<strong>,<sub>,<sup>,<textarea>,<tt>,<u>,<var></code>
 *Field
 **type
@@ -46,6 +46,22 @@
 *class
 **Form | Didplay | Modal
 ;HTML5
+*layout
+**block(parent order)
+***input
+****<code><form>,<fieldset></code>
+***openfile
+****<code><code><address>,<blockquote>,<center>,<div>,<dl>,<h1>-<h6>,<hr>,<noframes>,<noscript>,<ol>,<p>,<pre>,<table>,<ul></code>
+***output
+**inline(child order)
+***input
+****<code><input>,<label></code>
+***openfile
+****<code><a>,<abbr>,<acronym>,<b>,<basefont>,<bdo>,<br>,<cite>,<code>,<dfn>,<em>,<font>,<i>,<img>,<kbd>,<q>,<s>,<samp>,<select>,<small>,<span>,<strike>,<strong>,<sub>,<sup>,<textarea>,<tt>,<u>,<var></code>
+***output
+
+
+
 *Type
 **button,checkbox,color,date,datetime,datetime-local,email,file,hidden,image,month,number,password,radio,range,reset,search,submit,tel,text,time,url,week 
 *Drag and Drop
