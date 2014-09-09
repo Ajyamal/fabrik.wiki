@@ -1,25 +1,18 @@
-===Data===
 *id
 *name
 **form | display | filter
-*state
-**stack | stdin | buffer | stdout
-===View===
 *trans1
 **Section
 ***intro
 ***body
 ***outro
-***filter
 *trans2
 **Section
 ***intro
 ***body
 ***outro
-***filter
 *trans3
 **Section
 ***intro
 ***body
 ***outro
-***filter
