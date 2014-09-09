@@ -1,4 +1,18 @@
 ===Meta===
+;Data(Entity records)
+*id
+*created
+*modified
+*value
+*A.One Table Name ⇔ One Filed Name
+**connection(Class) x n, database(Model) x n, table(field) x n column(extention) xn
+**Flexible Join but make a bunch of join statements.
+**But it is more simple Exchanging.
+**Likly transaction behavior with ISAM.
+**Can join ON PHP.
+*B.Only One Table for User Data
+**If bigtable which is on mysql was avariable?But it is more simple Exchanging.
+
 ;Element
 *tagid
 **field_name
@@ -14,20 +28,7 @@
 **form(GPb)
 **display(Gpc)
 
-;VirualData(Entity records)
-*value
-*inputtype
-**text | password | checkbox | radio | submit | reset | file | image | button | hidden
-
-*A.One Table Name ⇔ One Filed Name
-**connection(Class) x n, database(Model) x n, table(field) x n column(extention) xn
-**Flexible Join but make a bunch of join statements.
-**But it is more simple Exchanging.
-**Likly transaction behavior with ISAM.
-**Can join ON PHP.
-*B.Only One Table for User Data
-**If bigtable which is on mysql was avariable?But it is more simple Exchanging.
-===Controler Fragment===
+==Properties===
 ;JS
 *data
 **row
@@ -67,6 +68,7 @@
 **table
 *class
 **Form | Didplay | Modal
+
 *Data
 **zeroData -> pushed: 1st Data x n -> arranged : 2nd Data x n -> pulled : 3rd Data x n
 **transData1:x
@@ -118,17 +120,16 @@
 ****On|Off|RO
 ***table
 ****On|Off|RO
-==Properties===
+
 ;HTML4
 *group
 **Form | Didplay | Modal
 *Field
-**comboType
+**plugType
 ***internalid,field,calendar(date),googlemap,databasejoin,user,cascade
 **inputType
-***button,checkbox,color,date,datetime,datetime-local,email,file,hidden,image,month,number,password,radio,range,reset,search,submit,tel,text,time,url,week
+**text | password | checkbox | radio | submit | reset | file | image | button | hidden | button | color | date | datetime |datetime-local | email | file | image | month | number | range | reset | search | submit | tel | text | time | url | week
 **label
-**description
 **class
 **readonly
 **disabled
@@ -179,4 +180,3 @@
 ****<code><output></code>
 ***allocate
 ****<code><a>,<abbr>,<acronym>,<b>,<basefont>,<bdo>,<br>,<cite>,<code>,<dfn>,<em>,<font>,<i>,<img>,<kbd>,<q>,<s>,<samp>,<select>,<small>,<span>,<strike>,<strong>,<sub>,<sup>,<textarea>,<tt>,<u>,<var></code>
-
