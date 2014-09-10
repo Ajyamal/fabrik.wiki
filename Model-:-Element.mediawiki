@@ -27,8 +27,6 @@
 *onModal : {id:1, id:2, id:3, id:4}
 
 ;HTML4
-*view group
-**Form | Didplay | Modal
 *Field
 **plugType
 ***internalid,field,calendar(date),googlemap,databasejoin,user,cascade
