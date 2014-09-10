@@ -16,12 +16,10 @@
 
 ;Element <=> one of group
 *fid : 5
-*field_name :apple
-*field_label
-*section
-*root_node
-*parent_node : 
-*brother_node :
+*field_name : apple
+*field_label : apple
+*root_node : 1
+*brother_node : 6
 *onForm : {id:1, id:2, id:3, id:4}
 *onDisplay : {id:1, id:2, id:3, id:4}
 *onModal : {id:1, id:2, id:3, id:4}
