@@ -21,15 +21,6 @@ View
 **2,6,8,9...
 *class
 **Form | Didplay | Modal
-row
-*root_node
-*parent_node
-*child_node
-*brother_node
-group
-*section
-*form
-*display
 
 Editable
 *filter : {PHP:on,JS:on}
