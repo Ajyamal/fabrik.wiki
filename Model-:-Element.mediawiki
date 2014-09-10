@@ -1,6 +1,6 @@
-===Meta===
-;Data(Entity records)
-*id
+===Properties===
+;Data
+*id:
 *created
 *modified
 *value
@@ -139,7 +139,7 @@ calc
 ***table
 ****On|Off|RO
 
-===Properties===
+
 ;HTML4
 *group
 **Form | Didplay | Modal
