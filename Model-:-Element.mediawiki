@@ -10,7 +10,7 @@ Attribute
 *onDisplay : {id:1, id:2, id:3, id:4}
 *onModal : {id:1, id:2, id:3, id:4}
 *plugType
-**internalid,field,calendar(date),googlemap,databasejoin,user,cascade
+**internalid | field | calendar(date) | googlemap | databasejoin | user | cascade
 *inputType
 **text | password | checkbox | radio | submit | reset | file | image | button | hidden | button | color | date | datetime |datetime-local | email | file | image | month | number | range | reset | search | submit | tel | text | time | url | week
 *readonly
