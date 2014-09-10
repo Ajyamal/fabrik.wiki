@@ -15,12 +15,19 @@
  **If bigtable which is on mysql was avariable?But it is more simple Exchanging.
 
 ;Element
-tag space
 *field_name
-
+*field_label
+*section
+*root_node
+*parent_node
+*child_node
+*brother_node
+*onForm : {id:1, id:2, id:3, id:4}
+*onDisplay : {id:1, id:2, id:3, id:4}
+*onModal : {id:1, id:2, id:3, id:4}
 
 ;HTML4
-*group
+*view group
 **Form | Didplay | Modal
 *Field
 **plugType
