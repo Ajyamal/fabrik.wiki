@@ -11,8 +11,8 @@
 *****child(node)  <code><tbbody><tr><td></code>
 *****field(node) <code><$>entity</$></code>
 ****canvas(element)
-******line
-******cell
+*****line
+*****cell
 ;Didplay
 *layout
 **frame  <code>iframe</code>
@@ -26,8 +26,8 @@
 *****child(node)  <code><tbbody><tr><td></code>
 *****field(node) <code><$>entity</$></code>
 ****canvas(element)
-******line
-******cell
+*****line
+*****cell
 ;Modal
 *layout
 **frame  <code>iframe</code>
@@ -41,8 +41,8 @@
 *****child(node)  <code><tbbody><td></code>
 *****field(node) <code><$>entity</$></code>
 ****canvas(element)
-******line
-******cell
+*****line
+*****cell
 
 ;HTML4 template
 Field
