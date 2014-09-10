@@ -2,26 +2,27 @@ View
 *id
 *section name
 *element
-**{1,2,3,4,5}
+***{1,2,3,4,5}
 *user group
+**{1,2,3,4,5}
+view group
 **{1,2,3,4,5}
 *state
 **Form | Display | Modal
 
-Tag map
-*
-
 Access
+*id
 *Database
-**Right{I:On,U:Off,D:Off......} 
-**Count{R:1,W:1,D:1}
+**{I:On,U:Off,D:Off......} 
 *Session
-**Right{R:On,W:Off,D:Off}
-**Count{R:1,W:1,D:1}
+**{R:On,W:Off,D:Off}
+
 *Operator
 **Right{R:On,W:Off,D:Off}
-**Count{R:2,W:1,D:1}
+
 Publish
+id
+element
 *display
 **list
 ***On|Off
@@ -34,6 +35,7 @@ Publish
 ***On|Off
 
 Activation
+*id
 *display
 **list
 ***On|Off
