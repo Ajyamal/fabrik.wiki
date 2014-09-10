@@ -3,11 +3,11 @@ View
 Tag Map
 Data
 *Data -> pushed: 1st Data x n -> arranged : 2nd Data x n -> pulled : 3rd Data x n
-*transData1
+*trans1
 **0|1,2,3...
-*tranData2
+*tranD2
 **0|1,2,3...
-*transData3
+*trans3
 **0|1,2,3...
 Access
 *Database
