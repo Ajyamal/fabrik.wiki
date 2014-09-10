@@ -15,11 +15,14 @@
  **If bigtable which is on mysql was avariable?But it is more simple Exchanging.
 
 ;Element
+Namespace
 *fid : 5
 *field_name : apple
 *field_label : apple
+Relations
 *root_node : 1
 *brother_node : 6
+Attribute
 *onForm : {id:1, id:2, id:3, id:4}
 *onDisplay : {id:1, id:2, id:3, id:4}
 *onModal : {id:1, id:2, id:3, id:4}
@@ -29,7 +32,7 @@ Field
 *plugType
 **internalid,field,calendar(date),googlemap,databasejoin,user,cascade
 *inputType
-*text | password | checkbox | radio | submit | reset | file | image | button | hidden | button | color | date | datetime |datetime-local | email | file | image | month | number | range | reset | search | submit | tel | text | time | url | week
+**text | password | checkbox | radio | submit | reset | file | image | button | hidden | button | color | date | datetime |datetime-local | email | file | image | month | number | range | reset | search | submit | tel | text | time | url | week
 *label
 *class
 *readonly
