@@ -14,14 +14,15 @@
  *B.Only One Table for User Data
  **If bigtable which is on mysql was avariable?But it is more simple Exchanging.
 
-;Element
-*field_name
-*field_label
-*section
-*root_node
-*parent_node
-*child_node
-*brother_node
+;Element <=> one of group
+*fid : {"id": 5}
+*field_name : {"name" : apple}
+*field_label :{On: "label" : apple, Off: false}
+*section : {On: "fid":1, Off: false}
+*root_node : {On: "fid":4, Off: false}
+*parent_node : {On: "fid":5, Off: false}
+*child_node : {On: "fid":6, Off: false}
+*brother_node : {On: "fid":12, Off: false}
 *onForm : {id:1, id:2, id:3, id:4}
 *onDisplay : {id:1, id:2, id:3, id:4}
 *onModal : {id:1, id:2, id:3, id:4}
