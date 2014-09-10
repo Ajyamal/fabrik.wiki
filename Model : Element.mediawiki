@@ -4,7 +4,7 @@ Namespace
 *field_label : apple
 Relations
 *root_node : 1
-*brother_node : 6
+*brother_node : {6,12,18,24}
 Attribute
 *onForm : {id:1, id:2, id:3, id:4}
 *onDisplay : {id:1, id:2, id:3, id:4}
