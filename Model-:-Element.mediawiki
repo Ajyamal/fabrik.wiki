@@ -3,6 +3,8 @@
 *created
 *modified
 *value
+*space
+**space,space,space
  A.One Table Name ⇔ One Filed Name
  connection(Class) x n, database(Model) x n, table(field) x n column(extention) xn
  *Flexible Join but make a bunch of join statements.
@@ -15,8 +17,6 @@
 ;Element
 tag
 *field_name
-*space
-**space,space,space
 row
 *root_node
 *parent_node
