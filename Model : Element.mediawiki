@@ -15,7 +15,7 @@
  **If bigtable which is on mysql was avariable?But it is more simple Exchanging.
 
 ;Element
-tag
+tag space
 *field_name
 row
 *root_node
@@ -23,18 +23,18 @@ row
 *child_node
 *brother_node
 group
-*section(GPa)
-*form(GPb)
-*display(Gpc)
+*section
+*form
+*display
 
 Editable
-*filter : {PHP,JS}
-*new : {PHP,JS}
-*edit : {PHP,JS}
-*delete : {PHP,JS}
-*copy : {PHP,JS}
-*clone : {PHP,JS}
-*calc : {PHP,JS}
+*filter : {PHP:on,JS:on}
+*new : {PHP:on,JS:on}
+*edit : {PHP:on,JS:on}
+*delete : {PHP:on,JS:on}
+*copy : {PHP:on,JS:on}
+*clone : {PHP:on,JS:on}
+*calc : {PHP:on,JS:on}
 
 
 *connection
