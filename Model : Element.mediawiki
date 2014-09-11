@@ -1,4 +1,4 @@
-Field
+;Field
  {
  "id" : "5"
  "name" : "apple"
@@ -7,28 +7,27 @@ Field
  "tip": "tip text",
  "validations": [{"type": "notempty", "msg": "please enter a create date"}]
  }
-Relations
+;Relations
  {
  "root" : "1" => ref: fluits
  "level" : "2"
  }
-Attribute
+
+;Attribute
 "Form" : {id:1, id:2, id:3, id:4}
 "Display" : {id:1, id:2, id:3, id:4}
 "Modal" : {id:1, id:2, id:3, id:4}
-Properity
-Base
+
+;Properity
 *class
 *description
 *readonly
 *disabled
 *required
-
-Option
-*sizeML4
-*sizeML5
-*sizeCV
 *plugType
 **internalid | field | calendar(date) | googlemap | databasejoin | user | cascade
 *inputType
 **text | password | checkbox | radio | submit | reset | file | image | button | hidden | button | color | date | datetime |datetime-local | email | file | image | month | number | range | reset | search | submit | tel | text | time | url | week
+*sizeHTML4
+*sizeHTML5
+*sizeCANVAS
