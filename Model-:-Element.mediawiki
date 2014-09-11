@@ -1,12 +1,12 @@
 ;Field
- {
+ <code>{
  "id" : "5"
  "name" : "apple"
  "label" : "apple"
  "plugin" : {"type": "field", "length": 20, "password": false, "placeholder": "Enter a task"},
  "tip": "tip text",
  "validations": [{"type": "notempty", "msg": "please enter a create date"}]
- }
+ }</code>
 ;Relations
  {
  "root" : "1" => ref: fluits
