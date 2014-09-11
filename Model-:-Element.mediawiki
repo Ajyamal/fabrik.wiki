@@ -1,12 +1,12 @@
 ;Field
-<code>{
+ {
  "id" : "5"
  "name" : "apple"
  "label" : "apple"
  "plugin" : {"type": "field", "length": 20, "password": false, "placeholder": "Enter a task"},
  "tip": "tip text",
  "validations": [{"type": "notempty", "msg": "please enter a create date"}]
-}</code>
+ }
 ;Relations
  {
  "root" : "1" => ref: fluits
@@ -14,20 +14,22 @@
  }
 
 ;Attribute
-"Form" : {id:1, id:2, id:3, id:4}
-"Display" : {id:1, id:2, id:3, id:4}
-"Modal" : {id:1, id:2, id:3, id:4}
+ "Form" : {id:1, id:2, id:3, id:4}
+ "Display" : {id:1, id:2, id:3, id:4}
+ "Modal" : {id:1, id:2, id:3, id:4}
 
 ;Properity
-*class
-*description
-*readonly
-*disabled
-*required
-*plugType
-**internalid | field | calendar(date) | googlemap | databasejoin | user | cascade
-*inputType
+{
+"class"
+"description"
+"readonly"
+"disabled"
+"required"
+"plugType"
+*"internalid | field | calendar(date) | googlemap | databasejoin | user | cascade
+*"inputType"
 **text | password | checkbox | radio | submit | reset | file | image | button | hidden | button | color | date | datetime |datetime-local | email | file | image | month | number | range | reset | search | submit | tel | text | time | url | week
-*sizeHTML4
-*sizeHTML5
-*sizeCANVAS
+"sizeHTML4"
+"sizeHTML5"
+"sizeCANVAS"
+}
