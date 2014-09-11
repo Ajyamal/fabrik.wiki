@@ -10,6 +10,6 @@
  *Flexible Join but make a bunch of join statements.
  *But it is more simple Exchanging.
  *Likly transaction behavior with ISAM.
- *Can join ON PHP.
+ *Can join ON PHP.Para Problem ?
  *B.Only One Table for User Data
  **If bigtable which is on mysql was avariable?But it is more simple Exchanging.
