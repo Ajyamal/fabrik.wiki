@@ -1,0 +1,7 @@
+Element
+*Composite
+**SectionA,SectionB...
+*Section
+**FieldSetA,FieldSetC...
+*FieldSet
+**FieldA,FieldC..
