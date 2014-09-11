@@ -17,9 +17,9 @@ Element is an one of group against entity data
  },
  //Attribute
  {
- "Form" : {id:1, id:2, id:3, id:4},
- "Display" : {id:1, id:2, id:3, id:4},
- "Modal" : {id:1, id:2, id:3, id:4}
+ "Form" : {id:1},
+ "Display" : {id:1},
+ "Modal" : {id:1}
  }
 
 ;Sub
