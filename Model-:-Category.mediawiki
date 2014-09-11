@@ -4,6 +4,12 @@ View
 *user group
 *view group
 
+Interface
+*connection
+*user groups white list
+*access groups white list
+*activate group white list
+
 Access
 *Database
 *Session
@@ -60,6 +66,15 @@ Visible
 ***On
 ***Off
 ***readonly
+
+Editable
+*filter
+*new
+*edit
+*delete
+*copy
+*clone
+*calc
 
 SessionData
 *trans1
