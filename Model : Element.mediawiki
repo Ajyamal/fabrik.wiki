@@ -50,7 +50,7 @@ Element is an one of group against entity data
  "onmouseover"
  "onmousemove"
  "onmouseout"
- onkeypress"
+ "onkeypress"
  "onkeydown"
  "onkeyup"
  "onfocus"
