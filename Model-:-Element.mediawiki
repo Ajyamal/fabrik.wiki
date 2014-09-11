@@ -38,9 +38,9 @@
  "accept" : {false, true, null},
  "src" : {false, ture, null},
  "alt" : {false, ture, null}
- }
+ },
 JS 
-{
+ {
  "onclick"
  "ondblclick"
  "onmousedown"
@@ -55,4 +55,4 @@ JS
  "onblur"
  "onselect"
  "onchange"
-}
+ }
