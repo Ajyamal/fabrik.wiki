@@ -27,8 +27,8 @@
  "readonly" : {"false"}
  "disabled" : {"false"}
  "required" : {"ture"}
- "plugType" : {"internalid", "field", "calendar(date)", "googlemap", "databasejoin", "user", "cascade"}
- "inputType" : {"text", "password", "checkbox", "radio", "submit", "reset", "file", "image", "button", "hidden", "button", "color", "date", "datetime", "datetime-local", "email", "file", "image", "month", "number", "range", "reset", "search", "submit", "tel", "text", "time", "url", "week" }
+ "plug" : {"internalid", "field", "calendar(date)", "googlemap", "databasejoin", "user", "cascade"}
+ "input" : {"text", "password", "checkbox", "radio", "submit", "reset", "file", "image", "button", "hidden", "button", "color", "date", "datetime", "datetime-local", "email", "file", "image", "month", "number", "range", "reset", "search", "submit", "tel", "text", "time", "url", "week" }
  "sizeHTML4" : {}
  "sizeHTML5" : {}
  "sizeCANVAS" : {}
