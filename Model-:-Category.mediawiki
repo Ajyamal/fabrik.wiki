@@ -10,30 +10,56 @@ Access
 *Operator
 
 Publish
-id
-fk
 *display
-**list On|Off
-**table On|Off
+**list
+***On
+***Off
+**table
+***On
+***Off
 *form
-**list On|Off
-**table On|Off
+**list
+***On
+***Off
+**table
+***On
+***Off
 
 Activation
 *display
-**list On|Off
-**table On|Off
+**list
+***On
+***Off
+**table
+***On
+***Off
 *form
-**list On|Off
-**table On|Off
+**list
+***On
+***Off
+**table
+***On
+***Off
 
 Visible 
 *display
-**list On|Off
-**table On|Off
+**list
+***On
+***Off
+***readonly
+**table
+***On
+***Off
+***readonly
 *form
-**list On|Off
-**table On|Off
+**list
+***On
+***Off
+***readonly
+**table
+***On
+***Off
+***readonly
 
 SessionData
 *trans1
