@@ -43,8 +43,8 @@
 ****canvas(element)
 *****line
 *****cell
-
-;HTML4 template
+==Properity==
+;HTML4
 Field
 *plugType
 **internalid,field,calendar(date),googlemap,databasejoin,user,cascade
@@ -66,7 +66,7 @@ layout
 ***<code><input>,<label></code>
 **allocate
 ***<code><a>,<abbr>,<acronym>,<b>,<basefont>,<bdo>,<br>,<cite>,<code>,<dfn>,<em>,<font>,<i>,<img>,<kbd>,<q>,<s>,<samp>,<select>,<small>,<span>,<strike>,<strong>,<sub>,<sup>,<textarea>,<tt>,<u>,<var></code>
-;HTML5 template
+;HTML5
 Field
 **comboType
 ***internalid,field,calendar(date),googlemap,databasejoin,user,cascade
