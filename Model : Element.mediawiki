@@ -1,6 +1,6 @@
 Element is an one of group against entity data
 
-;Main
+;Fragments
  //Field
  {
  "id" : "5",
@@ -15,14 +15,14 @@ Element is an one of group against entity data
  "root" : "1", // ref: fluits
  "level" : "2",
  },
- //Attribute
+ //View Attribute
  {
  "Form" : {id:1},
  "Display" : {id:1},
  "Modal" : {id:1}
  }
 
-;Sub
+;Properity
  //HTML
  var obj = {
  "class" : {"name":"null"},
