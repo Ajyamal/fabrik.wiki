@@ -1,0 +1,46 @@
+View
+*section name
+*element
+*user group
+*view group
+
+Access
+*id
+*Database
+*Session
+*Operator
+
+Publish
+id
+fk
+*display
+**list On|Off
+**table On|Off
+*form
+**list On|Off
+**table On|Off
+
+Activation
+*display
+**list On|Off
+**table On|Off
+*form
+**list On|Off
+**table On|Off
+
+Visible 
+*display
+**list On|Off
+**table On|Off
+*form
+**list On|Off
+**table On|Off
+
+SessionData
+*trans1
+**0|1,2,3...
+*tranD2
+**0|1,2,3...
+*trans3
+**0|1,2,3...
+ Data -> pushed: 1st Data x n -> arranged : 2nd Data x n -> pulled : 3rd Data x n
