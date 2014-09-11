@@ -1,4 +1,5 @@
- ;//Field
+;Main
+ //Field
  {
  "id" : "5",
  "name" : "apple",
@@ -7,19 +8,20 @@
  "tip": "tip text",
  "validations": [{"type": "notempty", "msg": "please enter a create date"}]
  },
- ;//Self Join
+ //Self Join
  {
  "root" : "1", // ref: fluits
  "level" : "2",
  },
- ;//Attribute
+ //Attribute
  {
  "Form" : {id:1, id:2, id:3, id:4},
  "Display" : {id:1, id:2, id:3, id:4},
  "Modal" : {id:1, id:2, id:3, id:4}
  }
 
-;HTML
+;Sub
+ //HTML
  var obj = {
  "class" : {"name":"null"},
  "description" : {"content":"null"},
@@ -37,7 +39,7 @@
  "src" : {false, ture, null},
  "alt" : {false, ture, null}
  },
-JS 
+ //JS 
  {
  "onclick"
  "ondblclick"
