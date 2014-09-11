@@ -26,8 +26,8 @@
 *****child(node)  <code><tbbody><tr><td></code>
 *****field(node) <code><$>entity</$></code>
 ****canvas(element)
-*****line
-*****cell
+*****line <code>context.strokeText(text, x, y [, maxWidth ] )</code>
+*****cell <code>context.fillText(text, x, y [, maxWidth ] )</code>
 ;Modal
 *layout
 **frame  <code>iframe</code>
@@ -87,13 +87,13 @@ layout
 **input
 ***<code><form>,<fieldset></code>
 **output
-***<code><output></code>
+***<code>""<output>""</code>
 **allocate
 ***<code><code><address>,<blockquote>,<center>,<div>,<dl>,<h1>-<h6>,<hr>,<noframes>,<noscript>,<ol>,<p>,<pre>,<table>,<ul></code>
 *inline(child order)
 **input
 ***<code><input>,<label></code>
 **output
-***<code><output></code>
+***<code>""<output>""</code>
 **allocate
 ***<code><a>,<abbr>,<acronym>,<b>,<basefont>,<bdo>,<br>,<cite>,<code>,<dfn>,<em>,<font>,<i>,<img>,<kbd>,<q>,<s>,<samp>,<select>,<small>,<span>,<strike>,<strong>,<sub>,<sup>,<textarea>,<tt>,<u>,<var></code>
