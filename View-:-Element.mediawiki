@@ -13,6 +13,7 @@
 ****canvas(element)
 *****line
 *****cell
+*Categoly
 ;Didplay
 *layout
 **frame  <code>iframe</code>
@@ -28,6 +29,7 @@
 ****canvas(element)
 *****line <code>context.strokeText(text, x, y [, maxWidth ] )</code>
 *****cell <code>context.fillText(text, x, y [, maxWidth ] )</code>
+*Categoly
 ;Modal
 *layout
 **frame  <code>iframe</code>
@@ -43,6 +45,7 @@
 ****canvas(element)
 *****line
 *****cell
+*Categoly
 ==Properity==
 ;HTML4
 Field
