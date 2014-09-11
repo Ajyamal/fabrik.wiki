@@ -1,4 +1,4 @@
-Element would be a group against entity data
+Element is an one of group against entity data
 
 ;Main
  //Field
