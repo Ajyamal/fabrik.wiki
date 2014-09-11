@@ -31,29 +31,28 @@
  "plug" : {"internalid", "field", "calendar(date)", "googlemap", "databasejoin", "user", "cascade"},
  "input" : {"text", "password", "checkbox", "radio", "submit", "reset", "file", "image", "button", "hidden", "button", "color", "date", "datetime", "datetime-local", "email", "file", "image", "month", "number", "range", "reset", "search", "submit", "tel", "text", "time", "url", "week" },
  "size" : {},
-
+ "maxlength" : "null",
+ "checked" : {"null", "checked"},
+ "disabled" : {"null", "disabled"},
+ "readonly" : {"null", "readonly"},
+ "accept" : {false, true, null},
+ "src" : {false, ture, null},
+ "alt" : {false, ture, null}
  }
 JS 
 {
- onclick
- ondblclick
- onmousedown
- onmouseup
- onmouseover
- onmousemove
- onmouseout
- onkeypress
- onkeydown
- onkeyup
- onfocus
- onblur
- onselect
- onchange
+ "onclick"
+ "ondblclick"
+ "onmousedown"
+ "onmouseup"
+ "onmouseover"
+ "onmousemove"
+ "onmouseout"
+ onkeypress"
+ "onkeydown"
+ "onkeyup"
+ "onfocus"
+ "onblur"
+ "onselect"
+ "onchange"
 }
- maxlength : null,
- checked : {null, checked},
- disabled : {null, disabled},
- readonly : {null, readonly},
- accept : {mime: ,},
- src : {URI:null},
- alt : {}
