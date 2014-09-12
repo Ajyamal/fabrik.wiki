@@ -1,12 +1,3 @@
-;Elements
- {
- "id" : "1"
- "name" : {form : [1,2,3], display : [1,2,3], ajyax : [1,2,3]},
- "section" : {name : bookstore, type : , class : , size :},
- "user group" : [1,2],
- "view group" : [1,2],
- "group" : [1,2],
-
 ;Form
 *layout
 **frame  <code>iframe</code>
@@ -23,6 +14,13 @@
 *****line
 *****cell
 *Categoly
+ {
+ "id" : "1"
+ "name" : {form : [1,2,3], display : [1,2,3], ajyax : [1,2,3]},
+ "section" : {name : bookstore, type : , class : , size :},
+ "user group" : [1,2],
+ "view group" : [1,2],
+ "group" : [1,2],
 ;Didplay
 *layout
 **frame  <code>iframe</code>
