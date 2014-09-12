@@ -1,16 +1,6 @@
 ；form | display | filter
 *id
-*trans1
-**stack
-**Section
-***intro
-***body
-***outro
-***calc
-**lock
-***filter
-**data
-*trans2
+*trans [prefilterd]
 **stack
 **Section
 ***intro
@@ -19,8 +9,9 @@
 ***calc
 ***filter
 **data
-**lock
-*trans3
+**slug
+
+*trans [difffiltered]
 **stack
 **Section
 ***intro
@@ -29,4 +20,43 @@
 ***calc
 ***filter
 **data
+**slug
+
+*trans [calc row]
+**stack
+**Section
+**data
 **lock
+
+*trans [filtered]
+**stack
+**Section
+***intro
+***body
+***outro
+***calc
+***filter
+**data
+**slug
+
+*trans [calc user]
+**stack
+**Section
+***intro
+***body
+***outro
+***calc
+***filter
+**data
+**slug
+
+*trans [submitted]
+**stack
+**Section
+***intro
+***body
+***outro
+***calc
+***filter
+**data
+**slug
