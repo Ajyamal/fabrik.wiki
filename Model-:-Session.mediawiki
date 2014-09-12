@@ -22,12 +22,6 @@
 **data
 **slug
 
-*trans [calc row]
-**stack
-**Section
-**data
-**lock
-
 *trans [filtered]
 **stack
 **Section
