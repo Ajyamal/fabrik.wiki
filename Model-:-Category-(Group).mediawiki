@@ -1,26 +1,21 @@
 View
  {
  "id" : "1"
- "section" : {name : bookstore}
- "elements" : {subject : howtofabrik , ISBN : kdlsjlfda , price : 20 bucks}
- "user group" : {"id" : "1" , "id" : "3"}
- "view group" : {"id" : "1", "id" : "2"}
- }
+ "section" : {name : bookstore},
+ "elements" : {subject : howtofabrik , ISBN : kdlsjlfda , price : 20 bucks},
+ "user group" : {"id" : ["1"]["3"]},
+ "view group" : {"id" : ["1"],["2"]},
 Interface
- {
- connection
- user groups white list
- access groups white list
- activate group white list
- }
-
+ "connection" : 
+ "user groups white list" : 
+ "access groups white list" : 
+ "activate group white list" : 
 Access
-*Database
-*Session
-*Operator
-
+ "Database"
+ "Session"
+ "Operator"
 Publish
-*display
+ "display"
 **list
 ***On
 ***Off
