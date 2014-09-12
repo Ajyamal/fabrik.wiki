@@ -99,10 +99,10 @@ layout
 ==Html5==
 ;Properity
 Field
-**comboType
-***internalid,field,calendar(date),googlemap,databasejoin,user,cascade
-**inputType
-***button,checkbox,color,date,datetime,datetime-local,email,file,hidden,image,month,number,password,radio,range,reset,search,submit,tel,text,time,url,week
+*pluginType
+**internalid,field,calendar(date),googlemap,databasejoin,user,cascade
+*inputType
+**button,checkbox,color,date,datetime,datetime-local,email,file,hidden,image,month,number,password,radio,range,reset,search,submit,tel,text,time,url,week
 **label
 **description
 **class
@@ -111,7 +111,7 @@ Field
 **disabled
 **size
 **required
-*Drag and Drop
+Drag and Drop
     
 layout
 *block(parent order)
