@@ -1,4 +1,4 @@
-group
+view
  "id": 1,
  "creator": 1,
  "name": "tasks",
