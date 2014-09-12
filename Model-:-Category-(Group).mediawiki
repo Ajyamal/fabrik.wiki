@@ -5,6 +5,17 @@ View
  "section" : {name : bookstore, type : , class : , size :},
  "user group" : [1,2],
  "view group" : [1,2],
+ "group" : [1,2],
+
+group
+ "id": 1,
+ "creator": 1,
+ "name": "tasks",
+ "label": "Tasks",
+ "repeat": false,
+ "repeats": {"min": 0, "max": 10},
+ "elements": [1, 2]
+
 Interface
  "connection" : 
  "user groups white list" : 
