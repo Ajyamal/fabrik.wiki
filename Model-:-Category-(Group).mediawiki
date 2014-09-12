@@ -16,19 +16,8 @@ Access
  "Session"
  "Operator"
 Publish
- "display" : { "list"
-On
-Off
-table
-***On
-***Off
-*form
-**list
-***On
-***Off
-**table
-***On
-***Off
+ "display" : { "list" : On, "table" : on}
+ "form" : {"list" : On, "table" : on}
 
 Activation
 *display
