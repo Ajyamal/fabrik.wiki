@@ -1,4 +1,39 @@
 ===Form===
+;Page.php
+ class Page
+ get a section and fields
+ get a instance of page
+
+;PageFields.php
+ class PageFields
+ {
+    private $db;
+    private $name = 'PageFields';
+
+    public function __construct($user, $pass)
+    {
+        $this->db = new PDO($user, $pass);
+    }
+
+  get list
+  add
+  remove
+ }
+
+;PageController.php
+ class PageController
+ {
+    public function form()
+    {
+        $req= new Request();
+        $params = $req->getParam();
+        $userId = $params['user_id'];
+        $page = new page
+        $field = new PageField
+ }
+
+
+Properity
 ;SQL
 *Database
 **user
