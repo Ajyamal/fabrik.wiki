@@ -7,6 +7,8 @@ form | display | filter
 ****intro
 ****body
 ****outro
+****calc
+****filter
 *trans2
 **stack
 **data
@@ -14,6 +16,8 @@ form | display | filter
 ****intro
 ****body
 ****outro
+****calc
+****filter
 *trans3
 **stack
 **data
@@ -21,3 +25,5 @@ form | display | filter
 ****intro
 ****body
 ****outro
+****calc
+****filter
