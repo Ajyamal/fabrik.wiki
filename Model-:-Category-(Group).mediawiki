@@ -1,5 +1,5 @@
 View
-{
+ {
  "id" : "1"
  "section" : {name : bookstore}
  "elements" : {subject : howtofabrik , ISBN : kdlsjlfda , price : 20 bucks}
@@ -7,10 +7,12 @@ View
  "view group" : {"id" : "1", "id" : "2"}
  }
 Interface
-*connection
-*user groups white list
-*access groups white list
-*activate group white list
+ {
+ connection
+ user groups white list
+ access groups white list
+ activate group white list
+ }
 
 Access
 *Database
