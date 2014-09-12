@@ -1,44 +1,44 @@
 ==display==
-$trans[before] => array (
-"stack" => $,
-"Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
-"flag" => prefiltered
-)
-$trans[after] => array (
-"stack" => $,
-"Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
-"flag" => filtered
-)
+ $trans[before] => array (
+ "stack" => $,
+ "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
+ "flag" => prefiltered
+ )
+ $trans[after] => array (
+ "stack" => $,
+ "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
+ "flag" => filtered
+ )
 ==form==
-$trans[before] => array (
-"stack" => $,
-"Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
-"flag" => prefiltered
-)
-$trans[after] => array (
-"stack" => $,
-"Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
-"flag" => filtered
-)
+ $trans[before] => array (
+ "stack" => $,
+ "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
+ "flag" => prefiltered
+ )
+ $trans[after] => array (
+ "stack" => $,
+ "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
+ "flag" => filtered
+ )
 ==Ajyax==
-$trans[before] => array (
-"stack" => $,
-"Section" => array ("intro" => $, "body" => $, "outro" => $, "calc"),
-"flag" => prefiltered
-)
-$trans[after] => array (
-"stack" => $,
-"Section" => array ("intro" => $, "body" => $, "outro" => $, "calc"),
-"flag" => filtered
-)
+ $trans[before] => array (
+ "stack" => $,
+ "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc"),
+ "flag" => prefiltered
+ )
+ $trans[after] => array (
+ "stack" => $,
+ "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc"),
+ "flag" => filtered
+ )
 ==HTML5==
-$trans[before] => array (
-"stack" => $,
-"Section" => array ("intro" => $, "body" => $, "outro" => $, "calc"),
-"flag" => prefiltered
-)
-$trans[after] => array (
-"stack" => $,
-"Section" => array ("intro" => $, "body" => $, "outro" => $, "calc"),
-"flag" => filtered
-)
+ $trans[before] => array (
+ "stack" => $,
+ "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc"),
+ "flag" => prefiltered
+ )
+ $trans[after] => array (
+ "stack" => $,
+ "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc"),
+ "flag" => filtered
+ )
