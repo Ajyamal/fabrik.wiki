@@ -1,44 +1,22 @@
 ==display==
  $trans[before] => array (
- "stack" => $,
+ "stack" => array ("js" => $a, "ajax" => $b),
  "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
  "flag" => prefiltered
  )
  $trans[after] => array (
- "stack" => $,
- "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
+ "stack" => array ("js" => $a, "ajax" => $b),
+ "Section" => array ("intro" => $a, "body" => $b, "outro" => $c, "calc" => $d),
  "flag" => filtered
  )
 ==form==
  $trans[before] => array (
- "stack" => $,
- "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
- "flag" => prefiltered
+ "stack" => array ("js" => $a, "ajax" => $b),
+ "Section" => array ("intro" => $a, "body" => $b, "outro" => $c, "calc" => $d),
+ "flag" => loaded
  )
  $trans[after] => array (
- "stack" => $,
- "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
- "flag" => filtered
- )
-==Ajyax==
- $trans[before] => array (
- "stack" => $,
- "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc"),
- "flag" => prefiltered
- )
- $trans[after] => array (
- "stack" => $,
- "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc"),
- "flag" => filtered
- )
-==HTML5==
- $trans[before] => array (
- "stack" => $,
- "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc"),
- "flag" => prefiltered
- )
- $trans[after] => array (
- "stack" => $,
- "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc"),
- "flag" => filtered
+ "stack" => array ("js" => $a, "ajax" => $b),
+ "Section" => array ("intro" => $a, "body" => $b, "outro" => $c, "calc" => $d),
+ "flag" => calculated
  )
