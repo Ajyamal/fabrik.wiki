@@ -1,54 +1,44 @@
 ==display==
-*id
-*$trans[0] => array (
-**stack
-**Section
-***intro
-***body
-***outro
-***calc
-**flag [prefilterd]
+$trans[before] => array (
+"stack" => $,
+"Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
+"flag" => prefiltered
 )
-
-*$trans[1] => array (
-**stack
-**Section
-***intro
-***body
-***outro
-***calc
-**flag [difffiltered]
-)
-
-*$trans[2] => array (
-**stack
-**Section
-***intro
-***body
-***outro
-***calc
-**flag [filtered]
-)
-
-*$trans[3] => array (
-**stack
-**Section
-***intro
-***body
-***outro
-***calc
-**flag  [calc user]
-)
-
-*$trans[4] => array (
-**stack
-**Section
-***intro
-***body
-***outro
-***calc
-**flag  [submitted]
+$trans[after] => array (
+"stack" => $,
+"Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
+"flag" => filtered
 )
 ==form==
-==ajyaxfiy==
-==html5==
+$trans[before] => array (
+"stack" => $,
+"Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
+"flag" => prefiltered
+)
+$trans[after] => array (
+"stack" => $,
+"Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
+"flag" => filtered
+)
+==Ajyax==
+$trans[before] => array (
+"stack" => $,
+"Section" => array ("intro" => $, "body" => $, "outro" => $, "calc"),
+"flag" => prefiltered
+)
+$trans[after] => array (
+"stack" => $,
+"Section" => array ("intro" => $, "body" => $, "outro" => $, "calc"),
+"flag" => filtered
+)
+==HTML5==
+$trans[before] => array (
+"stack" => $,
+"Section" => array ("intro" => $, "body" => $, "outro" => $, "calc"),
+"flag" => prefiltered
+)
+$trans[after] => array (
+"stack" => $,
+"Section" => array ("intro" => $, "body" => $, "outro" => $, "calc"),
+"flag" => filtered
+)
