@@ -1,4 +1,4 @@
-;Data_fiedname
+;fied_name
 *id:
 *created
 *modified
