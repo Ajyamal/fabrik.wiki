@@ -1,6 +1,6 @@
 ；form | display | filter
 *id
-*trans
+*$trans[0] => array (
 **stack
 **Section
 ***intro
@@ -8,8 +8,9 @@
 ***outro
 ***calc
 **flag [prefilterd]
+)
 
-*trans
+*$trans[1] => array (
 **stack
 **Section
 ***intro
@@ -17,8 +18,9 @@
 ***outro
 ***calc
 **flag [difffiltered]
+)
 
-*trans
+*$trans[2] => array (
 **stack
 **Section
 ***intro
@@ -26,8 +28,9 @@
 ***outro
 ***calc
 **flag [filtered]
+)
 
-*trans
+*$trans[3] => array (
 **stack
 **Section
 ***intro
@@ -35,8 +38,9 @@
 ***outro
 ***calc
 **flag  [calc user]
+)
 
-*trans
+*$trans[4] => array (
 **stack
 **Section
 ***intro
@@ -44,3 +48,4 @@
 ***outro
 ***calc
 **flag  [submitted]
+)
