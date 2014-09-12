@@ -16,11 +16,10 @@ Access
  "Session"
  "Operator"
 Publish
- "display"
-**list
-***On
-***Off
-**table
+ "display" : { "list"
+On
+Off
+table
 ***On
 ***Off
 *form
