@@ -16,24 +16,12 @@ Access
  "Session"
  "Operator"
 Publish
- "display" : { "list" : On, "table" : on}
- "form" : {"list" : On, "table" : on}
+ "display" : { "list" : On, "table" : on},
+ "form" : {"list" : On, "table" : on},
 
 Activation
-*display
-**list
-***On
-***Off
-**table
-***On
-***Off
-*form
-**list
-***On
-***Off
-**table
-***On
-***Off
+ "display" : {"list" : "On", "table" : "On"},
+ "form" : {"list" : "On", "table" : Off},
 
 Visible 
 *display
