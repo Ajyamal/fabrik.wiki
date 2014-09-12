@@ -20,3 +20,19 @@
  "Section" => array ("intro" => $a, "body" => $b, "outro" => $c, "calc" => $d),
  "flag" => calculated
  )
+
+
+echo "<pre>";
+echo "REQUEST";
+echo "\n";
+print_r($_REQUEST);
+echo "COOKIE";
+echo "\n";
+print_r($_COOKIE);
+echo "GET";
+echo "\n";
+print_r($_GET);
+echo "POST";
+echo "\n";
+print_r($_POST);
+echo "</pre>";
