@@ -1,5 +1,5 @@
-==Fragments==
-;Form
+==Form==
+;Fragments
 *layout
 **frame  <code>iframe</code>
 ***section(tag)  <code><section></code>
@@ -14,6 +14,7 @@
 ****canvas(element)
 *****line
 *****cell
+;Properity
 *Categoly
  {
  "id" : "1"
@@ -22,7 +23,8 @@
  "view group" : [1,2],
  "group" : [1,2],
  }
-;Didplay
+==Display==
+;Fragments
 *layout
 **frame  <code>iframe</code>
 ***section(tag)  <code><section></code>
@@ -37,6 +39,7 @@
 ****canvas(element)
 *****line <code>context.strokeText(text, x, y [, maxWidth ] )</code>
 *****cell <code>context.fillText(text, x, y [, maxWidth ] )</code>
+;Properity
 *Categoly
  {
  "id" : "1"
@@ -45,7 +48,8 @@
  "view group" : [1,2],
  "group" : [1,2],
  }
-;Modal
+==Modal==
+;Fragments
 *layout
 **frame  <code>iframe</code>
 ***section(tag)  <code><section></code>
