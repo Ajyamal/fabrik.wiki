@@ -1,48 +1,46 @@
 ；form | display | filter
 *id
-*trans [prefilterd]
+*trans
 **stack
 **Section
 ***intro
 ***body
 ***outro
 ***calc
-**slug
+**flag [prefilterd]
 
-*trans [difffiltered]
+*trans
 **stack
 **Section
 ***intro
 ***body
 ***outro
 ***calc
-***filter
-**slug
+**flag [difffiltered]
 
-*trans [filtered]
+*trans
 **stack
 **Section
 ***intro
 ***body
 ***outro
 ***calc
-***filter
-**slug
+**flag [filtered]
 
-*trans [calc user]
+*trans
 **stack
 **Section
 ***intro
 ***body
 ***outro
 ***calc
-**slug
+**flag  [calc user]
 
-*trans [submitted]
+*trans
 **stack
 **Section
 ***intro
 ***body
 ***outro
 ***calc
-**slug
+**flag  [submitted]
