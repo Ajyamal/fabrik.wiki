@@ -7,8 +7,6 @@
 ***body
 ***outro
 ***calc
-***filter
-**data
 **slug
 
 *trans [difffiltered]
@@ -19,7 +17,6 @@
 ***outro
 ***calc
 ***filter
-**data
 **slug
 
 *trans [filtered]
@@ -30,7 +27,6 @@
 ***outro
 ***calc
 ***filter
-**data
 **slug
 
 *trans [calc user]
@@ -40,8 +36,6 @@
 ***body
 ***outro
 ***calc
-***filter
-**data
 **slug
 
 *trans [submitted]
@@ -51,6 +45,4 @@
 ***body
 ***outro
 ***calc
-***filter
-**data
 **slug
