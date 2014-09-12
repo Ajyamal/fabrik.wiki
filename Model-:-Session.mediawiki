@@ -1,18 +1,23 @@
+form | display | filter
 *id
-*name
-**form | display | filter
 *trans1
-**Section
-***intro
-***body
-***outro
+**stack
+**data
+***Section
+****intro
+****body
+****outro
 *trans2
-**Section
-***intro
-***body
-***outro
+**stack
+**data
+***Section
+****intro
+****body
+****outro
 *trans3
-**Section
-***intro
-***body
-***outro
+**stack
+**data
+***Section
+****intro
+****body
+****outro
