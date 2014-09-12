@@ -1,9 +1,11 @@
 View
-*section
-*element
-*user group
-*view group
-
+{
+ "id" : "1"
+ "section" : {name : bookstore}
+ "elements" : {subject : howtofabrik , ISBN : kdlsjlfda , price : 20 bucks}
+ "user group" : {"id" : "1" , "id" : "3"}
+ "view group" : {"id" : "1", "id" : "2"}
+ }
 Interface
 *connection
 *user groups white list
