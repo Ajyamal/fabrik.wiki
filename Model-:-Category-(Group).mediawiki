@@ -24,24 +24,8 @@ Activation
  "form" : {"list" : "On", "table" : Off},
 
 Visible 
-*display
-**list
-***On
-***Off
-***readonly
-**table
-***On
-***Off
-***readonly
-*form
-**list
-***On
-***Off
-***readonly
-**table
-***On
-***Off
-***readonly
+ "display" : {"list" : "On", "table" : "On"},
+ "form" : {"list" : "On", "table" : Off},
 
 Editable
 *filter
