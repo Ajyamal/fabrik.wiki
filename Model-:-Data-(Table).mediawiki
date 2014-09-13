@@ -14,3 +14,9 @@
  *Can join ON PHP.Para Problem ?
  *B.Only One Table for User Data
  **If bigtable which is on mysql was avariable?But it is more simple Exchanging.
+
+;user_param
+*id:
+*created
+*modified
+*value
