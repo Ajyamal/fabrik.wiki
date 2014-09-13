@@ -54,6 +54,12 @@
  "view group" : [1,2],
  "group" : [1],
  }
+==Modal==
+;Properity
+*layout
+**frame  <code>iframe</code>
+***section(tag)  <code><section></code>
+****ajax(element)
 
 ==Html4==
 ;Porperity
