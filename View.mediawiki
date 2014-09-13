@@ -21,7 +21,7 @@
  "section" : {name : bookstore, type : , class : , size :},
  "user group" : [1,2],
  "view group" : [1,2],
- "group" : [1,2],
+ "group" : [1],
  }
 ==Display==
 ;Properity
@@ -46,7 +46,7 @@
  "section" : {name : bookstore, type : , class : , size :},
  "user group" : [1,2],
  "view group" : [1,2],
- "group" : [1,2],
+ "group" : [1],
  }
 ==Modal==
 ;Properity
@@ -71,7 +71,7 @@
  "section" : {name : bookstore, type : , class : , size :},
  "user group" : [1,2],
  "view group" : [1,2],
- "group" : [1,2],
+ "group" : [1],
  }
 ==Html4==
 ;Porperity
