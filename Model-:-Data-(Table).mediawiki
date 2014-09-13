@@ -2,7 +2,7 @@
 *id:
 *created
 *modified
-*value
+*value : {.............}
 *space
 **space,space,space
 
@@ -17,6 +17,7 @@
 
 ;user_param
 *id:
-*created
-*modified
-*value
+*value {..........}
+*user_group : [1.2]
+*veiw_group : [1,2]
+*user : [45]
