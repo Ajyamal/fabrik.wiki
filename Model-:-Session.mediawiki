@@ -29,11 +29,10 @@
  )
 
 ==element==
-　
 
 ==Repeater==
 
-==Var==
+==Request==
  echo "<pre>";
  echo "REQUEST";
  echo "\n";
@@ -48,5 +47,3 @@
  echo "\n";
  print_r($_POST);
  echo "</pre>";
-
- XMLHttpRequest
