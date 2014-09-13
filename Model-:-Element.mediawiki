@@ -10,16 +10,16 @@ Element is an one of group against entity data
  "tip": "tip text",
  "validations": [{"type": "notempty", "msg": "please enter a create date"}],
  //Self Join
- "root" : "1", // ref: fluits
- "level" : "2",
+ //"root" : "1", // ref: fluits
+ //"level" : "2",
  //View Attribute
  "Form" : {id:1},
- "Display" : {id:1},
- "Modal" : {id:1},
+ "Display" : [1],
+ "Modal" : [1],
  //Data Management
  "Inherit" : {count : 1 ,limit : 0 },
  "Copy" : {count : 1, limit : 2, action : disable},
- "State" : {} 
+ "State" : []
  }
 
 ;Properity
