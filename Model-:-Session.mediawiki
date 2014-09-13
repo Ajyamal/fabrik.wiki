@@ -1,17 +1,17 @@
 ==display==
  $trans[before] => array (
- "stack" => array ("js" => $a, "ajax" => $b),
+ "stack" => array ("sql" => $a "js" => $b, "ajax" => $c),
  "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
  "flag" => prefiltered
  )
  $trans[after] => array (
- "stack" => array ("js" => $a, "ajax" => $b),
+ "stack" => array ("sql" => $a "js" => $b, "ajax" => $c),
  "Section" => array ("intro" => $a, "body" => $b, "outro" => $c, "calc" => $d),
  "flag" => filtered
  )
 ==form==
  $trans[before] => array (
- "stack" => array ("js" => $a, "ajax" => $b),
+ "stack" => array ("sql" => $a "js" => $b, "ajax" => $c),
  "Section" => array ("intro" => $a, "body" => $b, "outro" => $c, "calc" => $d),
  "flag" => loaded
  )
@@ -21,7 +21,10 @@
  "flag" => calculated
  )
 
+==Repeater==
 
+
+==Var==
 echo "<pre>";
 echo "REQUEST";
 echo "\n";
