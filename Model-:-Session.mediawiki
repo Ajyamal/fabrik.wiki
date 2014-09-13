@@ -1,24 +1,31 @@
 ==display==
- $trans[before] => array (
+ $loaded => array (
  "stack" => array ("sql" => $a "js" => $b, "ajax" => $c),
  "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
- "flag" => prefiltered
+ "flag" => 
  )
- $trans[after] => array (
+ $prefilterd => array (
  "stack" => array ("sql" => $a "js" => $b, "ajax" => $c),
- "Section" => array ("intro" => $a, "body" => $b, "outro" => $c, "calc" => $d),
- "flag" => filtered
+ "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
+ "flag" => 
  )
+.
+.
+.
+
 ==form==
- $trans[before] => array (
+ $loaded => array (
  "stack" => array ("sql" => $a "js" => $b, "ajax" => $c),
- "Section" => array ("intro" => $a, "body" => $b, "outro" => $c, "calc" => $d),
- "flag" => loaded
+ "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
+ "flag" => 
  )
- $trans[after] => array (
- "stack" => array ("js" => $a, "ajax" => $b),
- "Section" => array ("intro" => $a, "body" => $b, "outro" => $c, "calc" => $d),
- "flag" => calculated
+ $prefilterd => array (
+ "stack" => array ("sql" => $a "js" => $b, "ajax" => $c),
+ "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
+ "flag" => 
+.
+.
+.
  )
 
 ==Repeater==
