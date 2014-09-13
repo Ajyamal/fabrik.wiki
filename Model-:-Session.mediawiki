@@ -23,19 +23,20 @@
 
 ==Repeater==
 
-
 ==Var==
-echo "<pre>";
-echo "REQUEST";
-echo "\n";
-print_r($_REQUEST);
-echo "COOKIE";
-echo "\n";
-print_r($_COOKIE);
-echo "GET";
-echo "\n";
-print_r($_GET);
-echo "POST";
-echo "\n";
-print_r($_POST);
-echo "</pre>";
+ echo "<pre>";
+ echo "REQUEST";
+ echo "\n";
+ print_r($_REQUEST);
+ echo "COOKIE";
+ echo "\n";
+ print_r($_COOKIE);
+ echo "GET";
+ echo "\n";
+ print_r($_GET);
+ echo "POST";
+ echo "\n";
+ print_r($_POST);
+ echo "</pre>";
+
+ XMLHttpRequest
