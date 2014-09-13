@@ -54,34 +54,7 @@
  "view group" : [1,2],
  "group" : [1],
  }
-==Modal==
-;Properity
-*layout
-**frame  <code>iframe</code>
-***section(tag)  <code><section></code>
-****list(element)  <code><form></code>
-*****parent(root)  <code><div><fieldset><div><legend></code>
-*****child(node)  <code><div><label><div><input></code>
-*****field(node) <code><$>entity</$></code>
-****table(element)  <code><form></code>
-*****parent(root)  <code><table><thead><tr></code>
-*****child(node)  <code><tbbody><td></code>
-*****field(node) <code><$>entity</$></code>
-****canvas(element)
-*****line
-*****cell
-****ajax(element)
-*****line
-*****cell
-;Fragments
-*Categoly
- {
- "id" : "1"
- "section" : {name : bookstore, type : , class : , size :},
- "user group" : [1,2],
- "view group" : [1,2],
- "group" : [1],
- }
+
 ==Html4==
 ;Porperity
 Field
