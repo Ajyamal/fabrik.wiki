@@ -9,9 +9,9 @@
  "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
  "flag" => 
  )
-.
-.
-.
+　.
+　.
+　.
 
 ==form==
  $loaded => array (
@@ -23,13 +23,13 @@
  "stack" => array ("sql" => $a "js" => $b, "ajax" => $c),
  "Section" => array ("intro" => $, "body" => $, "outro" => $, "calc" => $),
  "flag" => 
-.
-.
-.
+　.
+　.
+　.
  )
 
 ==element==
-
+　
 
 ==Repeater==
 
