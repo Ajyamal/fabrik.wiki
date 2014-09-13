@@ -31,6 +31,45 @@
         $page = new page
         $field = new PageField
  }
+Ajax
+XMLHttpRequest
+ function createMLHttpRequest(){
+       if(window.addEventListener){
+             /* Firefox */
+           return new XMLHttpRequest();
+       }else{
+            /* IE */
+           return new ActiveXObject("Microsoft.XMLHTTP");
+       }
+   } 
+ function XMLHttpRequestByPost(postdata){
+   var request = createXMLHttpRequest();
+   var path="http://www.yahoo.com";
+   request.onreadystatechange=StateChangeHandler;
+   request.open("GET", path, true);
+   request.setRequestHeader("Referer", "http://www.google.com");
+   request.setRequestHeader("User-Agent", "Mozilla/5.0");
+   request.setRequestHeader("Accept","text/plain");
+   request.setRequestHeader("Content-Type","text/plain");
+   request.send("name=" + postdata);
+
+ function StateChangeHandler()
+  {
+  if (request.readyState==4)
+    {// 4 = "loaded"
+    if (request.status==200)
+      {// 200 = OK
+      // ...our code here...
+      alert('ok');
+     }
+    else
+    {
+    A: alert("Problem retrieving XML data");
+    B: document.getElementById( 'result').innerHTML  = request.responseText;
+    }
+  }
+ }
+
 
 
 Properity
