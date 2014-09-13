@@ -9,10 +9,6 @@ Element is an one of group against entity data
  "plugin" : {"type": "field", "length": 20, "password": false, "placeholder": "Enter a task"},
  "tip": "tip text",
  "validations": [{"type": "notempty", "msg": "please enter a create date"}],
- //Self Join
- //"root" : "1", // ref: fluits
- //"level" : "2",
- //View Attribute
  "Form" : {id:1},
  "Display" : [1],
  "Modal" : [1],
