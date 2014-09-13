@@ -15,10 +15,10 @@ Element is an one of group against entity data
  //View Attribute
  "Form" : {id:1},
  "Display" : {id:1},
- "Modal" : {id:1}
+ "Modal" : {id:1},
  //Data Management
- "Inherit" : {count : 1 ,limit : 0 }
- "Copy" : {count : 1 ,limit : 2 }
+ "Inherit" : {count : 1 ,limit : 0 },
+ "Copy" : {count : 1, limit : 2, action : disable},
  "State" : {} 
  }
 
