@@ -21,3 +21,6 @@
 *user_group : [1.2]
 *veiw_group : [1,2]
 *user : [45]
+
+;Self Join
+"root" : "1", // ref: fluits
