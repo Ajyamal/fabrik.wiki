@@ -48,9 +48,9 @@ XMLHttpRequest
    request.onreadystatechange=StateChangeHandler;
    request.open("GET", path, true);
    request.setRequestHeader("Referer", "http://www.google.com");
-   request.setRequestHeader("User-Agent", "Mozilla/5.0");
    request.setRequestHeader("Accept","text/plain");
    request.setRequestHeader("Content-Type","text/plain");
+   xhr.setRequestHeader("X-Requested-With", "XMLHttpRequest");
    request.send("name=" + postdata);
 
  function StateChangeHandler()
