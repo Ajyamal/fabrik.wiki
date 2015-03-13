@@ -4,6 +4,8 @@
 [XMLForm](http://www.datamech.com/XMLForm/)
 
 ### Joomla
+[T3 Framework extends Joomla core](http://www.t3-framework.org/documentation/extend-com-content#add-extra-fields)
+
 [JParameter/bind - 1.5](http://docs.joomla.org/API15:JParameter/bind)
 
 [Creating a Plugin for Joomla](http://docs.joomla.org/J3.x:Creating_a_Plugin_for_Joomla)
