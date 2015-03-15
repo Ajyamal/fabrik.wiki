@@ -1,6 +1,7 @@
 Fab 3.0.8-3.1b
 
 =Remain=
+; Tagfiy with fabrik's checkbox field.
 ; If the sql excution resault was big, it is makes slower to processing.
 ; How to make a submisson form of quick responsible ?
 ; How does it Json do encoding a data for security on J!&Fab ?
