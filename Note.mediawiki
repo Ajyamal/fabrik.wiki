@@ -1,5 +1,20 @@
 Scratching....investigate
 
+;Update Fabrik with tar
+```bash
+tar -xzvf ./tmp/joomla25 --strip-components 1 --directory ./git --wildcards Fabrik-fabrik-*/administrator/ Fabrik-fabrik-*/plugins/ Fabrik-fabrik-*/modules/ Fabrik-fabrik-*/libraries/ Fabrik-fabrik-*/components/ --exclude-vcs
+```
+- Why [--update] option does not work....
+
+permission of directory 751 (joomla default)
+```bash
+find ./ -type d | xargs chmod 751
+```
+permission of files 644 (joomla default)
+```bash
+find ./ -type f | xargs chmod 644
+```
+
 ;Reset number of id when a record was deleted
 ALTER TABLE table_name AUTO_INCREMENT = 1
 
