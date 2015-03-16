@@ -11,15 +11,16 @@ wget --no-check-certificate https://github.com/Fabrik/fabrik/tarball/joomla25 -O
 tar -xzvf ./tmp/joomla25 --strip-components 1 --directory ./git --wildcards Fabrik-fabrik-*/administrator/ Fabrik-fabrik-*/plugins/ Fabrik-fabrik-*/modules/ Fabrik-fabrik-*/libraries/ Fabrik-fabrik-*/components/ --exclude-vcs
 *Why [--update] option does not work...?
 ```
-
-;permission of directory 751 (joomla default)
+;Permission of directories 751 (joomla default)
 ```bash
 find ./ -type d | xargs chmod 751
 ```
-;permission of files 644 (joomla default)
+;Permission of files 644 (joomla default)
 ```bash
 find ./ -type f | xargs chmod 644
 ```
+;configuration.php 440 (joomla defalut)
+;index.html 644 (joomla default)
 
 ;Reset number of id when a record was deleted
 ALTER TABLE table_name AUTO_INCREMENT = 1
