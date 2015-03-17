@@ -11,11 +11,11 @@ tar -xzvf --strip-components 1 --directory ./git --wildcards Fabrik-fabrik-*/adm
 ```
 ;Permission of directories 751 (joomla default)
 ```bash
-find ./ -type d | xargs -i chmod -R 751
+find ./ -type d | xargs -i chmod 751 {} \;
 ```
 ;Permission of files 644 (joomla default)
 ```bash
-find ./ -type f | xargs -i chmod 644
+find ./ -type f | xargs -i chmod 644 {} \;
 ```
 ;configuration.php 444 (joomla defalut)
  index.html 644 (joomla default)
