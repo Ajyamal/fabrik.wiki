@@ -1,13 +1,16 @@
 Scratching....investigate
 
-;Update Fabrik with one liner with wget
+;Update Fabrik with one liner with wget (one steps)
 ```bash
-wget --no-check-certificate https://github.com/Fabrik/fabrik/tarball/joomla25 -O - | tar -xzvf --strip-components 1 --directory [./git] --no-overwrite-dir --wildcards Fabrik-fabrik-*/fabrik_build/ Fabrik-fabrik-*/administrator/ Fabrik-fabrik-*/components/ Fabrik-fabrik-*/plugins/ Fabrik-fabrik-*/modules/ Fabrik-fabrik-*/libraries/ Fabrik-fabrik-*/media/ --exclude-vcs
+wget --no-check-certificate https://github.com/Fabrik/fabrik/tarball/joomla3 -O - | tar -xzvf --strip-components 1 --no-overwrite-dir --wildcards Fabrik-fabrik-*/fabrik_build/ Fabrik-fabrik-*/administrator/ Fabrik-fabrik-*/components/ Fabrik-fabrik-*/plugins/ Fabrik-fabrik-*/modules/ Fabrik-fabrik-*/libraries/ Fabrik-fabrik-*/media/ --exclude-vcs
 ```
-;Update Fabrik with tar
+;Update Fabrik with tar (two steps)
 ```bash
+wget --no-check-certificate https://github.com/Fabrik/fabrik/tarball/joomla3
+
 tar -xzvf --strip-components 1 --directory [./git] --no-overwrite-dir --wildcards Fabrik-fabrik-*/fabrik_build/ Fabrik-fabrik-*/administrator/ Fabrik-fabrik-*/components/ Fabrik-fabrik-*/plugins/ Fabrik-fabrik-*/modules/ Fabrik-fabrik-*/libraries/ Fabrik-fabrik-*/media/ --exclude-vcs
-*Why [--update] option does not work...? this would be for archiving only, maybe...
+   
+  *Why [--update] option does not work...? this would be for archiving only, maybe...
 ```
 ;Permission of directories 751 (joomla default)
 ```bash
