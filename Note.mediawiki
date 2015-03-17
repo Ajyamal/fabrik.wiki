@@ -11,14 +11,28 @@ tar -xzvf --strip-components 1 --directory ./git --wildcards Fabrik-fabrik-*/adm
 ```
 ;Permission of directories 751 (joomla default)
 ```bash
-find ./ -type d | xargs -i chmod 751 {} \;
+find ./ -type d | xargs -i chmod 700;
+or
+find -type d -exec chmod 700 {} \;
+
 ```
 ;Permission of files 644 (joomla default)
 ```bash
-find ./ -type f | xargs -i chmod 644 {} \;
+find ./ -type f | xargs -i chmod 644;
+or
+find -type f -exec chmod 644 {} \;
+
 ```
 ;configuration.php 444 (joomla defalut)
- index.html 644 (joomla default)
+```bash
+chmod 400 configuration.php;
+
+```
+;index.html 644 (joomla default)
+```bash
+chmod 644 index.htm;
+
+```
 
 ;Reset number of id when a record was deleted
  ALTER TABLE table_name AUTO_INCREMENT = 1
