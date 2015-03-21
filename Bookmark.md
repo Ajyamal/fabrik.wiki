@@ -34,3 +34,5 @@
 [Jasper Studio](http://community.jaspersoft.com/project/jaspersoft-studio)
 
 [EMF Forms](http://marketplace.eclipse.org/content/emf-forms)
+
+[PHPExcel](https://phpexcel.codeplex.com/)
