@@ -15,3 +15,4 @@ For Data with Fabrik Viewer or Joomla Article
 * Give the ID with consist of " HEX　-　DECIMILICAL and Expression of 16times of digit for numbering  
  e.g. 0A-01 -> 0A-99 -> 0B-00  
  e.g. 0F-01 -> 0F-99 -> 10-00  
+* dublin (J! article) enhance
