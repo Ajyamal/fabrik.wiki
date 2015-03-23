@@ -37,7 +37,7 @@ Editable
 *clone
 *calc
 
-SessionData
+SessionData 
 *trans1
 **0|1,2,3...
 *tranD2
@@ -45,3 +45,4 @@ SessionData
 *trans3
 **0|1,2,3...
  Data -> pushed: 1st Data x n -> arranged : 2nd Data x n -> pulled : 3rd Data x n
+ (this is called for HashMap,maybe)
