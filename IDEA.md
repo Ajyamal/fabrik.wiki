@@ -9,6 +9,9 @@ For Controller with Fabrik
 For Data with Fabrik Viewer or Joomla Article
 * (1)element(meta) -> (2)elements(group) -> (3)data(exist) ->(1')Categorised-Tagfied(regroup)
 
+### MIDDLE
+Altervatively the Response Cache is used for eache by table(group), appropriate roll of output.
+
 ### SMALL
 * Template Changer for USER
 * Auto Creation of Calendar Table(Space) by the fabrik's clone form-plugin
