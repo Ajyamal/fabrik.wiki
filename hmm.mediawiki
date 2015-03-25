@@ -9,6 +9,17 @@
 *Compositer(mapper)
 **formater,transformer(tree,regroup),converter,sorter,generator,modifier,calculator,encoder,prepear,threader(fork),excution(excc),error,debug
 *optimizer
+==Composite Model==
+*System
+**mapper
+*SiteOwner
+**mapper
+*User
+**mapper
+===View Model===
+**list | matrix | grid
+===Template Model===
+**standard | filter | import | export | mail | pdf
 ==Frame Model==
 *name
 **html | html5 | javascript | sql
@@ -22,10 +33,6 @@
 *html
 *pdf
 *email
-==View Model==
-**list | matrix | grid
-==Template Model==
-**standard | filter | import | export | mail | pdf
 ==Placing Model==
 *Task
 *Queue
@@ -39,7 +46,7 @@
 *tmp
 *log(binary)
 ==State Model==
-;Meta History 
+;System History 
 ;User History 
 
 hmm...
