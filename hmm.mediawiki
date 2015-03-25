@@ -15,7 +15,7 @@
 *SiteOwner
 **resource : element(fields grouped)
 *User
-**resource : hmm...
+**resource : 
 *Field
 **resource : parent and children
 *Layout
