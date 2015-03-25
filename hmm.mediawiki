@@ -38,19 +38,8 @@
 *buffer
 *tmp
 *log(binary)
--------------------
+==State Model==
 ;Meta History 
-*view
-*form
-*element
-*group
-*control
-*magician
-
 ;User History 
-*view
-*form
-*element
-*group
 
 hmm...
