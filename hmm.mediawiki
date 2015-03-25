@@ -11,11 +11,11 @@
 *optimizer
 ==Composite Model==
 *System
-**mapper
+**mapper:a group for view or somthing else
 *SiteOwner
-**mapper
+**mapper:elements | grouping
 *User
-**mapper
+**mapper:hmm...
 ===View Model===
 **list | matrix | grid
 ===Template Model===
