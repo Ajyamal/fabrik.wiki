@@ -5,10 +5,10 @@
 *library
 **mootool,Ajyax,Jquery,node
 ==Data Model==
+*DOM
 *php array
-*json
-*xml
-*csv
+*json | xml |csv
+*SQL
 ==Format Model==
 *mediatype
 **html | pdf | email....
