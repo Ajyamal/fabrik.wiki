@@ -4,24 +4,26 @@
 **Ajyax | html5 | javascript |Jquery
 *state
 **entry | display
+
 ==Data Model
 *mediatype
 **html | pdf | email....
 *template(model?)
 **form | display | filter | import | export | mail | pdf
 *state
-**form | display | modal
-*elements
-*controller
+**form | list | 
+*parent model
+modal | statistic
+
 ==Processing Model==
 *Display
 **setter,gettter,sorter,generator,modifier,calculator,decorder,optimizer
 *Form
 **setter,gettter,sorter,generator,modifier,calculator,encoder,optimizer
-*Cordinator/compositer
+*Compositer
 **formater,transformer(tree,regroup),converter...
 *Task
-**get,push,pull,set
+**get,set,attach,detach
 *Queue
 **prepear,threader(fork),excution(excc),error,debug
 *Stack
