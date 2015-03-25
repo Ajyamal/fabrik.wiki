@@ -6,7 +6,7 @@
 **setter,gettter
 *Entry
 **setter,gettter
-*Compositer
+*Compositer(mapper)
 **formater,transformer(tree,regroup),converter,sorter,generator,modifier,calculator,encoder,prepear,threader(fork),excution(excc),error,debug
 *optimizer
 ==Frame Model==
