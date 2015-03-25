@@ -12,8 +12,10 @@
 *html
 *pdf
 *email
-==Template Model==
+==View Model==
 **form | display | filter | import | export | mail | pdf
+==Template Model==
+
 
 ==Processing Model==
 *Floation
@@ -23,7 +25,8 @@
 *Entry
 **setter,gettter
 *Compositer
-**formater,transformer(tree,regroup),converter,sorter,generator,modifier,calculator,encoder,optimizer,prepear,threader(fork),excution(excc),error,debug
+**formater,transformer(tree,regroup),converter,sorter,generator,modifier,calculator,encoder,prepear,threader(fork),excution(excc),error,debug
+*optimizer
 ==Placing Model==
 *Task
 *Queue
