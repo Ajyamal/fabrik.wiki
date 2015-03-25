@@ -1,15 +1,15 @@
 ----------
-==Frame Model==
+==Control Frame Model==
 *name
 **html | html5 | javascript
 *library
 **mootool,Ajyax,Jquery,node
-==Data Model==
+==Data Frame Model==
 *DOM
 *php array
 *json | xml |csv
 *SQL
-==Format Model==
+==Data Format Model==
 *mediatype
 **html | pdf | email....
 *template(model?)
