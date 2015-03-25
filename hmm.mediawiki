@@ -2,8 +2,12 @@
 ==Frame Model==
 *name
 **Ajyax | html5 | javascript |Jquery
-
-==Data Model
+==Data Model==
+*php array
+*json
+*xml
+*csv
+==Format Model==
 *mediatype
 **html | pdf | email....
 *template(model?)
@@ -12,7 +16,6 @@
 **form | list | 
 *parent model
 modal | statistic
-
 ==Processing Model==
 *Floation
 **attach,detach
@@ -22,8 +25,9 @@ modal | statistic
 **setter,gettter
 *Compositer
 **formater,transformer(tree,regroup),converter,sorter,generator,modifier,calculator,encoder,optimizer
+
+==Placing Model==
 *Task
-*
 *Queue
 **prepear,threader(fork),excution(excc),error,debug
 *Stack
@@ -36,12 +40,6 @@ modal | statistic
 *buffer
 *tmp
 *log(binary)
-
-;Format of data
-*php array
-*json
-*xml
-*csv
 
 ;Meta History 
 *view
