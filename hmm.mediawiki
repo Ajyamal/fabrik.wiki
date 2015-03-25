@@ -11,13 +11,17 @@
 *optimizer
 ==Composite Model==
 *System
-**mapper : a group for view or somthing else(like fab table)
+**resource : a group for view or somthing else(like fab table)
 *SiteOwner
-**mapper : element(fields grouped)
+**resource : element(fields grouped)
 *User
-**mapper : hmm...
+**resource : hmm...
 *Field
-**mapper : parent and children
+**resource : parent and children
+*Layout
+**resource : 
+*Proccess
+**resource :
 
 ==View Model==
 **list | matrix | grid
