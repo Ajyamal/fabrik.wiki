@@ -24,12 +24,10 @@ modal | statistic
 *Entry
 **setter,gettter
 *Compositer
-**formater,transformer(tree,regroup),converter,sorter,generator,modifier,calculator,encoder,optimizer
-
+**formater,transformer(tree,regroup),converter,sorter,generator,modifier,calculator,encoder,optimizer,prepear,threader(fork),excution(excc),error,debug
 ==Placing Model==
 *Task
 *Queue
-**prepear,threader(fork),excution(excc),error,debug
 *Stack
 *Request
 *Response
