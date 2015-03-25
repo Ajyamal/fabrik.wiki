@@ -19,7 +19,7 @@ id,element - form,view,space,control,group,magician,history parm...
 **setter,gettter,sorter,generator,modifier,calculator,decorder,optimizer
 *Form
 **setter,gettter,sorter,generator,modifier,calculator,encoder,optimizer
-*Cordinator
+*Cordinator/compositer
 **formater,transformer(tree,regroup),converter...
 *Task
 **get,push,pull,set
@@ -69,8 +69,6 @@ Fabrik working bulild flow
  RequestVariables.php
 
 <?php
-
-
 abstract class RequestVariables
 {
     protected $_values;
@@ -103,13 +101,10 @@ abstract class RequestVariables
         return true;
     }
 }
-
 ?>
 
 Post.php
-
 <?php
-
 // POST
 class Post extends RequestVariables
 {
@@ -120,14 +115,11 @@ class Post extends RequestVariables
         }		
     }		
 }
-
-
 ?>
 
 Query.php
 
 <?php
-
 // GET
 class Query extends RequestVariables
 {
@@ -138,7 +130,6 @@ class Query extends RequestVariables
         }		
     }		
 }
-
 ?>
 
 hmm...
