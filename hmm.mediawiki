@@ -9,7 +9,9 @@
 *php array
 *json | xml |csv
 *SQL
-html | pdf | email
+*html
+*pdf
+*email
 ==Template Model==
 **form | display | filter | import | export | mail | pdf
 
