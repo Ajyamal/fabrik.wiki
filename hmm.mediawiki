@@ -1,18 +1,16 @@
 ----------
 ==Control Frame Model==
 *name
-**html | html5 | javascript
+**html | html5 | javascript | sql
 *library
 **mootool,Ajyax,Jquery,node
-==Data Frame Model==
+==Media Model==
 *DOM
 *php array
 *json | xml |csv
 *SQL
-==Data Format Model==
-*mediatype
-**html | pdf | email....
-*template(model?)
+html | pdf | email
+==Template Model==
 **form | display | filter | import | export | mail | pdf
 
 ==Processing Model==
