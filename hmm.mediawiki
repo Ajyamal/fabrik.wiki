@@ -14,10 +14,7 @@
 **html | pdf | email....
 *template(model?)
 **form | display | filter | import | export | mail | pdf
-*state
-**form | list | 
-*parent model
-modal | statistic
+
 ==Processing Model==
 *Floation
 **attach,detach
