@@ -1,14 +1,13 @@
-;Long tail and big table metapha
-id,element - form,view,space,control,group,magician,history parm... 
 ----------
 ==UI Model==
 *name
 **Ajyax | html5 | javascript |Jquery
 *state
-**form | display
+**entry | display
+==Data Model
 *mediatype
 **html | pdf | email....
-*template
+*template(model?)
 **form | display | filter | import | export | mail | pdf
 *state
 **form | display | modal
@@ -24,7 +23,7 @@ id,element - form,view,space,control,group,magician,history parm...
 *Task
 **get,push,pull,set
 *Queue
-**prepear,threader,excution,error,debug
+**prepear,threader(fork),excution(excc),error,debug
 *Stack
 *Request
 *Response
@@ -36,7 +35,7 @@ id,element - form,view,space,control,group,magician,history parm...
 *tmp
 *log(binary)
 
-;Format
+;Format of data
 *php array
 *json
 *xml
