@@ -1,9 +1,7 @@
 ----------
-==UI Model==
+==Frame Model==
 *name
 **Ajyax | html5 | javascript |Jquery
-*state
-**entry | display
 
 ==Data Model
 *mediatype
