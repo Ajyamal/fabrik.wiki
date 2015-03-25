@@ -18,8 +18,6 @@
 **mapper:hmm...
 ===View Model===
 **list | matrix | grid
-===Template Model===
-**standard | filter | import | export | mail | pdf
 ==Frame Model==
 *name
 **html | html5 | javascript | sql
