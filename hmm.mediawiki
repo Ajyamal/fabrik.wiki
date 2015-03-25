@@ -23,8 +23,9 @@
 *pdf
 *email
 ==View Model==
-**form | display | filter | import | export | mail | pdf
+**list | matrix | grid
 ==Template Model==
+**standard | filter | import | export | mail | pdf
 ==Placing Model==
 *Task
 *Queue
