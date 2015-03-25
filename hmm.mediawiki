@@ -16,14 +16,16 @@
 modal | statistic
 
 ==Processing Model==
+*Floation
+**attach,detach
 *Display
-**setter,gettter,sorter,generator,modifier,calculator,decorder,optimizer
-*Form
-**setter,gettter,sorter,generator,modifier,calculator,encoder,optimizer
+**setter,gettter
+*Entry
+**setter,gettter
 *Compositer
-**formater,transformer(tree,regroup),converter...
+**formater,transformer(tree,regroup),converter,sorter,generator,modifier,calculator,encoder,optimizer
 *Task
-**get,set,attach,detach
+*
 *Queue
 **prepear,threader(fork),excution(excc),error,debug
 *Stack
@@ -78,9 +80,7 @@ abstract class RequestVariables
     {
         $this->setValues();
     }
-
     abstract protected function setValues();
-
     public function get($key = null)
     {
         $ret = null;
@@ -93,7 +93,6 @@ abstract class RequestVariables
         }
         return $ret;
     }
-
     public function has($key)
     {
         if (false == array_key_exists($key, $this->_values)) {
