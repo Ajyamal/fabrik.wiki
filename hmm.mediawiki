@@ -1,7 +1,9 @@
 ----------
 ==Frame Model==
 *name
-**Ajyax | html5 | javascript |Jquery
+**html | html5 | javascript
+*library
+**mootool,Ajyax,Jquery,node
 ==Data Model==
 *php array
 *json
