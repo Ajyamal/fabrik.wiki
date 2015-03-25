@@ -1,5 +1,15 @@
 ----------
-==Control Frame Model==
+==Processing Model==
+*Floation
+**attach,detach
+*Display
+**setter,gettter
+*Entry
+**setter,gettter
+*Compositer
+**formater,transformer(tree,regroup),converter,sorter,generator,modifier,calculator,encoder,prepear,threader(fork),excution(excc),error,debug
+*optimizer
+==Frame Model==
 *name
 **html | html5 | javascript | sql
 *library
@@ -15,18 +25,6 @@
 ==View Model==
 **form | display | filter | import | export | mail | pdf
 ==Template Model==
-
-
-==Processing Model==
-*Floation
-**attach,detach
-*Display
-**setter,gettter
-*Entry
-**setter,gettter
-*Compositer
-**formater,transformer(tree,regroup),converter,sorter,generator,modifier,calculator,encoder,prepear,threader(fork),excution(excc),error,debug
-*optimizer
 ==Placing Model==
 *Task
 *Queue
@@ -34,13 +32,12 @@
 *Request
 *Response
 *Redirect
-
 ;Memory
 *cahce
 *buffer
 *tmp
 *log(binary)
-
+-------------------
 ;Meta History 
 *view
 *form
