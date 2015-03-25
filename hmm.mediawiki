@@ -13,10 +13,11 @@
 *System
 **mapper : a group for view or somthing else(like fab table)
 *SiteOwner
-**mapper : fiedls | element(fields grouped)
+**mapper : element(fields grouped)
 *User
 **mapper : hmm...
 *Field
+**mapper : parent and children
 
 ==View Model==
 **list | matrix | grid
