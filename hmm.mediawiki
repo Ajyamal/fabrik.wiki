@@ -6,7 +6,7 @@
 **setter,gettter
 *Entry
 **setter,gettter (create,update,delete,terminate)
-*Compositer(mapper)
+*Compositer(mapper) # JRegistry
 **formater,transformer(tree,regroup),converter,sorter,generator,modifier,calculator,encoder,prepear,threader(fork),excution(excc),error,debug
 *optimizer
 ==Composite Model==
