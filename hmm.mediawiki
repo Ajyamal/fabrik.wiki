@@ -6,7 +6,7 @@
 **setter,gettter
 *Entry
 **setter,gettter (create,update,delete,terminate)
-*Compositer(mapper) # JRegistry
+*Compositer(mapper)
 **formater,transformer(tree,regroup),converter,sorter,generator,modifier,calculator,encoder,prepear,threader(fork),excution(excc),error,debug
 *optimizer
 ==Composite Model==
@@ -41,7 +41,7 @@
 ==Placing Model==
 *Task
 *Queue
-*Stack
+*Stack  # JRegistry
 *Request
 *Response
 *Redirect
